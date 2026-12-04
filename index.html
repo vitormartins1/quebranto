@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title">Quebranto — A Brazilian Folklore Soulslike</title>
+  <meta name="description" data-i18n="description" data-i18n-attr="content" content="Cuca stayed awake. The farm's children vanished. Face the legends of Brazilian folklore in Quebranto, an indie action RPG.">
+  <meta name="theme-color" content="#141511">
+  <meta property="og:type" content="website">
+  <meta property="og:title" data-i18n="title" data-i18n-attr="content" content="Quebranto — A Brazilian Folklore Soulslike">
+  <meta property="og:description" data-i18n="hero" data-i18n-attr="content" content="The night Cuca stayed awake, the legends came for the children.">
+  <link rel="preload" as="image" href="assets/hero.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="languages.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo" data-i18n="skip">Skip to content</a>
+  <header class="masthead">
+    <a class="wordmark" href="#inicio">Quebranto</a>
+    <div class="header-controls">
+      <nav data-i18n="nav" data-i18n-attr="aria-label" aria-label="Main navigation">
+        <a href="#jogo" data-i18n="game">The game</a>
+        <a href="#trailer" data-i18n="trailer">Trailer</a>
+        <a href="#galeria" data-i18n="gallery">Gallery</a>
+      </nav>
+      <select id="language" data-i18n="language" data-i18n-attr="aria-label" aria-label="Page language" hidden>
+        <option value="en" lang="en">English</option>
+        <option value="pt-BR" lang="pt-BR">Português</option>
+        <option value="ja" lang="ja">日本語</option>
+      </select>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <p class="kicker" data-i18n="pitch">A Brazilian folklore soulslike</p>
+        <h1 id="titulo">Quebranto</h1>
+        <p class="hero-line" data-i18n="hero">The night Cuca stayed awake, the legends came for the children.</p>
+        <a class="button" href="#trailer"><span aria-hidden="true">▶</span> <span class="button-label" data-i18n="watch">Watch the trailer</span></a>
+      </div>
+      <span class="hero-status" data-i18n="status">In development · Windows and macOS</span>
+    </section>
+
+    <section class="story wrap" id="jogo" aria-labelledby="historia">
+      <div>
+        <p class="kicker" data-i18n="game">The game</p>
+        <h2 id="historia" data-i18n="story-title">The stories told by the fire came true.</h2>
+      </div>
+      <div class="story-copy">
+        <p data-i18n="story">The old farm's children have vanished, each taken by a different legend. You wake up empty-handed in the woods. The farm's elders offer your first clues, tools and remedies.</p>
+        <p data-i18n="journey">With a hoe, a machete and a straw sieve for a shield, cross cattle pens, farms and red-clay ravines. Find shortcuts and face Lobisomem, Boitatá and Mapinguari.</p>
+      </div>
+    </section>
+
+    <section class="feature wrap" id="trailer" aria-labelledby="video-titulo">
+      <p class="kicker" data-i18n="gameplay">Gameplay trailer</p>
+      <h2 id="video-titulo" data-i18n="face">Face the legends</h2>
+      <iframe
+        class="trailer-player"
+        src="https://www.youtube-nocookie.com/embed/15CJXCvY8XA"
+        data-i18n="player" data-i18n-attr="title" title="Quebranto gameplay trailer, English version"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="encrypted-media; picture-in-picture"
+        allowfullscreen></iframe>
+      <p class="caption"><a href="https://youtu.be/15CJXCvY8XA" data-i18n="youtube">Watch on YouTube</a> · <a href="assets/trailer.mp4" data-i18n="mp4">Open MP4</a></p>
+    </section>
+
+    <section class="details wrap" data-i18n="mechanics" data-i18n-attr="aria-label" aria-label="Gameplay features">
+      <article>
+        <h3 data-i18n="combat">Deliberate combat</h3>
+        <p data-i18n="combat-copy">Manage stamina, parry attacks and find openings as bosses change phases.</p>
+      </article>
+      <article>
+        <h3 data-i18n="world">An interconnected world</h3>
+        <p data-i18n="world-copy">Unlock shortcuts through ravines and cattle pens that lead back to familiar places. Rest by the bonfires.</p>
+      </article>
+      <article>
+        <h3 data-i18n="cordel">Tales in cordel</h3>
+        <p data-i18n="cordel-copy">Collect the tales you hear and the legends you face in a woodcut-illustrated journal.</p>
+      </article>
+    </section>
+
+    <section class="legends wrap" aria-labelledby="elenco-titulo">
+      <h2 id="elenco-titulo" data-i18n="cast">The legends come to life</h2>
+      <div class="legend-grid">
+        <article><h3>Cuca</h3><p data-i18n="cuca">The crocodile witch from the lullaby is at the heart of the mystery on the farm.</p></article>
+        <article><h3>Lobisomem</h3><p data-i18n="lobisomem">A howl warns of the lunge. When the werewolf closes in, the hunter becomes the hunted.</p></article>
+        <article><h3>Boitatá</h3><p data-i18n="boitata">The fire serpent guards the fields, cutting off paths with each burst of flame.</p></article>
+        <article><h3>Mapinguari</h3><p data-i18n="mapinguari">Watch the forest giant closely and wait for your moment to strike.</p></article>
+      </div>
+    </section>
+
+    <section class="showcase wrap" aria-labelledby="inventario-titulo">
+      <h2 id="inventario-titulo" data-i18n="inventory">Inventory</h2>
+      <p data-i18n="inventory-copy">Take farm tools into battle. Wield a hoe or a machete and use a straw sieve as a shield.</p>
+      <a href="assets/inventario.webp"><img src="assets/inventario.webp" width="1920" height="1080" loading="lazy" data-i18n="inventory-alt" data-i18n-attr="alt" alt="English inventory screen with a hoe selected, equipment slots for each hand and provisions"></a>
+    </section>
+
+    <section class="showcase wrap" aria-labelledby="lendas-titulo">
+      <h2 id="lendas-titulo" data-i18n="legends">Legends</h2>
+      <p data-i18n="legends-copy">Revisit what you heard about each legend and what you saw when you encountered it.</p>
+      <a href="assets/legends.webp"><img src="assets/legends.webp" width="1920" height="1080" loading="lazy" data-i18n="legends-alt" data-i18n-attr="alt" alt="Legends menu showing the entry for Cuca, the crocodile witch"></a>
+    </section>
+
+    <section class="showcase wrap" aria-labelledby="causos-titulo">
+      <h2 id="causos-titulo" data-i18n="tales">Folk tales</h2>
+      <p data-i18n="tales-copy">The stories you hear become cordel chapbooks illustrated in the style of woodblock prints.</p>
+      <a href="assets/tales.webp"><img src="assets/tales.webp" width="1920" height="1080" loading="lazy" data-i18n="tales-alt" data-i18n-attr="alt" alt="Folk tales menu open to the chapbook The Sieve in the Whirlwind"></a>
+    </section>
+
+    <section class="gallery wrap" id="galeria" aria-labelledby="galeria-titulo">
+      <details>
+        <summary><h2 id="galeria-titulo" data-i18n="screenshots">Screenshots</h2></summary>
+        <div class="shots">
+          <figure><a href="assets/fazenda.webp"><img src="assets/fazenda.webp" width="1600" height="900" loading="lazy" data-i18n="farm-alt" data-i18n-attr="alt" alt="Character on a dirt path beside a fence and a bonfire"></a><figcaption data-i18n="farm">The old farm</figcaption></figure>
+          <figure><a href="assets/combate.webp"><img src="assets/combate.webp" width="1600" height="900" loading="lazy" data-i18n="fight-alt" data-i18n-attr="alt" alt="Character facing the werewolf inside the cattle pen"></a><figcaption data-i18n="fight">Lobisomem in the cattle pen</figcaption></figure>
+        </div>
+      </details>
+    </section>
+
+    <section class="demo" aria-labelledby="demo-titulo">
+      <div class="wrap demo-inner">
+        <div>
+          <p class="kicker" data-i18n="act">Demo · Act 1</p>
+          <h2 id="demo-titulo" data-i18n="hunt">The first hunt</h2>
+          <p data-i18n="demo">The demo opens with a prologue narrated in Brazilian Portuguese. At the old farm, listen to the elders, gather your first tools and head to the cattle pen where Lobisomem awaits.</p>
+        </div>
+        <dl>
+          <div><dt data-i18n="duration">Estimated playtime</dt><dd data-i18n="minutes">20–30 minutes</dd></div>
+          <div><dt data-i18n="platforms">Platforms</dt><dd data-i18n="platform-values">Windows and macOS</dd></div>
+          <div><dt data-i18n="game-languages">Game interface and subtitles</dt><dd data-i18n="game-language-values">Portuguese and English</dd></div>
+          <div><dt data-i18n="voices">Voice acting</dt><dd data-i18n="voice-language">Brazilian Portuguese</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="wordmark" href="#inicio">Quebranto</a>
+    <p data-i18n="credit">An independent game by Vitor Martins</p>
+  </footer>
+</body>
+</html>
