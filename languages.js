@@ -1,5 +1,8 @@
 const translations = {
   "en": {
+    "story-trailer": "Story trailer",
+    "story-trailer-title": "The story of Quebranto",
+    "story-player": "Quebranto story trailer",
     "title": "Quebranto — A Brazilian Folklore Soulslike",
     "description": "Cuca stayed awake. The farm's children vanished. Face the legends of Brazilian folklore in Quebranto, an indie action RPG.",
     "hero": "The night Cuca stayed awake, the legends came for the children.",
@@ -60,6 +63,9 @@ const translations = {
     "credit": "An independent game by Vitor Martins"
   },
   "pt-BR": {
+    "story-trailer": "Trailer de história",
+    "story-trailer-title": "A história de Quebranto",
+    "story-player": "Trailer de história de Quebranto",
     "title": "Quebranto — Um soulslike de folclore brasileiro",
     "description": "A Cuca ficou acordada. As crianças da fazenda sumiram. Enfrente as lendas do folclore brasileiro em Quebranto, um RPG de ação independente.",
     "hero": "Na noite em que a Cuca ficou acordada, as lendas vieram buscar as crianças.",
@@ -120,6 +126,9 @@ const translations = {
     "credit": "Um jogo independente de Vitor Martins"
   },
   "ja": {
+    "story-trailer": "ストーリートレーラー",
+    "story-trailer-title": "Quebrantoの物語",
+    "story-player": "Quebrantoのストーリートレーラー",
     "title": "Quebranto — ブラジル民間伝承のソウルライク",
     "description": "クカは眠らず、農場の子どもたちは姿を消した。ブラジルの民間伝承に登場する怪異に挑むインディーアクションRPG。",
     "hero": "クカが眠らなかった夜、伝承の怪異が子どもたちをさらいに来た。",
