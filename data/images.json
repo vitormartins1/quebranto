@@ -1,0 +1,468 @@
+{
+ "act-demo-en": {
+  "avif": true,
+  "h": 804,
+  "w": 1920,
+  "widths": [
+   800,
+   1280,
+   1920
+  ]
+ },
+ "act-demo-es": {
+  "avif": true,
+  "h": 804,
+  "w": 1920,
+  "widths": [
+   800,
+   1280,
+   1920
+  ]
+ },
+ "act-demo-ja": {
+  "avif": true,
+  "h": 804,
+  "w": 1920,
+  "widths": [
+   800,
+   1280,
+   1920
+  ]
+ },
+ "act-demo-pt-br": {
+  "avif": true,
+  "h": 804,
+  "w": 1920,
+  "widths": [
+   800,
+   1280,
+   1920
+  ]
+ },
+ "act-fight": {
+  "avif": true,
+  "h": 804,
+  "w": 1920,
+  "widths": [
+   800,
+   1280,
+   1920
+  ]
+ },
+ "act-legends": {
+  "avif": true,
+  "h": 817,
+  "w": 1920,
+  "widths": [
+   800,
+   1280,
+   1920
+  ]
+ },
+ "act-lullaby": {
+  "avif": true,
+  "h": 817,
+  "w": 1920,
+  "widths": [
+   800,
+   1280,
+   1920
+  ]
+ },
+ "elder-barnabe": {
+  "avif": true,
+  "h": 600,
+  "w": 480,
+  "widths": [
+   480
+  ]
+ },
+ "elder-benta": {
+  "avif": true,
+  "h": 600,
+  "w": 480,
+  "widths": [
+   480
+  ]
+ },
+ "elder-nastacia": {
+  "avif": true,
+  "h": 600,
+  "w": 480,
+  "widths": [
+   480
+  ]
+ },
+ "elder-rabico": {
+  "avif": true,
+  "h": 600,
+  "w": 480,
+  "widths": [
+   480
+  ]
+ },
+ "hero-plate": {
+  "avif": true,
+  "h": 1080,
+  "w": 1920,
+  "widths": [
+   1280,
+   1920
+  ]
+ },
+ "hero-plate-m": {
+  "avif": true,
+  "h": 864,
+  "w": 800,
+  "widths": [
+   800
+  ]
+ },
+ "hero-still": {
+  "avif": true,
+  "h": 720,
+  "w": 1280,
+  "widths": [
+   800,
+   1280
+  ]
+ },
+ "hero-still-m": {
+  "avif": true,
+  "h": 600,
+  "w": 480,
+  "widths": [
+   480
+  ]
+ },
+ "item-facao": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
+ "item-hoe": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
+ "item-honey": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
+ "item-knife": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
+ "item-rapadura": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
+ "item-slingshot": {
+  "avif": false,
+  "h": 340,
+  "w": 340,
+  "widths": []
+ },
+ "item-urupema": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
+ "poster-boitata": {
+  "avif": false,
+  "h": 450,
+  "w": 800,
+  "widths": [
+   800
+  ]
+ },
+ "poster-combat": {
+  "avif": false,
+  "h": 450,
+  "w": 800,
+  "widths": [
+   800
+  ]
+ },
+ "poster-cuca": {
+  "avif": false,
+  "h": 326,
+  "w": 800,
+  "widths": [
+   800
+  ]
+ },
+ "poster-gameplay": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1280,
+   1600
+  ]
+ },
+ "poster-lobisomem": {
+  "avif": false,
+  "h": 450,
+  "w": 800,
+  "widths": [
+   800
+  ]
+ },
+ "poster-mapinguari": {
+  "avif": false,
+  "h": 450,
+  "w": 800,
+  "widths": [
+   800
+  ]
+ },
+ "poster-story": {
+  "avif": true,
+  "h": 720,
+  "w": 1280,
+  "widths": [
+   800,
+   1280
+  ]
+ },
+ "shot-lobisomem": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "shot-mapinguari": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "shot-road": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "thumb-boitata": {
+  "avif": false,
+  "h": 192,
+  "w": 288,
+  "widths": [
+   288
+  ]
+ },
+ "thumb-cuca": {
+  "avif": false,
+  "h": 192,
+  "w": 288,
+  "widths": [
+   288
+  ]
+ },
+ "thumb-lobisomem": {
+  "avif": false,
+  "h": 192,
+  "w": 288,
+  "widths": [
+   288
+  ]
+ },
+ "thumb-mapinguari": {
+  "avif": false,
+  "h": 192,
+  "w": 288,
+  "widths": [
+   288
+  ]
+ },
+ "thumb-saci": {
+  "avif": false,
+  "h": 192,
+  "w": 288,
+  "widths": [
+   288
+  ]
+ },
+ "ui-causos-en": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-causos-es": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-causos-ja": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-causos-pt-br": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-inventory-en": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-inventory-es": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-inventory-ja": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-inventory-pt-br": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-legends-en": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-legends-es": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-legends-ja": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-legends-pt-br": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-title-en": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-title-es": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-title-ja": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "ui-title-pt-br": {
+  "avif": true,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
+ "xilo-gente": {
+  "avif": false,
+  "h": 147,
+  "w": 643,
+  "widths": []
+ },
+ "xilo-lugares": {
+  "avif": false,
+  "h": 145,
+  "w": 641,
+  "widths": []
+ },
+ "xilo-setimo": {
+  "avif": false,
+  "h": 146,
+  "w": 643,
+  "widths": []
+ }
+}

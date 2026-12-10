@@ -1,159 +1,612 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="title">Quebranto — A Brazilian Folklore Soulslike</title>
-  <meta name="description" data-i18n="description" data-i18n-attr="content" content="Cuca stayed awake. The farm's children vanished. Face the legends of Brazilian folklore in Quebranto, an indie action RPG.">
-  <meta name="theme-color" content="#141511">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>QUEBRANTO · A soulslike made of Brazilian folklore</title>
+  <meta name="description" content="The Cuca did not sleep, and the legends came for the children. QUEBRANTO is a methodical soulslike set in the Brazilian countryside. Act 1 demo for Windows and macOS, voiced in four languages.">
+  <meta name="theme-color" content="#0b0e0c">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://quebranto.causostudio.com.br/">
+  <link rel="alternate" hreflang="en" href="https://quebranto.causostudio.com.br/">
+  <link rel="alternate" hreflang="pt-BR" href="https://quebranto.causostudio.com.br/pt-br/">
+  <link rel="alternate" hreflang="es" href="https://quebranto.causostudio.com.br/es/">
+  <link rel="alternate" hreflang="ja" href="https://quebranto.causostudio.com.br/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://quebranto.causostudio.com.br/">
   <meta property="og:type" content="website">
-  <meta property="og:title" data-i18n="title" data-i18n-attr="content" content="Quebranto — A Brazilian Folklore Soulslike">
-  <meta property="og:description" data-i18n="hero" data-i18n-attr="content" content="The night Cuca stayed awake, the legends came for the children.">
-  <link rel="preload" as="image" href="assets/hero.webp">
-  <link rel="stylesheet" href="style.css">
-  <script src="languages.js" defer></script>
+  <meta property="og:site_name" content="QUEBRANTO">
+  <meta property="og:title" content="QUEBRANTO, a soulslike made of Brazilian folklore">
+  <meta property="og:description" content="The Cuca did not sleep, and the legends came for the children. Watch the trailers and follow the Act 1 demo.">
+  <meta property="og:url" content="https://quebranto.causostudio.com.br/">
+  <meta property="og:image" content="https://quebranto.causostudio.com.br/assets/img/og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The QUEBRANTO logo, its last letter a closed eye, over the Lobisomem prowling a corral at night">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="es_419">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:video" content="https://www.youtube.com/embed/15CJXCvY8XA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="QUEBRANTO, a soulslike made of Brazilian folklore">
+  <meta name="twitter:description" content="The Cuca did not sleep, and the legends came for the children. Watch the trailers and follow the Act 1 demo.">
+  <meta name="twitter:image" content="https://quebranto.causostudio.com.br/assets/img/og-en.jpg">
+  <meta name="twitter:image:alt" content="The QUEBRANTO logo, its last letter a closed eye, over the Lobisomem prowling a corral at night">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/Alegreya-Black.woff2" crossorigin>
+  <link rel="preload" as="image" type="image/avif" href="assets/img/hero-plate-1920.avif" imagesrcset="assets/img/hero-plate-1280.avif 1280w, assets/img/hero-plate-1920.avif 1920w" imagesizes="100vw" media="(min-width: 700px) and (prefers-reduced-motion: no-preference)" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" href="assets/img/hero-plate-m-800.avif" media="(max-width: 699px) and (prefers-reduced-motion: no-preference)" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/site.css?v=22010115">
+  <script>document.documentElement.className = 'js';</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "VideoGame",
+ "name": "QUEBRANTO",
+ "url": "https://quebranto.causostudio.com.br/",
+ "image": "https://quebranto.causostudio.com.br/assets/img/og-en.jpg",
+ "description": "A methodical soulslike made of Brazilian folklore. One night the Cuca did not sleep, and the legends carried off the children of the old farm.",
+ "genre": [
+  "Soulslike",
+  "Action RPG"
+ ],
+ "gamePlatform": [
+  "Windows",
+  "macOS"
+ ],
+ "operatingSystem": "Windows, macOS",
+ "applicationCategory": "Game",
+ "playMode": "SinglePlayer",
+ "inLanguage": [
+  "en",
+  "pt-BR",
+  "es",
+  "ja"
+ ],
+ "author": {
+  "@type": "Organization",
+  "name": "Causo Studio",
+  "url": "https://causostudio.com.br/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Causo Studio",
+  "url": "https://causostudio.com.br/"
+ },
+ "sameAs": [
+  "https://www.tiktok.com/@causostudio"
+ ],
+ "trailer": [
+  {
+   "@type": "VideoObject",
+   "name": "QUEBRANTO gameplay trailer",
+   "description": "Read. Parry. Punish. The Mapinguari, the Boitatá and the Lobisomem, the humble arsenal and the cabinet of legends.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/15CJXCvY8XA/maxresdefault.jpg",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/15CJXCvY8XA",
+   "contentUrl": "https://www.youtube.com/watch?v=15CJXCvY8XA",
+   "duration": "PT1M32S",
+   "inLanguage": "en",
+   "uploadDate": "2026-12-04T15:03:59-08:00"
+  },
+  {
+   "@type": "VideoObject",
+   "name": "QUEBRANTO story trailer",
+   "description": "Every child knows the lullaby. One night, the Cuca did not sleep, and the legends came for the children.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/ucA--rcyWEM/maxresdefault.jpg",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/ucA--rcyWEM",
+   "contentUrl": "https://www.youtube.com/watch?v=ucA--rcyWEM",
+   "duration": "PT1M24S",
+   "inLanguage": "en",
+   "uploadDate": "2026-12-05T16:42:04-08:00"
+  }
+ ]
+}</script>
 </head>
 <body>
-  <a class="skip" href="#conteudo" data-i18n="skip">Skip to content</a>
-  <header class="masthead">
-    <a class="wordmark" href="#inicio">Quebranto</a>
-    <div class="header-controls">
-      <nav data-i18n="nav" data-i18n-attr="aria-label" aria-label="Main navigation">
-        <a href="#jogo" data-i18n="game">The game</a>
-        <a href="#trailer" data-i18n="trailer">Trailer</a>
-        <a href="#galeria" data-i18n="gallery">Gallery</a>
-      </nav>
-      <select id="language" data-i18n="language" data-i18n-attr="aria-label" aria-label="Page language" hidden>
-        <option value="en" lang="en">English</option>
-        <option value="pt-BR" lang="pt-BR">Português</option>
-        <option value="ja" lang="ja">日本語</option>
-      </select>
-    </div>
+  <a class="skip" href="#trailers">Skip to the trailers</a>
+
+  <header class="bar" id="bar">
+    <a class="bar-mark" href="#top" aria-label="QUEBRANTO, back to the top">
+      <svg class="eye js-eye" data-eye="scroll" viewBox="0 0 120 112" aria-hidden="true"><path class="eye-ball" d="M60 2C100 2 118 22 118 56s-18 54-58 54S2 90 2 56 20 2 60 2Z"/><path class="eye-lid" d="M22 59Q60 70 98 59Q60 83 22 59Z"/><path class="eye-lash" d="M35 66l-2.5 14 7-12.6zM46.4 69.2l.5 14.8 4.1-13.6zM57.8 70.8l3.2 14.7 1.4-14.7zM69.2 70.4l6.8 13.6-2.3-14.8zM80.6 67.6l10.4 11.9-6-13.7z"/></svg>
+      <span class="bar-word" aria-hidden="true">Quebranto</span>
+    </a>
+    <nav class="bar-acts" aria-label="Acts of this page">
+      <a href="#story"><span class="act-n">I</span> The lullaby</a>
+      <a href="#legends"><span class="act-n">II</span> The legends</a>
+      <a href="#fight"><span class="act-n">III</span> The fight</a>
+      <a href="#demo"><span class="act-n">IV</span> The demo</a>
+    </nav>
+    <details class="lang" id="lang">
+      <summary aria-label="Language: English"><span aria-hidden="true">EN</span></summary>
+      <ul>
+        <li><a href="./" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a></li>
+        <li><a href="pt-br/" lang="pt-BR" hreflang="pt-BR" data-lang="pt-br">Português</a></li>
+        <li><a href="es/" lang="es" hreflang="es" data-lang="es">Español</a></li>
+        <li><a href="ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li>
+      </ul>
+    </details>
+    <a class="btn btn-small" href="#follow">Follow the demo</a>
   </header>
-  <main id="conteudo">
-    <section class="hero" id="inicio" aria-labelledby="titulo">
-      <div class="hero-copy">
-        <p class="kicker" data-i18n="pitch">A Brazilian folklore soulslike</p>
-        <h1 id="titulo">Quebranto</h1>
-        <p class="hero-line" data-i18n="hero">The night Cuca stayed awake, the legends came for the children.</p>
-        <a class="button" href="#trailer"><span aria-hidden="true">▶</span> <span class="button-label" data-i18n="watch">Watch the trailer</span></a>
+
+  <main>
+    <!-- ============ TITLE SCREEN ============ -->
+    <section class="title" id="top" aria-labelledby="logo">
+      <div class="title-media" aria-hidden="true">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce) and (max-width: 699px)" type="image/avif" srcset="assets/img/hero-still-m-480.avif">
+          <source media="(prefers-reduced-motion: reduce) and (max-width: 699px)" type="image/webp" srcset="assets/img/hero-still-m-480.webp">
+          <source media="(prefers-reduced-motion: reduce)" type="image/avif" srcset="assets/img/hero-still-800.avif 800w, assets/img/hero-still-1280.avif 1280w" sizes="100vw">
+          <source media="(prefers-reduced-motion: reduce)" type="image/webp" srcset="assets/img/hero-still-800.webp 800w, assets/img/hero-still-1280.webp 1280w" sizes="100vw">
+          <source media="(max-width: 699px)" type="image/avif" srcset="assets/img/hero-plate-m-800.avif">
+          <source media="(max-width: 699px)" type="image/webp" srcset="assets/img/hero-plate-m-800.webp">
+          <source type="image/avif" srcset="assets/img/hero-plate-1280.avif 1280w, assets/img/hero-plate-1920.avif 1920w" sizes="100vw">
+          <source type="image/webp" srcset="assets/img/hero-plate-1280.webp 1280w, assets/img/hero-plate-1920.webp 1920w" sizes="100vw">
+          <img class="title-plate" id="plate" src="assets/img/hero-plate-1920.webp" width="1920" height="1080" alt="" fetchpriority="high" decoding="async">
+        </picture>
+        <video class="title-reel" id="reel" muted loop playsinline preload="none" tabindex="-1" data-src="assets/video/hero" data-src-m="assets/video/hero-m"></video>
+        <div class="title-shade"></div>
       </div>
-      <span class="hero-status" data-i18n="status">In development · Windows and macOS</span>
-    </section>
 
-    <section class="story wrap" id="jogo" aria-labelledby="historia">
-      <div>
-        <p class="kicker" data-i18n="game">The game</p>
-        <h2 id="historia" data-i18n="story-title">The stories told by the fire came true.</h2>
-      </div>
-      <div class="story-copy">
-        <p data-i18n="story">The old farm's children have vanished, each taken by a different legend. You wake up empty-handed in the woods. The farm's elders offer your first clues, tools and remedies.</p>
-        <p data-i18n="journey">With a hoe, a machete and a straw sieve for a shield, cross cattle pens, farms and red-clay ravines. Find shortcuts and face Lobisomem, Boitatá and Mapinguari.</p>
-      </div>
-    </section>
-
-    <section class="feature wrap" id="trailer" aria-labelledby="historia-trailer-titulo">
-      <p class="kicker" data-i18n="story-trailer">Story trailer</p>
-      <h2 id="historia-trailer-titulo" data-i18n="story-trailer-title">The story of Quebranto</h2>
-      <iframe
-        class="trailer-player"
-        src="https://www.youtube-nocookie.com/embed/ucA--rcyWEM"
-        data-i18n="story-player" data-i18n-attr="title" title="Quebranto story trailer"
-        loading="lazy"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allow="encrypted-media; picture-in-picture"
-        allowfullscreen></iframe>
-      <p class="caption"><a href="https://youtu.be/ucA--rcyWEM" data-i18n="youtube">Watch on YouTube</a></p>
-    </section>
-
-    <section class="feature wrap" id="gameplay-trailer" aria-labelledby="video-titulo">
-      <p class="kicker" data-i18n="gameplay">Gameplay trailer</p>
-      <h2 id="video-titulo" data-i18n="face">Face the legends</h2>
-      <iframe
-        class="trailer-player"
-        src="https://www.youtube-nocookie.com/embed/15CJXCvY8XA"
-        data-i18n="player" data-i18n-attr="title" title="Quebranto gameplay trailer, English version"
-        loading="lazy"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allow="encrypted-media; picture-in-picture"
-        allowfullscreen></iframe>
-      <p class="caption"><a href="https://youtu.be/15CJXCvY8XA" data-i18n="youtube">Watch on YouTube</a> · <a href="assets/trailer.mp4" data-i18n="mp4">Open MP4</a></p>
-    </section>
-
-    <section class="details wrap" data-i18n="mechanics" data-i18n-attr="aria-label" aria-label="Gameplay features">
-      <article>
-        <h3 data-i18n="combat">Deliberate combat</h3>
-        <p data-i18n="combat-copy">Manage stamina, parry attacks and find openings as bosses change phases.</p>
-      </article>
-      <article>
-        <h3 data-i18n="world">An interconnected world</h3>
-        <p data-i18n="world-copy">Unlock shortcuts through ravines and cattle pens that lead back to familiar places. Rest by the bonfires.</p>
-      </article>
-      <article>
-        <h3 data-i18n="cordel">Tales in cordel</h3>
-        <p data-i18n="cordel-copy">Collect the tales you hear and the legends you face in a woodcut-illustrated journal.</p>
-      </article>
-    </section>
-
-    <section class="legends wrap" aria-labelledby="elenco-titulo">
-      <h2 id="elenco-titulo" data-i18n="cast">The legends come to life</h2>
-      <div class="legend-grid">
-        <article><h3>Cuca</h3><p data-i18n="cuca">The crocodile witch from the lullaby is at the heart of the mystery on the farm.</p></article>
-        <article><h3>Lobisomem</h3><p data-i18n="lobisomem">A howl warns of the lunge. When the werewolf closes in, the hunter becomes the hunted.</p></article>
-        <article><h3>Boitatá</h3><p data-i18n="boitata">The fire serpent guards the fields, cutting off paths with each burst of flame.</p></article>
-        <article><h3>Mapinguari</h3><p data-i18n="mapinguari">Watch the forest giant closely and wait for your moment to strike.</p></article>
-      </div>
-    </section>
-
-    <section class="showcase wrap" aria-labelledby="inventario-titulo">
-      <h2 id="inventario-titulo" data-i18n="inventory">Inventory</h2>
-      <p data-i18n="inventory-copy">Take farm tools into battle. Wield a hoe or a machete and use a straw sieve as a shield.</p>
-      <a href="assets/inventario.webp"><img src="assets/inventario.webp" width="1920" height="1080" loading="lazy" data-i18n="inventory-alt" data-i18n-attr="alt" alt="English inventory screen with a hoe selected, equipment slots for each hand and provisions"></a>
-    </section>
-
-    <section class="showcase wrap" aria-labelledby="lendas-titulo">
-      <h2 id="lendas-titulo" data-i18n="legends">Legends</h2>
-      <p data-i18n="legends-copy">Revisit what you heard about each legend and what you saw when you encountered it.</p>
-      <a href="assets/legends.webp"><img src="assets/legends.webp" width="1920" height="1080" loading="lazy" data-i18n="legends-alt" data-i18n-attr="alt" alt="Legends menu showing the entry for Cuca, the crocodile witch"></a>
-    </section>
-
-    <section class="showcase wrap" aria-labelledby="causos-titulo">
-      <h2 id="causos-titulo" data-i18n="tales">Folk tales</h2>
-      <p data-i18n="tales-copy">The stories you hear become cordel chapbooks illustrated in the style of woodblock prints.</p>
-      <a href="assets/tales.webp"><img src="assets/tales.webp" width="1920" height="1080" loading="lazy" data-i18n="tales-alt" data-i18n-attr="alt" alt="Folk tales menu open to the chapbook The Sieve in the Whirlwind"></a>
-    </section>
-
-    <section class="gallery wrap" id="galeria" aria-labelledby="galeria-titulo">
-      <details>
-        <summary><h2 id="galeria-titulo" data-i18n="screenshots">Screenshots</h2></summary>
-        <div class="shots">
-          <figure><a href="assets/fazenda.webp"><img src="assets/fazenda.webp" width="1600" height="900" loading="lazy" data-i18n="farm-alt" data-i18n-attr="alt" alt="Character on a dirt path beside a fence and a bonfire"></a><figcaption data-i18n="farm">The old farm</figcaption></figure>
-          <figure><a href="assets/combate.webp"><img src="assets/combate.webp" width="1600" height="900" loading="lazy" data-i18n="fight-alt" data-i18n-attr="alt" alt="Character facing the werewolf inside the cattle pen"></a><figcaption data-i18n="fight">Lobisomem in the cattle pen</figcaption></figure>
+      <div class="title-ui wrap">
+        <div class="title-head">
+          <h1 class="logo" id="logo"><span class="vh">QUEBRANTO</span><span aria-hidden="true">QUEBRANT</span><svg class="eye js-eye" data-eye="hero" viewBox="0 0 120 112" aria-hidden="true"><path class="eye-ball" d="M60 2C100 2 118 22 118 56s-18 54-58 54S2 90 2 56 20 2 60 2Z"/><path class="eye-lid" d="M22 59Q60 70 98 59Q60 83 22 59Z"/><path class="eye-lash" d="M35 66l-2.5 14 7-12.6zM46.4 69.2l.5 14.8 4.1-13.6zM57.8 70.8l3.2 14.7 1.4-14.7zM69.2 70.4l6.8 13.6-2.3-14.8zM80.6 67.6l10.4 11.9-6-13.7z"/></svg></h1>
+          <p class="title-tagline">The night the Cuca did not sleep</p>
+          <p class="title-genre">A soulslike made of Brazilian folklore.</p>
+          <p class="title-hook">The children of the Sítio are gone, each one carried off by a legend. Go and take back their names.</p>
         </div>
-      </details>
+
+        <div class="title-actions" id="title-actions">
+          <a class="btn btn-big btn-play" href="https://youtu.be/15CJXCvY8XA" data-trailer="15CJXCvY8XA"><span class="play" aria-hidden="true"></span>Watch the gameplay trailer <small>1:32</small></a>
+          <a class="btn btn-ghost btn-play" href="https://youtu.be/ucA--rcyWEM" data-trailer="ucA--rcyWEM"><span class="play" aria-hidden="true"></span>Story trailer <small>1:24</small></a>
+        </div>
+
+        <div class="title-foot">
+          <ul class="title-status">
+            <li>Act 1 demo in development</li>
+            <li>Windows · macOS</li>
+            <li>Voiced in <span lang="pt-BR">Português</span>, <span lang="en">English</span>, <span lang="es">Español</span>, <span lang="ja">日本語</span></li>
+          </ul>
+          <p class="reel-cap" id="reel-cap">
+            <span class="reel-cap-label">On screen</span>
+            <span class="reel-cap-line is-on" data-cap="plate">the Sítio, on the night of the tales</span>
+            <span class="reel-cap-line" data-cap="0" data-from="0" data-to="3.6">the Lobisomem, in the corral <em>Act 1 demo</em></span>
+            <span class="reel-cap-line" data-cap="1" data-from="3.6" data-to="7.4">the Boitatá, serpent of fire <em>beyond the demo</em></span>
+            <span class="reel-cap-line" data-cap="2" data-from="7.4" data-to="99">the Mapinguari, guardian of the forest <em>beyond the demo</em></span>
+          </p>
+          <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false" data-pause="Pause motion" data-play="Play motion" hidden>Pause motion</button>
+        </div>
+      </div>
     </section>
 
-    <section class="demo" aria-labelledby="demo-titulo">
-      <div class="wrap demo-inner">
-        <div>
-          <p class="kicker" data-i18n="act">Demo · Act 1</p>
-          <h2 id="demo-titulo" data-i18n="hunt">The first hunt</h2>
-          <p data-i18n="demo">The demo opens with a prologue narrated in Brazilian Portuguese. At the old farm, listen to the elders, gather your first tools and head to the cattle pen where Lobisomem awaits.</p>
+    <!-- ============ SEE IT MOVE ============ -->
+    <section class="trailers" id="trailers" aria-labelledby="trailers-title">
+      <div class="wrap">
+        <h2 class="label" id="trailers-title">See it move</h2>
+        <div class="trailers-grid">
+          <figure class="trailer trailer-main">
+            <a class="trailer-play" href="https://youtu.be/15CJXCvY8XA" data-trailer="15CJXCvY8XA" aria-label="Play the gameplay trailer, 1 minute 32 seconds">
+              <picture><source type="image/avif" srcset="assets/img/poster-gameplay-800.avif 800w, assets/img/poster-gameplay-1280.avif 1280w, assets/img/poster-gameplay-1600.avif 1600w" sizes="(max-width: 960px) 100vw, 740px"><img src="assets/img/poster-gameplay-1600.webp" srcset="assets/img/poster-gameplay-800.webp 800w, assets/img/poster-gameplay-1280.webp 1280w, assets/img/poster-gameplay-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 740px" width="1600" height="900" alt="Gameplay: the wanderer faces the Boitatá, a serpent of fire coiled in a burnt field, with the boss health bar at the bottom of the screen" loading="lazy" decoding="async"></picture>
+              <span class="trailer-btn" aria-hidden="true"></span>
+            </a>
+            <figcaption><b>Gameplay trailer <small>1:32</small></b> Three legends, a bush knife and a straw sieve. Parries, critical strikes, bosses that change as they bleed.</figcaption>
+          </figure>
+          <figure class="trailer">
+            <a class="trailer-play" href="https://youtu.be/ucA--rcyWEM" data-trailer="ucA--rcyWEM" aria-label="Play the story trailer, 1 minute 24 seconds">
+              <picture><source type="image/avif" srcset="assets/img/poster-story-800.avif 800w, assets/img/poster-story-1280.avif 1280w" sizes="(max-width: 960px) 100vw, 500px"><img src="assets/img/poster-story-1280.webp" srcset="assets/img/poster-story-800.webp 800w, assets/img/poster-story-1280.webp 1280w" sizes="(max-width: 960px) 100vw, 500px" width="1280" height="720" alt="Pedrinho, Narizinho and the doll Emília sitting by the bench in the farmyard, lit by the fire" loading="lazy" decoding="async"></picture>
+              <span class="trailer-btn" aria-hidden="true"></span>
+            </a>
+            <figcaption><b>Story trailer <small>1:24</small></b> The circle around the fire, the lair, and the morning after.</figcaption>
+          </figure>
         </div>
-        <dl>
-          <div><dt data-i18n="duration">Estimated playtime</dt><dd data-i18n="minutes">20–30 minutes</dd></div>
-          <div><dt data-i18n="platforms">Platforms</dt><dd data-i18n="platform-values">Windows and macOS</dd></div>
-          <div><dt data-i18n="game-languages">Game interface and subtitles</dt><dd data-i18n="game-language-values">Portuguese and English</dd></div>
-          <div><dt data-i18n="voices">Voice acting</dt><dd data-i18n="voice-language">Brazilian Portuguese</dd></div>
-        </dl>
+        <p class="trailers-note">The trailers play here, from YouTube, with on-screen text in English.</p>
+      </div>
+    </section>
+
+    <!-- ============ LOGLINE ============ -->
+    <section class="logline" id="about" aria-label="What QUEBRANTO is">
+      <div class="wrap logline-grid">
+        <div class="gloss">
+          <p class="gloss-word" lang="pt-BR">que·bran·to</p>
+          <p class="gloss-meta">noun · Brazilian Portuguese</p>
+          <ol class="gloss-def">
+            <li><span>The evil eye. A sickness that one look is said to put on a child: drowsiness, weakness, a will gone slack.</span></li>
+            <li><span>What a <i lang="pt-BR">benzedura</i>, a folk prayer, is said to lift.</span></li>
+          </ol>
+          <dl class="gloss-more">
+            <div><dt lang="pt-BR">causo</dt><dd>A tale told out loud, never the same way twice.</dd></div>
+            <div><dt lang="pt-BR">cordel</dt><dd>A chapbook of verse sold hanging from a string, its cover cut in woodblock.</dd></div>
+          </dl>
+          <img class="gloss-xilo" src="assets/img/xilo-gente.webp" width="643" height="147" alt="Woodcut from the game: figures holding hands around a fire, under a moon and stars" loading="lazy" decoding="async">
+        </div>
+        <div class="pitch">
+          <p class="pitch-lead">QUEBRANTO is a methodical soulslike set in the Brazilian countryside, where the monsters come from the tales told around the fire.</p>
+          <p>Read the swing, spend your breath with care, parry what you can. Walk a vertical world that folds back on itself, from one bonfire to the next, with a bush knife in one hand and a straw sieve for a shield.</p>
+          <dl class="facts">
+            <div><dt>Genre</dt><dd>Soulslike action RPG</dd></div>
+            <div><dt>Platforms</dt><dd>Windows · macOS</dd></div>
+            <div><dt>Text and voices</dt><dd><span lang="en">English</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="es">Español</span> · <span lang="ja">日本語</span></dd></div>
+            <div><dt>Status</dt><dd>In development · Act 1 demo</dd></div>
+            <div><dt>Controls</dt><dd>Keyboard and mouse, or gamepad</dd></div>
+            <div><dt>Made by</dt><dd><a href="https://causostudio.com.br/" rel="noopener">Causo Studio</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACT I ============ -->
+    <section class="act" id="story" aria-labelledby="act1-title">
+      <div class="card">
+        <picture><source type="image/avif" srcset="assets/img/act-lullaby-800.avif 800w, assets/img/act-lullaby-1280.avif 1280w, assets/img/act-lullaby-1920.avif 1920w" sizes="100vw"><img class="card-img" src="assets/img/act-lullaby-1920.webp" srcset="assets/img/act-lullaby-800.webp 800w, assets/img/act-lullaby-1280.webp 1280w, assets/img/act-lullaby-1920.webp 1920w" sizes="100vw" width="1920" height="817" alt="The Cuca, a witch with an alligator&#x27;s snout and a pointed hat, at the shelf of bottles in her lair" loading="lazy" decoding="async"></picture>
+        <div class="card-text wrap">
+          <p class="card-act">Act I · The lullaby</p>
+          <h2 class="card-line" id="act1-title">Every child knows the lullaby.<br><span>One night, the Cuca did not sleep.</span></h2>
+        </div>
+      </div>
+
+      <div class="wrap story-grid">
+        <blockquote class="lullaby">
+          <p lang="pt-BR">Nana, neném, que a Cuca vem pegar.</p>
+          <footer>“Hush, little baby, the Cuca is coming to get you.”</footer>
+        </blockquote>
+        <div class="story-copy">
+          <p>At the old farm they call the Sítio, the night ends in a circle around the fire, trading tales. The Cuca shuts her eye only one night in every seven years, and on that night no one says her name. The doll said it three times. The circle laughed.</p>
+          <p>By morning the children of the Sítio were gone, each one carried off by a legend.</p>
+          <p>You wake at the edge of the woods with empty hands. The elders who stayed have clues, tools and old remedies to give. Every elder has a story. Some of them bite.</p>
+          <p class="story-more"><a class="text-play" href="https://youtu.be/ucA--rcyWEM" data-trailer="ucA--rcyWEM"><span class="play" aria-hidden="true"></span>Watch the story trailer <small>1:24</small></a></p>
+        </div>
+      </div>
+
+      <div class="wrap elders">
+        <h3 class="label" id="elders-title">Who stayed at the Sítio</h3>
+        <ul class="elders-list" aria-labelledby="elders-title">
+          <li class="elder">
+            <picture><source type="image/avif" srcset="assets/img/elder-benta-480.avif 480w" sizes="(max-width: 699px) 34vw, 290px"><img src="assets/img/elder-benta-480.webp" width="480" height="600" alt="Dona Benta, white hair in a bun and round glasses, a hand over her mouth" loading="lazy" decoding="async"></picture>
+            <div class="say"><p class="say-name">Dona Benta</p><p class="say-line">The children will come back. I marked the page where they stopped.</p></div>
+          </li>
+          <li class="elder">
+            <picture><source type="image/avif" srcset="assets/img/elder-nastacia-480.avif 480w" sizes="(max-width: 699px) 34vw, 290px"><img src="assets/img/elder-nastacia-480.webp" width="480" height="600" alt="Tia Nastácia standing in the yard in a white headscarf and green shawl, one hand held out" loading="lazy" decoding="async"></picture>
+            <div class="say"><p class="say-name">Tia Nastácia</p><p class="say-line">Stay on your feet, if you like. Since that night I don&#x27;t sit near the fire anymore.</p></div>
+          </li>
+          <li class="elder">
+            <picture><source type="image/avif" srcset="assets/img/elder-barnabe-480.avif 480w" sizes="(max-width: 699px) 34vw, 290px"><img src="assets/img/elder-barnabe-480.webp" width="480" height="600" alt="Barnabé, white beard and straw hat, looking aside with half a smile" loading="lazy" decoding="async"></picture>
+            <div class="say"><p class="say-name">Barnabé</p><p class="say-line">Three nights now the hens vanish without a sound. What takes a hen without a sound is no fox.</p></div>
+          </li>
+          <li class="elder">
+            <picture><source type="image/avif" srcset="assets/img/elder-rabico-480.avif 480w" sizes="(max-width: 699px) 34vw, 290px"><img src="assets/img/elder-rabico-480.webp" width="480" height="600" alt="Rabicó the pig, his snout pushed between the rails of a fence" loading="lazy" decoding="async"></picture>
+            <div class="say"><p class="say-name">Rabicó</p><p class="say-line">I didn&#x27;t see the beast. But I almost saw it.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ACT II ============ -->
+    <section class="act" id="legends" aria-labelledby="act2-title">
+      <div class="card">
+        <picture><source type="image/avif" srcset="assets/img/act-legends-800.avif 800w, assets/img/act-legends-1280.avif 1280w, assets/img/act-legends-1920.avif 1920w" sizes="100vw"><img class="card-img" src="assets/img/act-legends-1920.webp" srcset="assets/img/act-legends-800.webp 800w, assets/img/act-legends-1280.webp 1280w, assets/img/act-legends-1920.webp 1920w" sizes="100vw" width="1920" height="817" alt="The Lobisomem, a gaunt grey werewolf, prowling on all fours inside a corral under a starry sky" loading="lazy" decoding="async"></picture>
+        <div class="card-text wrap">
+          <p class="card-act">Act II · The legends</p>
+          <h2 class="card-line" id="act2-title">And the legends came<br>for the children.</h2>
+        </div>
+      </div>
+
+      <div class="wrap cabinet">
+        <p class="cabinet-intro">Every legend you meet goes into the cabinet: what folk say about it, and what you saw with your own eyes. Beating one does not kill it. It gives it back its human name.</p>
+
+        <nav class="shelf" aria-label="The cabinet of legends">
+          <a class="door" href="#lobisomem" style="--acc: var(--acc-lobisomem)"><img src="assets/img/thumb-lobisomem-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Lobisomem</span></a>
+          <a class="door" href="#cuca" style="--acc: var(--acc-cuca)"><img src="assets/img/thumb-cuca-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Cuca</span></a>
+          <a class="door" href="#boitata" style="--acc: var(--acc-boitata)"><img src="assets/img/thumb-boitata-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Boitatá</span></a>
+          <a class="door" href="#mapinguari" style="--acc: var(--acc-mapinguari)"><img src="assets/img/thumb-mapinguari-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Mapinguari</span></a>
+          <a class="door door-unseen" href="#saci" style="--acc: var(--fio)"><img src="assets/img/thumb-saci-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Saci</span></a>
+          <span class="door door-shut" aria-hidden="true"><i class="bow"></i></span>
+          <span class="door door-shut" aria-hidden="true"><i class="bow"></i></span>
+        </nav>
+        <p class="shelf-note">The rest of the cabinet is still tied shut.</p>
+
+        <article class="legend" id="lobisomem" style="--acc: var(--acc-lobisomem)" aria-labelledby="lobisomem-name">
+          <div class="legend-stage loop-wrap">
+            <video class="loop" muted loop playsinline preload="none" poster="assets/img/poster-lobisomem-800.webp" data-src="assets/video/lobisomem" width="800" height="450" aria-label="Gameplay: the Lobisomem lunges at the wanderer inside the corral, a veil of blue mist across the gate"></video>
+            <button class="loop-toggle" type="button" aria-pressed="false" data-pause="Pause this footage" data-play="Play this footage" aria-label="Pause this footage"></button>
+          </div>
+          <div class="legend-text">
+            <p class="legend-chip">In the Act 1 demo · the corral</p>
+            <p class="legend-was"><s>Lobisomem</s></p>
+            <h3 class="legend-name" id="lobisomem-name">The Seventh Son</h3>
+            <p class="legend-quote">Six brothers before him. The seventh time, the mother told no one.</p>
+            <dl class="legend-facts">
+              <div><dt>What they say</dt><dd>Of seven sons in a row, the seventh is born owing. Every Thursday into Friday, at midnight, he goes out by the crossroads. Prayer doesn&#x27;t undo it. Blood does.</dd></div>
+              <div><dt>What you saw</dt><dd>He was at the trough, his back to you, and when he turned he was beast entire. He ran as no legend runs, always closing the distance.</dd></div>
+              <div><dt>In the world</dt><dd>He never walks slowly. Not even when he should.</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="legend legend-flip" id="cuca" style="--acc: var(--acc-cuca)" aria-labelledby="cuca-name">
+          <div class="legend-stage loop-wrap">
+            <video class="loop" muted loop playsinline preload="none" poster="assets/img/poster-cuca-800.webp" data-src="assets/video/cuca" width="800" height="326" aria-label="Cutscene: the Cuca, in a pointed hat, turns from her shelf of bottles"></video>
+            <button class="loop-toggle" type="button" aria-pressed="false" data-pause="Pause this footage" data-play="Play this footage" aria-label="Pause this footage"></button>
+          </div>
+          <div class="legend-text">
+            <p class="legend-chip">In the Act 1 demo · the prologue</p>
+            <h3 class="legend-name" id="cuca-name">Cuca</h3>
+            <p class="legend-epithet">the Witch of the Lair</p>
+            <p class="legend-quote">Hush, little baby, the Cuca is coming to get you. Papa went to the fields, Mama went to work.</p>
+            <dl class="legend-facts">
+              <div><dt>What they say</dt><dd>Before she had a face, the Cuca already had a voice: the threat the household sings, tenderly, to put someone to sleep. They say she sleeps only one night in every seven years.</dd></div>
+              <div><dt>What you saw</dt><dd>Far from the circle, on a bed of straw, an eye opened. No one there was sleepy. She sang them to sleep anyway.</dd></div>
+              <div><dt>In the world</dt><dd>She sleeps in a lair in the hills. Her sleep cost a whole circle.</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <div class="legend-pair">
+          <article class="legend legend-stack" id="boitata" style="--acc: var(--acc-boitata)" aria-labelledby="boitata-name">
+            <div class="legend-stage loop-wrap">
+              <video class="loop" muted loop playsinline preload="none" poster="assets/img/poster-boitata-800.webp" data-src="assets/video/boitata" width="800" height="450" aria-label="Gameplay: the Boitatá, a serpent of fire, rears over the wanderer in a burnt field"></video>
+              <button class="loop-toggle" type="button" aria-pressed="false" data-pause="Pause this footage" data-play="Play this footage" aria-label="Pause this footage"></button>
+            </div>
+            <div class="legend-text">
+              <p class="legend-chip is-bound">Beyond the demo · still enchanted</p>
+              <h3 class="legend-name" id="boitata-name">Boitatá</h3>
+              <p class="legend-epithet">the Serpent of Fire</p>
+              <p class="legend-quote">Nothing of it is seen but a glittering torch running low along the ground. What it may be, no one knows for certain.</p>
+              <dl class="legend-facts">
+                <div><dt>What they say</dt><dd>Before she was a snake, she was only fire: a torch running low across the field. Whoever stands still, eyes shut and not breathing, she lets pass.</dd></div>
+                <div><dt>What you saw</dt><dd>First came the torch, running low in the distance: the light before the body. Then the hiss, and the whole serpent lighting up stretch by stretch, eye by eye.</dd></div>
+                <div><dt>In the world</dt><dd>The field remembers who burned it.</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="legend legend-stack" id="mapinguari" style="--acc: var(--acc-mapinguari)" aria-labelledby="mapinguari-name">
+            <div class="legend-stage loop-wrap">
+              <video class="loop" muted loop playsinline preload="none" poster="assets/img/poster-mapinguari-800.webp" data-src="assets/video/mapinguari" width="800" height="450" aria-label="Gameplay: the Mapinguari swings a long arm at the wanderer in a forest clearing"></video>
+              <button class="loop-toggle" type="button" aria-pressed="false" data-pause="Pause this footage" data-play="Play this footage" aria-label="Pause this footage"></button>
+            </div>
+            <div class="legend-text">
+              <p class="legend-chip is-bound">Beyond the demo · still enchanted</p>
+              <h3 class="legend-name" id="mapinguari-name">Mapinguari</h3>
+              <p class="legend-epithet">the Guardian of the Forest</p>
+              <p class="legend-quote">It isn&#x27;t the hide that kills. It&#x27;s what you do while it holds.</p>
+              <dl class="legend-facts">
+                <div><dt>What they say</dt><dd>They say his skin can&#x27;t be pierced. Not by knife, nor arrow, nor bullet. Only one place gives, near the navel. And where the mouth is.</dd></div>
+                <div><dt>What you saw</dt><dd>It was in one of his wide, heavy swings, the body turning, that the belly showed. And the belly had a mouth.</dd></div>
+                <div><dt>In the world</dt><dd>The hide takes everything. The belly doesn&#x27;t.</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <article class="unseen" id="saci" aria-labelledby="saci-name">
+          <svg class="eye unseen-eye" viewBox="0 0 120 112" aria-hidden="true"><path class="eye-ball" d="M60 2C100 2 118 22 118 56s-18 54-58 54S2 90 2 56 20 2 60 2Z"/><path class="eye-lid" d="M22 59Q60 70 98 59Q60 83 22 59Z"/><path class="eye-lash" d="M35 66l-2.5 14 7-12.6zM46.4 69.2l.5 14.8 4.1-13.6zM57.8 70.8l3.2 14.7 1.4-14.7zM69.2 70.4l6.8 13.6-2.3-14.8zM80.6 67.6l10.4 11.9-6-13.7z"/></svg>
+          <div class="unseen-text">
+            <p class="legend-chip is-bound">Heard of, not yet seen</p>
+            <h3 class="unseen-name" id="saci-name">Saci <span>the Master of the Whirlwind</span></h3>
+            <p class="legend-quote">Take the red cap off his head, and he loses his way back.</p>
+            <p class="unseen-world">He vanishes into the whirlwind, laughs before vanishing and laughs again when he reappears.</p>
+          </div>
+        </article>
+      </div>
+
+      <aside class="gate" aria-labelledby="gate-title">
+        <div class="wrap gate-in">
+          <div>
+            <h2 class="gate-title" id="gate-title">Be there when the gate opens.</h2>
+            <p class="gate-text">The Act 1 demo is not public yet. There is no date and no store page. New footage and the opening day go out first on TikTok.</p>
+          </div>
+          <div class="cta">
+            <a class="btn btn-big" href="https://www.tiktok.com/@causostudio" rel="noopener">Follow on TikTok</a>
+            <a class="btn btn-ghost btn-play" href="https://youtu.be/15CJXCvY8XA" data-trailer="15CJXCvY8XA"><span class="play" aria-hidden="true"></span>Watch the gameplay trailer</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ============ ACT III ============ -->
+    <section class="act" id="fight" aria-labelledby="act3-title">
+      <div class="card">
+        <picture><source type="image/avif" srcset="assets/img/act-fight-800.avif 800w, assets/img/act-fight-1280.avif 1280w, assets/img/act-fight-1920.avif 1920w" sizes="100vw"><img class="card-img" src="assets/img/act-fight-1920.webp" srcset="assets/img/act-fight-800.webp 800w, assets/img/act-fight-1280.webp 1280w, assets/img/act-fight-1920.webp 1920w" sizes="100vw" width="1920" height="804" alt="The Boitatá lowers its burning head over the wanderer in a scorched field" loading="lazy" decoding="async"></picture>
+        <div class="card-text wrap">
+          <p class="card-act">Act III · The fight</p>
+          <h2 class="card-line" id="act3-title">Read. Parry. Punish.</h2>
+        </div>
+      </div>
+
+      <div class="wrap fight-top">
+        <h3 class="head">Slow hands lose.<br>So do greedy ones.</h3>
+        <div class="fight-lead">
+          <p>Every exchange is a reading. Stamina pays for each swing, each dodge and each raised guard. Parry the blow you can read, and when the opening shows, drive the critical strike home.</p>
+          <p>Bosses change as they bleed. What worked in the first minute will get you killed in the third.</p>
+          <p class="story-more"><a class="text-play" href="https://youtu.be/15CJXCvY8XA" data-trailer="15CJXCvY8XA"><span class="play" aria-hidden="true"></span>Watch the gameplay trailer <small>1:32</small></a></p>
+        </div>
+      </div>
+
+      <div class="wrap pillars">
+        <article class="pillar pillar-combat">
+          <div class="pillar-media loop-wrap">
+            <video class="loop" muted loop playsinline preload="none" poster="assets/img/poster-combat-800.webp" data-src="assets/video/combat" width="800" height="450" aria-label="Gameplay: the wanderer parries the Mapinguari, a red mark opens on its belly and the critical strike lands"></video>
+            <button class="loop-toggle" type="button" aria-pressed="false" data-pause="Pause this footage" data-play="Play this footage" aria-label="Pause this footage"></button>
+          </div>
+          <div class="pillar-text">
+            <h3 class="label">The opening</h3>
+            <p>Break a legend&#x27;s balance and a red mark opens on its body. That is your one clean strike. Miss the moment and it closes.</p>
+          </div>
+        </article>
+
+        <article class="pillar pillar-arsenal">
+          <div class="pillar-text">
+            <h3 class="label">A humble arsenal</h3>
+            <p class="arsenal-lead">No swords here. What the farm had is what you carry.</p>
+          </div>
+          <ul class="arsenal">
+            <li><img src="assets/img/item-facao.webp" width="172" height="172" alt="" loading="lazy" decoding="async"><b>Brush-Cutting Facão</b><span>Barnabé still calls it a loan.</span></li>
+            <li><img src="assets/img/item-urupema.webp" width="172" height="172" alt="" loading="lazy" decoding="async"><b>Barnabé&#x27;s Urupema</b><span>A straw sieve, held as a shield.</span></li>
+            <li><img src="assets/img/item-knife.webp" width="172" height="172" alt="" loading="lazy" decoding="async"><b>Bleeding Knife</b><span>At the bottom of a trunk.</span></li>
+            <li><img src="assets/img/item-hoe.webp" width="172" height="172" alt="" loading="lazy" decoding="async"><b>Weeding Hoe</b><span>Kept behind the door, clean.</span></li>
+            <li><img src="assets/img/item-slingshot.webp" width="340" height="340" alt="" loading="lazy" decoding="async"><b>Pedrinho&#x27;s Slingshot</b><span>Seven notches on the handle.</span></li>
+            <li class="is-food"><img src="assets/img/item-honey.webp" width="172" height="172" alt="" loading="lazy" decoding="async"><b>Jataí Honey</b><span>Closes cuts.</span></li>
+            <li class="is-food"><img src="assets/img/item-rapadura.webp" width="172" height="172" alt="" loading="lazy" decoding="async"><b>Rapadura</b><span>Gives back your breath.</span></li>
+          </ul>
+        </article>
+
+        <article class="pillar pillar-world">
+          <div class="pillar-media">
+            <picture><source type="image/avif" srcset="assets/img/shot-road-800.avif 800w, assets/img/shot-road-1600.avif 1600w" sizes="(max-width: 960px) 100vw, 290px"><img src="assets/img/shot-road-1600.webp" srcset="assets/img/shot-road-800.webp 800w, assets/img/shot-road-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 290px" width="1600" height="900" alt="The wanderer on a dirt road at night, walking down toward a bonfire burning beside a fence" loading="lazy" decoding="async"></picture>
+          </div>
+          <div class="pillar-text">
+            <h3 class="label">A world that folds back</h3>
+            <p>Farmyards, red clay ravines and corrals stacked over one another. A shortcut opens from the far side and you are standing somewhere you know. Bonfires are the only safe places in the night.</p>
+          </div>
+        </article>
+
+        <article class="pillar pillar-causos">
+          <div class="pillar-media">
+            <a href="assets/img/ui-causos-en-1600.webp" data-zoom><picture><source type="image/avif" srcset="assets/img/ui-causos-en-800.avif 800w, assets/img/ui-causos-en-1600.avif 1600w" sizes="(max-width: 960px) 100vw, 290px"><img src="assets/img/ui-causos-en-1600.webp" srcset="assets/img/ui-causos-en-800.webp 800w, assets/img/ui-causos-en-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 290px" width="1600" height="900" alt="The Causos screen of the game: woodcut chapbooks pinned to a line with clothespins, one of them open to The Sieve in the Whirlwind" loading="lazy" decoding="async"></picture></a>
+          </div>
+          <div class="pillar-text">
+            <h3 class="label">Every legend is a story you keep</h3>
+            <p class="causo-title">The Sieve in the Whirlwind</p>
+            <p>Each <i lang="pt-BR">causo</i> the elders tell becomes a cordel chapbook, cut in woodblock and pinned to your line. Each one keeps what folk say is to be done about it.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ACT IV ============ -->
+    <section class="act" id="demo" aria-labelledby="act4-title">
+      <div class="card card-names">
+        <picture><source type="image/avif" srcset="assets/img/act-demo-en-800.avif 800w, assets/img/act-demo-en-1280.avif 1280w, assets/img/act-demo-en-1920.avif 1920w" sizes="100vw"><img class="card-img" src="assets/img/act-demo-en-1920.webp" srcset="assets/img/act-demo-en-800.webp 800w, assets/img/act-demo-en-1280.webp 1280w, assets/img/act-demo-en-1920.webp 1920w" sizes="100vw" width="1920" height="804" alt="Victory screen on a forest road: the name Lobisomem struck out with a red thread and replaced by The Seventh Son, a man, cold, remembering nothing" loading="lazy" decoding="async"></picture>
+        <div class="card-text wrap">
+          <p class="card-act">Act IV · The demo</p>
+          <h2 class="card-line" id="act4-title">Take back their names.</h2>
+        </div>
+      </div>
+
+      <div class="wrap demo-grid">
+        <div class="demo-main">
+          <h3 class="head">The Act 1 demo</h3>
+          <p class="demo-lead">Twenty to thirty minutes, from the circle of tales to the first great hunt.</p>
+          <ol class="route">
+            <li><b>The circle</b><span>A voiced prologue: the tales at the fire.</span></li>
+            <li><b>The lair</b><span>The Cuca, who heard them.</span></li>
+            <li><b>The waking</b><span>Empty hands, at the edge of the woods.</span></li>
+            <li><b>The Sítio</b><span>The elders, their tools, their remedies.</span></li>
+            <li><b>The road</b><span>The way to the corral, by night.</span></li>
+            <li><b>The corral</b><span>The gate shuts behind you. He is at the trough.</span></li>
+          </ol>
+        </div>
+
+        <aside class="demo-side" id="follow" aria-label="Demo details and how to follow">
+          <dl class="demo-facts">
+            <div><dt>Length</dt><dd>20 to 30 minutes</dd></div>
+            <div><dt>Platforms</dt><dd>Windows · macOS</dd></div>
+            <div><dt>Interface, subtitles and voices</dt><dd><span lang="en">English</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="es">Español</span> · <span lang="ja">日本語</span></dd></div>
+            <div><dt>Release</dt><dd>In development. No date or store page yet.</dd></div>
+          </dl>
+          <div class="cta">
+            <a class="btn btn-big" href="https://www.tiktok.com/@causostudio" rel="noopener">Follow on TikTok</a>
+            <p class="cta-note">The Act 1 demo is not public yet. There is no date and no store page. New footage and the opening day go out first on TikTok.</p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="wrap tongues">
+        <div class="tongues-text">
+          <h3 class="label" id="tongues-title">Told in four languages</h3>
+          <p>The whole demo plays in English, Brazilian Portuguese, Spanish and Japanese: interface, subtitles and voices.</p>
+          <div class="tongues-tabs" role="group" aria-label="Show the Legends screen in">
+            <button type="button" aria-pressed="true" class="is-on" data-tongue="en" lang="en">English</button>
+            <button type="button" aria-pressed="false" data-tongue="pt-br" lang="pt-BR">Português</button>
+            <button type="button" aria-pressed="false" data-tongue="es" lang="es">Español</button>
+            <button type="button" aria-pressed="false" data-tongue="ja" lang="ja">日本語</button>
+          </div>
+        </div>
+        <div class="tongues-shot" id="tongues-shot" data-base="assets/img/ui-legends-">
+          <a href="assets/img/ui-legends-en-1600.webp" data-zoom><picture><source type="image/avif" srcset="assets/img/ui-legends-en-800.avif 800w, assets/img/ui-legends-en-1600.avif 1600w" sizes="(max-width: 960px) 100vw, 690px"><img class="tongues-img" src="assets/img/ui-legends-en-1600.webp" srcset="assets/img/ui-legends-en-800.webp 800w, assets/img/ui-legends-en-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 690px" width="1600" height="900" alt="The Legends screen of the game: a dark green cabinet with the Lobisomem inside, his name struck out and replaced by The Seventh Son" loading="lazy" decoding="async"></picture></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STILLS ============ -->
+    <section class="stills" id="stills" aria-labelledby="stills-title">
+      <div class="wrap">
+        <h2 class="label" id="stills-title">Stills from the game</h2>
+        <ul class="stills-grid" id="stills-grid">
+          <li><a data-zoom href="assets/img/shot-lobisomem-1600.webp"><picture><source type="image/avif" srcset="assets/img/shot-lobisomem-800.avif 800w, assets/img/shot-lobisomem-1600.avif 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"><img src="assets/img/shot-lobisomem-1600.webp" srcset="assets/img/shot-lobisomem-800.webp 800w, assets/img/shot-lobisomem-1600.webp 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px" width="1600" height="900" alt="The Lobisomem stands over the wanderer in the corral at night, his health bar across the bottom of the screen" loading="lazy" decoding="async"></picture></a></li>
+          <li><a data-zoom href="assets/img/poster-gameplay-1600.webp"><picture><source type="image/avif" srcset="assets/img/poster-gameplay-800.avif 800w, assets/img/poster-gameplay-1280.avif 1280w, assets/img/poster-gameplay-1600.avif 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"><img src="assets/img/poster-gameplay-1600.webp" srcset="assets/img/poster-gameplay-800.webp 800w, assets/img/poster-gameplay-1280.webp 1280w, assets/img/poster-gameplay-1600.webp 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px" width="1600" height="900" alt="The wanderer faces the Boitatá, a serpent of fire coiled in a burnt field" loading="lazy" decoding="async"></picture></a></li>
+          <li><a data-zoom href="assets/img/shot-mapinguari-1600.webp"><picture><source type="image/avif" srcset="assets/img/shot-mapinguari-800.avif 800w, assets/img/shot-mapinguari-1600.avif 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"><img src="assets/img/shot-mapinguari-1600.webp" srcset="assets/img/shot-mapinguari-800.webp 800w, assets/img/shot-mapinguari-1600.webp 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px" width="1600" height="900" alt="The Mapinguari, mouth open in its belly, closing on the wanderer in a forest clearing" loading="lazy" decoding="async"></picture></a></li>
+          <li><a data-zoom href="assets/img/poster-story-1280.webp"><picture><source type="image/avif" srcset="assets/img/poster-story-800.avif 800w, assets/img/poster-story-1280.avif 1280w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"><img src="assets/img/poster-story-1280.webp" srcset="assets/img/poster-story-800.webp 800w, assets/img/poster-story-1280.webp 1280w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px" width="1280" height="720" alt="Pedrinho, Narizinho and the doll Emília by the bench in the farmyard, listening" loading="lazy" decoding="async"></picture></a></li>
+          <li><a data-zoom href="assets/img/ui-title-en-1600.webp"><picture><source type="image/avif" srcset="assets/img/ui-title-en-800.avif 800w, assets/img/ui-title-en-1600.avif 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"><img src="assets/img/ui-title-en-1600.webp" srcset="assets/img/ui-title-en-800.webp 800w, assets/img/ui-title-en-1600.webp 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px" width="1600" height="900" alt="The title screen: the farmhouse at night, a fire in the yard, the QUEBRANTO logo with a closed eye for its last letter" loading="lazy" decoding="async"></picture></a></li>
+          <li><a data-zoom href="assets/img/ui-inventory-en-1600.webp"><picture><source type="image/avif" srcset="assets/img/ui-inventory-en-800.avif 800w, assets/img/ui-inventory-en-1600.avif 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"><img src="assets/img/ui-inventory-en-1600.webp" srcset="assets/img/ui-inventory-en-800.webp 800w, assets/img/ui-inventory-en-1600.webp 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px" width="1600" height="900" alt="The inventory, laid out like a table with crochet doilies: slingshot, sieve, bush knife, bleeding knife, hoe, honey and rapadura" loading="lazy" decoding="async"></picture></a></li>
+          <li><a data-zoom href="assets/img/ui-legends-en-1600.webp"><picture><source type="image/avif" srcset="assets/img/ui-legends-en-800.avif 800w, assets/img/ui-legends-en-1600.avif 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"><img src="assets/img/ui-legends-en-1600.webp" srcset="assets/img/ui-legends-en-800.webp 800w, assets/img/ui-legends-en-1600.webp 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px" width="1600" height="900" alt="The Legends screen: a dark green cabinet with the Lobisomem inside, his name struck out and replaced by The Seventh Son" loading="lazy" decoding="async"></picture></a></li>
+          <li><a data-zoom href="assets/img/ui-causos-en-1600.webp"><picture><source type="image/avif" srcset="assets/img/ui-causos-en-800.avif 800w, assets/img/ui-causos-en-1600.avif 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"><img src="assets/img/ui-causos-en-1600.webp" srcset="assets/img/ui-causos-en-800.webp 800w, assets/img/ui-causos-en-1600.webp 1600w" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px" width="1600" height="900" alt="The Causos screen: woodcut chapbooks pinned to a line, one open to The Sieve in the Whirlwind" loading="lazy" decoding="async"></picture></a></li>
+        </ul>
+        <p class="stills-hint">Select a still to see it larger.</p>
       </div>
     </section>
   </main>
-  <footer class="wrap footer">
-    <a class="wordmark" href="#inicio">Quebranto</a>
-    <p data-i18n="credit">An independent game by Vitor Martins</p>
-    <a href="https://www.tiktok.com/@causostudio">TikTok</a>
-    <a href="mailto:causostudio@gmail.com">causostudio@gmail.com</a>
+
+  <!-- ============ CREDITS ============ -->
+  <footer class="credits" id="credits">
+    <div class="wrap credits-in">
+      <p class="logo logo-small"><span class="vh">QUEBRANTO</span><span aria-hidden="true">QUEBRANT</span><svg class="eye eye-awake js-eye" data-eye="end" viewBox="0 0 120 112" aria-hidden="true"><defs><clipPath id="eye-slit"><path class="eye-lid" d="M22 59Q60 22 98 59Q60 83 22 59Z"/></clipPath><radialGradient id="eye-gold" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd76a"/><stop offset=".62" stop-color="#e9a23b"/><stop offset="1" stop-color="#8a5210"/></radialGradient></defs><path class="eye-ball" d="M60 2C100 2 118 22 118 56s-18 54-58 54S2 90 2 56 20 2 60 2Z"/><path class="eye-lid" d="M22 59Q60 22 98 59Q60 83 22 59Z"/><g clip-path="url(#eye-slit)"><g class="eye-iris"><circle cx="60" cy="55" r="25" fill="url(#eye-gold)"/><ellipse cx="60" cy="55" rx="4" ry="21" fill="#060807"/></g></g><path class="eye-lash" d="M35 66l-2.5 14 7-12.6zM46.4 69.2l.5 14.8 4.1-13.6zM57.8 70.8l3.2 14.7 1.4-14.7zM69.2 70.4l6.8 13.6-2.3-14.8zM80.6 67.6l10.4 11.9-6-13.7z"/></svg></p>
+      <p class="credits-line">She is awake now. So are you.</p>
+      <div class="cta cta-center">
+        <a class="btn btn-big btn-play" href="https://youtu.be/15CJXCvY8XA" data-trailer="15CJXCvY8XA"><span class="play" aria-hidden="true"></span>Watch the gameplay trailer</a>
+        <a class="btn btn-ghost" href="https://www.tiktok.com/@causostudio" rel="noopener">Follow on TikTok</a>
+      </div>
+      <dl class="roll">
+        <div><dt>A game by</dt><dd><a href="https://causostudio.com.br/" rel="noopener">Causo Studio</a></dd></div>
+        <div><dt>Trailers</dt><dd><a href="https://youtu.be/15CJXCvY8XA" rel="noopener">Gameplay</a> · <a href="https://youtu.be/ucA--rcyWEM" rel="noopener">Story</a></dd></div>
+        <div><dt>Contact</dt><dd><a href="mailto:causostudio@gmail.com" id="email">causostudio@gmail.com</a> <button class="copy" type="button" data-copy="causostudio@gmail.com" data-done="Copied" hidden>Copy</button></dd></div>
+        <div><dt>Press, festivals, curators</dt><dd>Write to the same address.</dd></div>
+        <div><dt>This page in</dt><dd class="roll-langs"><a href="./" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a><a href="pt-br/" lang="pt-BR" hreflang="pt-BR" data-lang="pt-br">Português</a><a href="es/" lang="es" hreflang="es" data-lang="es">Español</a><a href="ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></dd></div>
+      </dl>
+      <details class="ai">
+        <summary>How AI is used in this game</summary>
+        <p>Some of the 3D models, textures and animations were generated with Meshy, an AI tool, and the voices in this build with AI voice models. Rigging, animation, editing and integration were done by the developer.</p>
+      </details>
+      <p class="fine">Inspired by the work of Monteiro Lobato, now in the public domain. © 2026 Causo Studio. QUEBRANTO is in development; everything shown is work in progress. Typefaces Alegreya, Alegreya Sans, Atkinson Hyperlegible Next and Bahianita, under the SIL Open Font License.</p>
+    </div>
+    <div class="studio">
+      <div class="wrap studio-in">
+        <img class="studio-xilo" src="assets/img/xilo-lugares.webp" width="641" height="145" alt="Woodcut from the game: a farmhouse and a chapel under a moon and stars" loading="lazy" decoding="async">
+        <div class="studio-text">
+          <p class="studio-kicker">Where it comes from</p>
+          <p class="studio-line">A causo is a tale told out loud, and never the same way twice.</p>
+          <p>QUEBRANTO is made in Brazil by Causo Studio, from the stories told around the fire.</p>
+        </div>
+        <a class="studio-link" href="https://causostudio.com.br/" rel="noopener">Visit Causo Studio <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
   </footer>
+
+  <!-- trailer player and still viewer -->
+  <dialog class="screen" id="player" aria-label="Trailer" data-title="QUEBRANTO trailer">
+    <div class="lids" aria-hidden="true"><i></i><i></i></div>
+    <form method="dialog"><button class="screen-close" aria-label="Close the trailer">Close <kbd aria-hidden="true">Esc</kbd></button></form>
+    <div class="screen-frame" id="player-frame"></div>
+    <p class="screen-alt"><a id="player-link" href="https://youtu.be/15CJXCvY8XA" rel="noopener">Open on YouTube instead</a></p>
+  </dialog>
+  <dialog class="screen" id="viewer" aria-label="Still viewer">
+    <form method="dialog"><button class="screen-close" aria-label="Close">Close <kbd aria-hidden="true">Esc</kbd></button></form>
+    <div class="viewer-stage">
+      <button class="viewer-nav" id="viewer-prev" type="button" aria-label="Previous still"><span aria-hidden="true">←</span></button>
+      <div class="viewer-scroll" tabindex="0"><img id="viewer-img" alt=""></div>
+      <button class="viewer-nav" id="viewer-next" type="button" aria-label="Next still"><span aria-hidden="true">→</span></button>
+    </div>
+    <p class="viewer-count" id="viewer-count" aria-live="polite" data-of="of"></p>
+  </dialog>
+
+  <!-- shown once, only when the browser prefers another language of this site; never a redirect -->
+  <div class="suggest" id="suggest" role="region" aria-label="Language" hidden>
+    <p id="suggest-text"></p>
+    <a class="btn btn-small" id="suggest-go" href="#"></a>
+    <button class="suggest-x" id="suggest-x" type="button"><span aria-hidden="true">×</span></button>
+  </div>
+  <script type="application/json" id="lang-data">{"current": "en", "langs": [{"code": "en", "match": "en", "href": "./", "text": "This page is also available in English.", "go": "Read in English", "dismiss": "Dismiss", "html_lang": "en"}, {"code": "pt-br", "match": "pt", "href": "pt-br/", "text": "Esta página também existe em português.", "go": "Ler em português", "dismiss": "Dispensar", "html_lang": "pt-BR"}, {"code": "es", "match": "es", "href": "es/", "text": "Esta página también está en español.", "go": "Leer en español", "dismiss": "Cerrar", "html_lang": "es"}, {"code": "ja", "match": "ja", "href": "ja/", "text": "このページは日本語でも読めます。", "go": "日本語で読む", "dismiss": "閉じる", "html_lang": "ja"}]}</script>
+  <script src="assets/js/site.js?v=22010115" defer></script>
 </body>
 </html>

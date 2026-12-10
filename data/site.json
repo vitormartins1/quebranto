@@ -1,0 +1,32 @@
+{
+  "_leia": "O ÚNICO lugar dos links e interruptores do site. Preencha um link vazio (\"\") e rode: python3 tools/build.py. A fila do botão principal é demo > steam > itch > newsletter: o primeiro preenchido vira o botão da barra, do bilhete da demo e do meio da página.",
+  "base_url": "https://quebranto.causostudio.com.br",
+  "links": {
+    "demo": "",
+    "steam": "",
+    "itch": "",
+    "newsletter": "",
+    "discord": "",
+    "presskit": "",
+    "youtube_channel": "",
+    "tiktok": "https://www.tiktok.com/@causostudio",
+    "studio": "https://causostudio.com.br/",
+    "email": "causostudio@gmail.com"
+  },
+  "trailers": {
+    "gameplay": { "id": "15CJXCvY8XA", "duration": "1:32", "iso": "PT1M32S", "upload_date": "2026-12-04T15:03:59-08:00" },
+    "story":    { "id": "ucA--rcyWEM", "duration": "1:24", "iso": "PT1M24S", "upload_date": "2026-12-05T16:42:04-08:00" }
+  },
+  "flags": {
+    "ai_note": true,
+    "lobato_credit": true
+  },
+  "_prova": "Prova social (selo de festival, citação de imprensa, número). Vazio = a faixa não aparece. Exemplo de item: {\"text\": {\"en\": \"...\", \"pt-br\": \"...\", \"es\": \"...\", \"ja\": \"...\"}, \"source\": \"Nome do festival ou do veículo\"}",
+  "proof": [],
+  "languages": [
+    { "code": "en",    "dir": "",       "html_lang": "en",    "og_locale": "en_US", "label": "English",   "short": "EN" },
+    { "code": "pt-br", "dir": "pt-br/", "html_lang": "pt-BR", "og_locale": "pt_BR", "label": "Português", "short": "PT" },
+    { "code": "es",    "dir": "es/",    "html_lang": "es",    "og_locale": "es_419", "label": "Español",  "short": "ES" },
+    { "code": "ja",    "dir": "ja/",    "html_lang": "ja",    "og_locale": "ja_JP", "label": "日本語",     "short": "日本語" }
+  ]
+}

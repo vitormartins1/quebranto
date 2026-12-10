@@ -1,0 +1,8 @@
+Fonts of the QUEBRANTO landing page: subsets (woff2) of the typefaces used by the game's interface.
+All of them are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+
+Alegreya            Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya)
+Alegreya Sans       Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
+Atkinson Hyperlegible Next   Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors (https://github.com/googlefonts/atkinson-hyperlegible-next)
+Bahianita           Copyright 2019 The Bahianita Project Authors (https://github.com/Omnibus-Type/Bahianita)
+Noto Serif JP       Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'

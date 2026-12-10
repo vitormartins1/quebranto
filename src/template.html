@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="{{html_lang}}" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{meta.title}}</title>
+  <meta name="description" content="{{meta.description}}">
+  <meta name="theme-color" content="#0b0e0c">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="{{url}}">
+{{#each alternates}}  <link rel="alternate" hreflang="{{this.hreflang}}" href="{{this.url}}">
+{{/each}}  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="QUEBRANTO">
+  <meta property="og:title" content="{{meta.og_title}}">
+  <meta property="og:description" content="{{meta.og_description}}">
+  <meta property="og:url" content="{{url}}">
+  <meta property="og:image" content="{{og_image}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{meta.og_image_alt}}">
+  <meta property="og:locale" content="{{og_locale}}">
+{{#each og_alternates}}  <meta property="og:locale:alternate" content="{{this}}">
+{{/each}}  <meta property="og:video" content="https://www.youtube.com/embed/{{trailer.gameplay.id}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{meta.og_title}}">
+  <meta name="twitter:description" content="{{meta.og_description}}">
+  <meta name="twitter:image" content="{{og_image}}">
+  <meta name="twitter:image:alt" content="{{meta.og_image_alt}}">
+  <link rel="icon" href="{{root}}assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{{root}}assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="{{root}}assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="{{root}}site.webmanifest">
+  <link rel="preload" as="font" type="font/woff2" href="{{root}}assets/fonts/Alegreya-Black.woff2" crossorigin>
+  <link rel="preload" as="image" type="image/avif" href="{{root}}assets/img/hero-plate-1920.avif" imagesrcset="{{root}}assets/img/hero-plate-1280.avif 1280w, {{root}}assets/img/hero-plate-1920.avif 1920w" imagesizes="100vw" media="(min-width: 700px) and (prefers-reduced-motion: no-preference)" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" href="{{root}}assets/img/hero-plate-m-800.avif" media="(max-width: 699px) and (prefers-reduced-motion: no-preference)" fetchpriority="high">
+  <link rel="stylesheet" href="{{root}}assets/css/site.css?v={{version}}">
+  <script>document.documentElement.className = 'js';</script>
+  <script type="application/ld+json">{{{json_ld}}}</script>
+</head>
+<body>
+  <a class="skip" href="#trailers">{{nav.skip}}</a>
+
+  <header class="bar" id="bar">
+    <a class="bar-mark" href="#top" aria-label="{{nav.home}}">
+      <svg class="eye js-eye" data-eye="scroll" viewBox="0 0 120 112" aria-hidden="true"><path class="eye-ball" d="M60 2C100 2 118 22 118 56s-18 54-58 54S2 90 2 56 20 2 60 2Z"/><path class="eye-lid" d="M22 59Q60 70 98 59Q60 83 22 59Z"/><path class="eye-lash" d="M35 66l-2.5 14 7-12.6zM46.4 69.2l.5 14.8 4.1-13.6zM57.8 70.8l3.2 14.7 1.4-14.7zM69.2 70.4l6.8 13.6-2.3-14.8zM80.6 67.6l10.4 11.9-6-13.7z"/></svg>
+      <span class="bar-word" aria-hidden="true">Quebranto</span>
+    </a>
+    <nav class="bar-acts" aria-label="{{nav.acts_label}}">
+      <a href="#story"><span class="act-n">I</span> {{nav.act1}}</a>
+      <a href="#legends"><span class="act-n">II</span> {{nav.act2}}</a>
+      <a href="#fight"><span class="act-n">III</span> {{nav.act3}}</a>
+      <a href="#demo"><span class="act-n">IV</span> {{nav.act4}}</a>
+    </nav>
+    <details class="lang" id="lang">
+      <summary aria-label="{{nav.language}}: {{lang_label}}"><span aria-hidden="true">{{lang_short}}</span></summary>
+      <ul>
+{{#each langs}}        <li><a href="{{this.href}}" lang="{{this.html_lang}}" hreflang="{{this.html_lang}}" data-lang="{{this.code}}"{{#if this.current}} aria-current="page"{{/if}}>{{this.label}}</a></li>
+{{/each}}      </ul>
+    </details>
+    <a class="btn btn-small" href="{{cta.href}}"{{#if cta.external}} rel="noopener"{{/if}}>{{cta.short}}</a>
+  </header>
+
+  <main>
+    <!-- ============ TITLE SCREEN ============ -->
+    <section class="title" id="top" aria-labelledby="logo">
+      <div class="title-media" aria-hidden="true">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce) and (max-width: 699px)" type="image/avif" srcset="{{root}}assets/img/hero-still-m-480.avif">
+          <source media="(prefers-reduced-motion: reduce) and (max-width: 699px)" type="image/webp" srcset="{{root}}assets/img/hero-still-m-480.webp">
+          <source media="(prefers-reduced-motion: reduce)" type="image/avif" srcset="{{root}}assets/img/hero-still-800.avif 800w, {{root}}assets/img/hero-still-1280.avif 1280w" sizes="100vw">
+          <source media="(prefers-reduced-motion: reduce)" type="image/webp" srcset="{{root}}assets/img/hero-still-800.webp 800w, {{root}}assets/img/hero-still-1280.webp 1280w" sizes="100vw">
+          <source media="(max-width: 699px)" type="image/avif" srcset="{{root}}assets/img/hero-plate-m-800.avif">
+          <source media="(max-width: 699px)" type="image/webp" srcset="{{root}}assets/img/hero-plate-m-800.webp">
+          <source type="image/avif" srcset="{{root}}assets/img/hero-plate-1280.avif 1280w, {{root}}assets/img/hero-plate-1920.avif 1920w" sizes="100vw">
+          <source type="image/webp" srcset="{{root}}assets/img/hero-plate-1280.webp 1280w, {{root}}assets/img/hero-plate-1920.webp 1920w" sizes="100vw">
+          <img class="title-plate" id="plate" src="{{root}}assets/img/hero-plate-1920.webp" width="1920" height="1080" alt="" fetchpriority="high" decoding="async">
+        </picture>
+        <video class="title-reel" id="reel" muted loop playsinline preload="none" tabindex="-1" data-src="{{root}}assets/video/hero" data-src-m="{{root}}assets/video/hero-m"></video>
+        <div class="title-shade"></div>
+      </div>
+
+      <div class="title-ui wrap">
+        <div class="title-head">
+          <h1 class="logo" id="logo"><span class="vh">QUEBRANTO</span><span aria-hidden="true">QUEBRANT</span><svg class="eye js-eye" data-eye="hero" viewBox="0 0 120 112" aria-hidden="true"><path class="eye-ball" d="M60 2C100 2 118 22 118 56s-18 54-58 54S2 90 2 56 20 2 60 2Z"/><path class="eye-lid" d="M22 59Q60 70 98 59Q60 83 22 59Z"/><path class="eye-lash" d="M35 66l-2.5 14 7-12.6zM46.4 69.2l.5 14.8 4.1-13.6zM57.8 70.8l3.2 14.7 1.4-14.7zM69.2 70.4l6.8 13.6-2.3-14.8zM80.6 67.6l10.4 11.9-6-13.7z"/></svg></h1>
+          <p class="title-tagline">{{hero.tagline}}</p>
+          <p class="title-genre">{{hero.genre}}</p>
+          <p class="title-hook">{{hero.hook}}</p>
+        </div>
+
+        <div class="title-actions" id="title-actions">
+          <a class="btn btn-big btn-play" href="https://youtu.be/{{trailer.gameplay.id}}" data-trailer="{{trailer.gameplay.id}}"><span class="play" aria-hidden="true"></span>{{hero.gameplay}} <small>{{trailer.gameplay.duration}}</small></a>
+          <a class="btn btn-ghost btn-play" href="https://youtu.be/{{trailer.story.id}}" data-trailer="{{trailer.story.id}}"><span class="play" aria-hidden="true"></span>{{hero.story}} <small>{{trailer.story.duration}}</small></a>
+        </div>
+
+        <div class="title-foot">
+          <ul class="title-status">
+            <li>{{hero.status_demo}}</li>
+            <li>{{hero.status_platforms}}</li>
+            <li>{{hero.status_voices}} <span lang="pt-BR">Português</span>, <span lang="en">English</span>, <span lang="es">Español</span>, <span lang="ja">日本語</span></li>
+          </ul>
+          <p class="reel-cap" id="reel-cap">
+            <span class="reel-cap-label">{{hero.cap_label}}</span>
+            <span class="reel-cap-line is-on" data-cap="plate">{{hero.cap_plate}}</span>
+            <span class="reel-cap-line" data-cap="0" data-from="0" data-to="3.6">{{hero.cap_lobisomem}} <em>{{hero.tag_demo}}</em></span>
+            <span class="reel-cap-line" data-cap="1" data-from="3.6" data-to="7.4">{{hero.cap_boitata}} <em>{{hero.tag_beyond}}</em></span>
+            <span class="reel-cap-line" data-cap="2" data-from="7.4" data-to="99">{{hero.cap_mapinguari}} <em>{{hero.tag_beyond}}</em></span>
+          </p>
+          <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false" data-pause="{{hero.motion_pause}}" data-play="{{hero.motion_play}}" hidden>{{hero.motion_pause}}</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SEE IT MOVE ============ -->
+    <section class="trailers" id="trailers" aria-labelledby="trailers-title">
+      <div class="wrap">
+        <h2 class="label" id="trailers-title">{{trailers.label}}</h2>
+        <div class="trailers-grid">
+          <figure class="trailer trailer-main">
+            <a class="trailer-play" href="https://youtu.be/{{trailer.gameplay.id}}" data-trailer="{{trailer.gameplay.id}}" aria-label="{{trailers.gameplay_aria}}">
+              <x-pic name="poster-gameplay" alt="{{trailers.gameplay_alt}}" sizes="(max-width: 960px) 100vw, 740px">
+              <span class="trailer-btn" aria-hidden="true"></span>
+            </a>
+            <figcaption><b>{{trailers.gameplay_title}} <small>{{trailer.gameplay.duration}}</small></b> {{trailers.gameplay_text}}</figcaption>
+          </figure>
+          <figure class="trailer">
+            <a class="trailer-play" href="https://youtu.be/{{trailer.story.id}}" data-trailer="{{trailer.story.id}}" aria-label="{{trailers.story_aria}}">
+              <x-pic name="poster-story" alt="{{trailers.story_alt}}" sizes="(max-width: 960px) 100vw, 500px">
+              <span class="trailer-btn" aria-hidden="true"></span>
+            </a>
+            <figcaption><b>{{trailers.story_title}} <small>{{trailer.story.duration}}</small></b> {{trailers.story_text}}</figcaption>
+          </figure>
+        </div>
+        <p class="trailers-note">{{trailers.note}}</p>
+      </div>
+    </section>
+
+    <!-- ============ LOGLINE ============ -->
+    <section class="logline" id="about" aria-label="{{about.aria}}">
+      <div class="wrap logline-grid">
+        <div class="gloss">
+          <p class="gloss-word" lang="pt-BR">{{about.word}}</p>
+          <p class="gloss-meta">{{about.word_meta}}</p>
+          <ol class="gloss-def">
+            <li><span>{{{about.def1}}}</span></li>
+            <li><span>{{{about.def2}}}</span></li>
+          </ol>
+          <dl class="gloss-more">
+            <div><dt lang="pt-BR">{{about.causo_word}}</dt><dd>{{about.causo_def}}</dd></div>
+            <div><dt lang="pt-BR">{{about.cordel_word}}</dt><dd>{{about.cordel_def}}</dd></div>
+          </dl>
+          <x-pic name="xilo-gente" alt="{{about.xilo_alt}}" class="gloss-xilo">
+        </div>
+        <div class="pitch">
+          <p class="pitch-lead">{{about.lead}}</p>
+          <p>{{about.text}}</p>
+          <dl class="facts">
+            <div><dt>{{about.genre_dt}}</dt><dd>{{about.genre_dd}}</dd></div>
+            <div><dt>{{about.platforms_dt}}</dt><dd>{{about.platforms_dd}}</dd></div>
+            <div><dt>{{about.langs_dt}}</dt><dd><span lang="en">English</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="es">Español</span> · <span lang="ja">日本語</span></dd></div>
+            <div><dt>{{about.status_dt}}</dt><dd>{{about.status_dd}}</dd></div>
+            <div><dt>{{about.controls_dt}}</dt><dd>{{about.controls_dd}}</dd></div>
+            <div><dt>{{about.studio_dt}}</dt><dd><a href="{{links.studio}}" rel="noopener">Causo Studio</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACT I ============ -->
+    <section class="act" id="story" aria-labelledby="act1-title">
+      <div class="card">
+        <x-pic name="act-lullaby" alt="{{act1.card_alt}}" sizes="100vw" class="card-img">
+        <div class="card-text wrap">
+          <p class="card-act">{{act1.kicker}}</p>
+          <h2 class="card-line" id="act1-title">{{act1.line1}}<br><span>{{act1.line2}}</span></h2>
+        </div>
+      </div>
+
+      <div class="wrap story-grid">
+        <blockquote class="lullaby">
+          <p lang="pt-BR">{{act1.lullaby}}</p>
+          <footer>{{act1.lullaby_gloss}}</footer>
+        </blockquote>
+        <div class="story-copy">
+          <p>{{act1.p1}}</p>
+          <p>{{act1.p2}}</p>
+          <p>{{act1.p3}}</p>
+          <p class="story-more"><a class="text-play" href="https://youtu.be/{{trailer.story.id}}" data-trailer="{{trailer.story.id}}"><span class="play" aria-hidden="true"></span>{{cta.watch_story}} <small>{{trailer.story.duration}}</small></a></p>
+        </div>
+      </div>
+
+      <div class="wrap elders">
+        <h3 class="label" id="elders-title">{{act1.elders_title}}</h3>
+        <ul class="elders-list" aria-labelledby="elders-title">
+          <li class="elder">
+            <x-pic name="elder-benta" alt="{{act1.benta_alt}}" sizes="(max-width: 699px) 34vw, 290px">
+            <div class="say"><p class="say-name">{{act1.benta_name}}</p><p class="say-line">{{act1.benta_line}}</p></div>
+          </li>
+          <li class="elder">
+            <x-pic name="elder-nastacia" alt="{{act1.nastacia_alt}}" sizes="(max-width: 699px) 34vw, 290px">
+            <div class="say"><p class="say-name">{{act1.nastacia_name}}</p><p class="say-line">{{act1.nastacia_line}}</p></div>
+          </li>
+          <li class="elder">
+            <x-pic name="elder-barnabe" alt="{{act1.barnabe_alt}}" sizes="(max-width: 699px) 34vw, 290px">
+            <div class="say"><p class="say-name">{{act1.barnabe_name}}</p><p class="say-line">{{act1.barnabe_line}}</p></div>
+          </li>
+          <li class="elder">
+            <x-pic name="elder-rabico" alt="{{act1.rabico_alt}}" sizes="(max-width: 699px) 34vw, 290px">
+            <div class="say"><p class="say-name">{{act1.rabico_name}}</p><p class="say-line">{{act1.rabico_line}}</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ACT II ============ -->
+    <section class="act" id="legends" aria-labelledby="act2-title">
+      <div class="card">
+        <x-pic name="act-legends" alt="{{act2.card_alt}}" sizes="100vw" class="card-img">
+        <div class="card-text wrap">
+          <p class="card-act">{{act2.kicker}}</p>
+          <h2 class="card-line" id="act2-title">{{act2.line1}}<br>{{act2.line2}}</h2>
+        </div>
+      </div>
+
+      <div class="wrap cabinet">
+        <p class="cabinet-intro">{{act2.intro}}</p>
+
+        <nav class="shelf" aria-label="{{act2.shelf_label}}">
+          <a class="door" href="#lobisomem" style="--acc: var(--acc-lobisomem)"><x-pic name="thumb-lobisomem" alt=""><span>{{act2.lobisomem.name}}</span></a>
+          <a class="door" href="#cuca" style="--acc: var(--acc-cuca)"><x-pic name="thumb-cuca" alt=""><span>{{act2.cuca.name}}</span></a>
+          <a class="door" href="#boitata" style="--acc: var(--acc-boitata)"><x-pic name="thumb-boitata" alt=""><span>{{act2.boitata.name}}</span></a>
+          <a class="door" href="#mapinguari" style="--acc: var(--acc-mapinguari)"><x-pic name="thumb-mapinguari" alt=""><span>{{act2.mapinguari.name}}</span></a>
+          <a class="door door-unseen" href="#saci" style="--acc: var(--fio)"><x-pic name="thumb-saci" alt=""><span>{{act2.saci.name}}</span></a>
+          <span class="door door-shut" aria-hidden="true"><i class="bow"></i></span>
+          <span class="door door-shut" aria-hidden="true"><i class="bow"></i></span>
+        </nav>
+        <p class="shelf-note">{{act2.shelf_note}}</p>
+
+        <article class="legend" id="lobisomem" style="--acc: var(--acc-lobisomem)" aria-labelledby="lobisomem-name">
+          <div class="legend-stage loop-wrap">
+            <video class="loop" muted loop playsinline preload="none" poster="{{root}}assets/img/poster-lobisomem-800.webp" data-src="{{root}}assets/video/lobisomem" width="800" height="450" aria-label="{{act2.lobisomem.video}}"></video>
+            <button class="loop-toggle" type="button" aria-pressed="false" data-pause="{{act2.loop_pause}}" data-play="{{act2.loop_play}}" aria-label="{{act2.loop_pause}}"></button>
+          </div>
+          <div class="legend-text">
+            <p class="legend-chip">{{act2.chip_demo}} · {{act2.lobisomem.where}}</p>
+            <p class="legend-was"><s>{{act2.lobisomem.name}}</s></p>
+            <h3 class="legend-name" id="lobisomem-name">{{act2.lobisomem.back}}</h3>
+            <p class="legend-quote">{{act2.lobisomem.quote}}</p>
+            <dl class="legend-facts">
+              <div><dt>{{act2.say}}</dt><dd>{{act2.lobisomem.say}}</dd></div>
+              <div><dt>{{act2.saw}}</dt><dd>{{act2.lobisomem.saw}}</dd></div>
+              <div><dt>{{act2.world}}</dt><dd>{{act2.lobisomem.world}}</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="legend legend-flip" id="cuca" style="--acc: var(--acc-cuca)" aria-labelledby="cuca-name">
+          <div class="legend-stage loop-wrap">
+            <video class="loop" muted loop playsinline preload="none" poster="{{root}}assets/img/poster-cuca-800.webp" data-src="{{root}}assets/video/cuca" width="800" height="326" aria-label="{{act2.cuca.video}}"></video>
+            <button class="loop-toggle" type="button" aria-pressed="false" data-pause="{{act2.loop_pause}}" data-play="{{act2.loop_play}}" aria-label="{{act2.loop_pause}}"></button>
+          </div>
+          <div class="legend-text">
+            <p class="legend-chip">{{act2.chip_demo}} · {{act2.cuca.where}}</p>
+            <h3 class="legend-name" id="cuca-name">{{act2.cuca.name}}</h3>
+            <p class="legend-epithet">{{act2.cuca.epithet}}</p>
+            <p class="legend-quote">{{act2.cuca.quote}}</p>
+            <dl class="legend-facts">
+              <div><dt>{{act2.say}}</dt><dd>{{act2.cuca.say}}</dd></div>
+              <div><dt>{{act2.saw}}</dt><dd>{{act2.cuca.saw}}</dd></div>
+              <div><dt>{{act2.world}}</dt><dd>{{act2.cuca.world}}</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <div class="legend-pair">
+          <article class="legend legend-stack" id="boitata" style="--acc: var(--acc-boitata)" aria-labelledby="boitata-name">
+            <div class="legend-stage loop-wrap">
+              <video class="loop" muted loop playsinline preload="none" poster="{{root}}assets/img/poster-boitata-800.webp" data-src="{{root}}assets/video/boitata" width="800" height="450" aria-label="{{act2.boitata.video}}"></video>
+              <button class="loop-toggle" type="button" aria-pressed="false" data-pause="{{act2.loop_pause}}" data-play="{{act2.loop_play}}" aria-label="{{act2.loop_pause}}"></button>
+            </div>
+            <div class="legend-text">
+              <p class="legend-chip is-bound">{{act2.chip_beyond}}</p>
+              <h3 class="legend-name" id="boitata-name">{{act2.boitata.name}}</h3>
+              <p class="legend-epithet">{{act2.boitata.epithet}}</p>
+              <p class="legend-quote">{{act2.boitata.quote}}</p>
+              <dl class="legend-facts">
+                <div><dt>{{act2.say}}</dt><dd>{{act2.boitata.say}}</dd></div>
+                <div><dt>{{act2.saw}}</dt><dd>{{act2.boitata.saw}}</dd></div>
+                <div><dt>{{act2.world}}</dt><dd>{{act2.boitata.world}}</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="legend legend-stack" id="mapinguari" style="--acc: var(--acc-mapinguari)" aria-labelledby="mapinguari-name">
+            <div class="legend-stage loop-wrap">
+              <video class="loop" muted loop playsinline preload="none" poster="{{root}}assets/img/poster-mapinguari-800.webp" data-src="{{root}}assets/video/mapinguari" width="800" height="450" aria-label="{{act2.mapinguari.video}}"></video>
+              <button class="loop-toggle" type="button" aria-pressed="false" data-pause="{{act2.loop_pause}}" data-play="{{act2.loop_play}}" aria-label="{{act2.loop_pause}}"></button>
+            </div>
+            <div class="legend-text">
+              <p class="legend-chip is-bound">{{act2.chip_beyond}}</p>
+              <h3 class="legend-name" id="mapinguari-name">{{act2.mapinguari.name}}</h3>
+              <p class="legend-epithet">{{act2.mapinguari.epithet}}</p>
+              <p class="legend-quote">{{act2.mapinguari.quote}}</p>
+              <dl class="legend-facts">
+                <div><dt>{{act2.say}}</dt><dd>{{act2.mapinguari.say}}</dd></div>
+                <div><dt>{{act2.saw}}</dt><dd>{{act2.mapinguari.saw}}</dd></div>
+                <div><dt>{{act2.world}}</dt><dd>{{act2.mapinguari.world}}</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <article class="unseen" id="saci" aria-labelledby="saci-name">
+          <svg class="eye unseen-eye" viewBox="0 0 120 112" aria-hidden="true"><path class="eye-ball" d="M60 2C100 2 118 22 118 56s-18 54-58 54S2 90 2 56 20 2 60 2Z"/><path class="eye-lid" d="M22 59Q60 70 98 59Q60 83 22 59Z"/><path class="eye-lash" d="M35 66l-2.5 14 7-12.6zM46.4 69.2l.5 14.8 4.1-13.6zM57.8 70.8l3.2 14.7 1.4-14.7zM69.2 70.4l6.8 13.6-2.3-14.8zM80.6 67.6l10.4 11.9-6-13.7z"/></svg>
+          <div class="unseen-text">
+            <p class="legend-chip is-bound">{{act2.saci.chip}}</p>
+            <h3 class="unseen-name" id="saci-name">{{act2.saci.name}} <span>{{act2.saci.epithet}}</span></h3>
+            <p class="legend-quote">{{act2.saci.quote}}</p>
+            <p class="unseen-world">{{act2.saci.world}}</p>
+          </div>
+        </article>
+      </div>
+
+      <aside class="gate" aria-labelledby="gate-title">
+        <div class="wrap gate-in">
+          <div>
+            <h2 class="gate-title" id="gate-title">{{gate.title}}</h2>
+            <p class="gate-text">{{gate.text_now}}</p>
+          </div>
+          <div class="cta">
+            <a class="btn btn-big" href="{{cta.main_href}}" rel="noopener">{{cta.main_label}}</a>
+            <a class="btn btn-ghost btn-play" href="https://youtu.be/{{trailer.gameplay.id}}" data-trailer="{{trailer.gameplay.id}}"><span class="play" aria-hidden="true"></span>{{cta.watch_gameplay}}</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ============ ACT III ============ -->
+    <section class="act" id="fight" aria-labelledby="act3-title">
+      <div class="card">
+        <x-pic name="act-fight" alt="{{act3.card_alt}}" sizes="100vw" class="card-img">
+        <div class="card-text wrap">
+          <p class="card-act">{{act3.kicker}}</p>
+          <h2 class="card-line" id="act3-title">{{act3.line1}}</h2>
+        </div>
+      </div>
+
+      <div class="wrap fight-top">
+        <h3 class="head">{{act3.head1}}<br>{{act3.head2}}</h3>
+        <div class="fight-lead">
+          <p>{{act3.p1}}</p>
+          <p>{{act3.p2}}</p>
+          <p class="story-more"><a class="text-play" href="https://youtu.be/{{trailer.gameplay.id}}" data-trailer="{{trailer.gameplay.id}}"><span class="play" aria-hidden="true"></span>{{cta.watch_gameplay}} <small>{{trailer.gameplay.duration}}</small></a></p>
+        </div>
+      </div>
+
+      <div class="wrap pillars">
+        <article class="pillar pillar-combat">
+          <div class="pillar-media loop-wrap">
+            <video class="loop" muted loop playsinline preload="none" poster="{{root}}assets/img/poster-combat-800.webp" data-src="{{root}}assets/video/combat" width="800" height="450" aria-label="{{act3.opening_video}}"></video>
+            <button class="loop-toggle" type="button" aria-pressed="false" data-pause="{{act2.loop_pause}}" data-play="{{act2.loop_play}}" aria-label="{{act2.loop_pause}}"></button>
+          </div>
+          <div class="pillar-text">
+            <h3 class="label">{{act3.opening_title}}</h3>
+            <p>{{act3.opening_text}}</p>
+          </div>
+        </article>
+
+        <article class="pillar pillar-arsenal">
+          <div class="pillar-text">
+            <h3 class="label">{{act3.arsenal_title}}</h3>
+            <p class="arsenal-lead">{{act3.arsenal_lead}}</p>
+          </div>
+          <ul class="arsenal">
+            <li><x-pic name="item-facao" alt=""><b>{{act3.facao}}</b><span>{{act3.facao_note}}</span></li>
+            <li><x-pic name="item-urupema" alt=""><b>{{act3.urupema}}</b><span>{{act3.urupema_note}}</span></li>
+            <li><x-pic name="item-knife" alt=""><b>{{act3.knife}}</b><span>{{act3.knife_note}}</span></li>
+            <li><x-pic name="item-hoe" alt=""><b>{{act3.hoe}}</b><span>{{act3.hoe_note}}</span></li>
+            <li><x-pic name="item-slingshot" alt=""><b>{{act3.slingshot}}</b><span>{{act3.slingshot_note}}</span></li>
+            <li class="is-food"><x-pic name="item-honey" alt=""><b>{{act3.honey}}</b><span>{{act3.honey_note}}</span></li>
+            <li class="is-food"><x-pic name="item-rapadura" alt=""><b>{{act3.rapadura}}</b><span>{{act3.rapadura_note}}</span></li>
+          </ul>
+        </article>
+
+        <article class="pillar pillar-world">
+          <div class="pillar-media">
+            <x-pic name="shot-road" alt="{{act3.world_alt}}" sizes="(max-width: 960px) 100vw, 290px">
+          </div>
+          <div class="pillar-text">
+            <h3 class="label">{{act3.world_title}}</h3>
+            <p>{{act3.world_text}}</p>
+          </div>
+        </article>
+
+        <article class="pillar pillar-causos">
+          <div class="pillar-media">
+            <a href="{{root}}assets/img/ui-causos-{{lang}}-1600.webp" data-zoom><x-pic name="ui-causos-{{lang}}" alt="{{act3.causos_alt}}" sizes="(max-width: 960px) 100vw, 290px"></a>
+          </div>
+          <div class="pillar-text">
+            <h3 class="label">{{act3.causos_title}}</h3>
+            <p class="causo-title">{{act3.causo_name}}</p>
+            <p>{{{act3.causos_text}}}</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ACT IV ============ -->
+    <section class="act" id="demo" aria-labelledby="act4-title">
+      <div class="card card-names">
+        <x-pic name="act-demo-{{lang}}" alt="{{act4.card_alt}}" sizes="100vw" class="card-img">
+        <div class="card-text wrap">
+          <p class="card-act">{{act4.kicker}}</p>
+          <h2 class="card-line" id="act4-title">{{act4.line1}}</h2>
+        </div>
+      </div>
+
+      <div class="wrap demo-grid">
+        <div class="demo-main">
+          <h3 class="head">{{act4.title}}</h3>
+          <p class="demo-lead">{{act4.lead}}</p>
+          <ol class="route">
+{{#each act4.route}}            <li><b>{{this.name}}</b><span>{{this.text}}</span></li>
+{{/each}}          </ol>
+        </div>
+
+        <aside class="demo-side" id="follow" aria-label="{{act4.side_aria}}">
+          <dl class="demo-facts">
+            <div><dt>{{act4.length_dt}}</dt><dd>{{act4.length_dd}}</dd></div>
+            <div><dt>{{about.platforms_dt}}</dt><dd>{{about.platforms_dd}}</dd></div>
+            <div><dt>{{act4.langs_dt}}</dt><dd><span lang="en">English</span> · <span lang="pt-BR">Português (Brasil)</span> · <span lang="es">Español</span> · <span lang="ja">日本語</span></dd></div>
+            <div><dt>{{act4.release_dt}}</dt><dd>{{act4.release_now}}</dd></div>
+          </dl>
+          <div class="cta">
+            <a class="btn btn-big" href="{{cta.main_href}}" rel="noopener">{{cta.main_label}}</a>
+{{#each cta.extras}}            <a class="btn btn-ghost" href="{{this.href}}" rel="noopener">{{this.label}}</a>
+{{/each}}            <p class="cta-note">{{gate.text_now}}</p>
+          </div>
+        </aside>
+      </div>
+{{#if proof}}
+      <div class="wrap proof">
+        <ul class="proof-list">
+{{#each proof}}          <li><p>{{this.text}}</p><span>{{this.source}}</span></li>
+{{/each}}        </ul>
+      </div>
+{{/if}}
+      <div class="wrap tongues">
+        <div class="tongues-text">
+          <h3 class="label" id="tongues-title">{{act4.tongues_title}}</h3>
+          <p>{{act4.tongues_text}}</p>
+          <div class="tongues-tabs" role="group" aria-label="{{act4.tongues_group}}">
+{{#each langs}}            <button type="button" aria-pressed="{{#if this.current}}true{{else}}false{{/if}}"{{#if this.current}} class="is-on"{{/if}} data-tongue="{{this.code}}" lang="{{this.html_lang}}">{{this.label}}</button>
+{{/each}}          </div>
+        </div>
+        <div class="tongues-shot" id="tongues-shot" data-base="{{root}}assets/img/ui-legends-">
+          <a href="{{root}}assets/img/ui-legends-{{lang}}-1600.webp" data-zoom><x-pic name="ui-legends-{{lang}}" alt="{{act4.tongues_alt}}" sizes="(max-width: 960px) 100vw, 690px" class="tongues-img"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STILLS ============ -->
+    <section class="stills" id="stills" aria-labelledby="stills-title">
+      <div class="wrap">
+        <h2 class="label" id="stills-title">{{stills.title}}</h2>
+        <ul class="stills-grid" id="stills-grid">
+          <li><a data-zoom href="{{root}}assets/img/shot-lobisomem-1600.webp"><x-pic name="shot-lobisomem" alt="{{stills.lobisomem}}" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"></a></li>
+          <li><a data-zoom href="{{root}}assets/img/poster-gameplay-1600.webp"><x-pic name="poster-gameplay" alt="{{stills.boitata}}" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"></a></li>
+          <li><a data-zoom href="{{root}}assets/img/shot-mapinguari-1600.webp"><x-pic name="shot-mapinguari" alt="{{stills.mapinguari}}" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"></a></li>
+          <li><a data-zoom href="{{root}}assets/img/poster-story-1280.webp"><x-pic name="poster-story" alt="{{stills.kids}}" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"></a></li>
+          <li><a data-zoom href="{{root}}assets/img/ui-title-{{lang}}-1600.webp"><x-pic name="ui-title-{{lang}}" alt="{{stills.title_screen}}" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"></a></li>
+          <li><a data-zoom href="{{root}}assets/img/ui-inventory-{{lang}}-1600.webp"><x-pic name="ui-inventory-{{lang}}" alt="{{stills.inventory}}" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"></a></li>
+          <li><a data-zoom href="{{root}}assets/img/ui-legends-{{lang}}-1600.webp"><x-pic name="ui-legends-{{lang}}" alt="{{stills.legends}}" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"></a></li>
+          <li><a data-zoom href="{{root}}assets/img/ui-causos-{{lang}}-1600.webp"><x-pic name="ui-causos-{{lang}}" alt="{{stills.causos}}" sizes="(max-width: 699px) 84vw, (max-width: 960px) 46vw, 300px"></a></li>
+        </ul>
+        <p class="stills-hint">{{stills.hint}}</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ CREDITS ============ -->
+  <footer class="credits" id="credits">
+    <div class="wrap credits-in">
+      <p class="logo logo-small"><span class="vh">QUEBRANTO</span><span aria-hidden="true">QUEBRANT</span><svg class="eye eye-awake js-eye" data-eye="end" viewBox="0 0 120 112" aria-hidden="true"><defs><clipPath id="eye-slit"><path class="eye-lid" d="M22 59Q60 22 98 59Q60 83 22 59Z"/></clipPath><radialGradient id="eye-gold" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd76a"/><stop offset=".62" stop-color="#e9a23b"/><stop offset="1" stop-color="#8a5210"/></radialGradient></defs><path class="eye-ball" d="M60 2C100 2 118 22 118 56s-18 54-58 54S2 90 2 56 20 2 60 2Z"/><path class="eye-lid" d="M22 59Q60 22 98 59Q60 83 22 59Z"/><g clip-path="url(#eye-slit)"><g class="eye-iris"><circle cx="60" cy="55" r="25" fill="url(#eye-gold)"/><ellipse cx="60" cy="55" rx="4" ry="21" fill="#060807"/></g></g><path class="eye-lash" d="M35 66l-2.5 14 7-12.6zM46.4 69.2l.5 14.8 4.1-13.6zM57.8 70.8l3.2 14.7 1.4-14.7zM69.2 70.4l6.8 13.6-2.3-14.8zM80.6 67.6l10.4 11.9-6-13.7z"/></svg></p>
+      <p class="credits-line">{{end.line}}</p>
+      <div class="cta cta-center">
+        <a class="btn btn-big btn-play" href="https://youtu.be/{{trailer.gameplay.id}}" data-trailer="{{trailer.gameplay.id}}"><span class="play" aria-hidden="true"></span>{{cta.watch_gameplay}}</a>
+        <a class="btn btn-ghost" href="{{links.tiktok}}" rel="noopener">{{cta.tiktok}}</a>
+      </div>
+      <dl class="roll">
+        <div><dt>{{end.by_dt}}</dt><dd><a href="{{links.studio}}" rel="noopener">Causo Studio</a></dd></div>
+        <div><dt>{{end.trailers_dt}}</dt><dd><a href="https://youtu.be/{{trailer.gameplay.id}}" rel="noopener">{{end.gameplay}}</a> · <a href="https://youtu.be/{{trailer.story.id}}" rel="noopener">{{end.story}}</a></dd></div>
+        <div><dt>{{end.contact_dt}}</dt><dd><a href="mailto:{{links.email}}" id="email">{{links.email}}</a> <button class="copy" type="button" data-copy="{{links.email}}" data-done="{{end.copied}}" hidden>{{end.copy}}</button></dd></div>
+        <div><dt>{{end.press_dt}}</dt><dd>{{end.press_dd}}{{#if links.presskit}} <a href="{{links.presskit}}" rel="noopener">{{cta.presskit}}</a>{{/if}}</dd></div>
+        <div><dt>{{end.page_dt}}</dt><dd class="roll-langs">{{#each langs}}<a href="{{this.href}}" lang="{{this.html_lang}}" hreflang="{{this.html_lang}}" data-lang="{{this.code}}"{{#if this.current}} aria-current="page"{{/if}}>{{this.label}}</a>{{/each}}</dd></div>
+      </dl>
+{{#if flags.ai_note}}      <details class="ai">
+        <summary>{{end.ai_summary}}</summary>
+        <p>{{end.ai_text}}</p>
+      </details>
+{{/if}}      <p class="fine">{{#if flags.lobato_credit}}{{end.lobato}} {{/if}}{{end.fine}}</p>
+    </div>
+    <div class="studio">
+      <div class="wrap studio-in">
+        <x-pic name="xilo-lugares" alt="{{end.xilo_alt}}" class="studio-xilo">
+        <div class="studio-text">
+          <p class="studio-kicker">{{end.studio_kicker}}</p>
+          <p class="studio-line">{{end.studio_line}}</p>
+          <p>{{end.studio_text}}</p>
+        </div>
+        <a class="studio-link" href="{{links.studio}}" rel="noopener">{{end.studio_link}} <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- trailer player and still viewer -->
+  <dialog class="screen" id="player" aria-label="{{player.aria}}" data-title="{{player.iframe_title}}">
+    <div class="lids" aria-hidden="true"><i></i><i></i></div>
+    <form method="dialog"><button class="screen-close" aria-label="{{player.close_aria}}">{{player.close}} <kbd aria-hidden="true">Esc</kbd></button></form>
+    <div class="screen-frame" id="player-frame"></div>
+    <p class="screen-alt"><a id="player-link" href="https://youtu.be/{{trailer.gameplay.id}}" rel="noopener">{{player.alt}}</a></p>
+  </dialog>
+  <dialog class="screen" id="viewer" aria-label="{{stills.viewer}}">
+    <form method="dialog"><button class="screen-close" aria-label="{{stills.close}}">{{stills.close}} <kbd aria-hidden="true">Esc</kbd></button></form>
+    <div class="viewer-stage">
+      <button class="viewer-nav" id="viewer-prev" type="button" aria-label="{{stills.prev}}"><span aria-hidden="true">←</span></button>
+      <div class="viewer-scroll" tabindex="0"><img id="viewer-img" alt=""></div>
+      <button class="viewer-nav" id="viewer-next" type="button" aria-label="{{stills.next}}"><span aria-hidden="true">→</span></button>
+    </div>
+    <p class="viewer-count" id="viewer-count" aria-live="polite" data-of="{{stills.of}}"></p>
+  </dialog>
+
+  <!-- shown once, only when the browser prefers another language of this site; never a redirect -->
+  <div class="suggest" id="suggest" role="region" aria-label="{{nav.language}}" hidden>
+    <p id="suggest-text"></p>
+    <a class="btn btn-small" id="suggest-go" href="#"></a>
+    <button class="suggest-x" id="suggest-x" type="button"><span aria-hidden="true">×</span></button>
+  </div>
+  <script type="application/json" id="lang-data">{{{lang_json}}}</script>
+  <script src="{{root}}assets/js/site.js?v={{version}}" defer></script>
+</body>
+</html>
