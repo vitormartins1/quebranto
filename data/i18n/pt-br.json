@@ -1,15 +1,17 @@
 {
   "meta": {
     "title": "QUEBRANTO · Um soulslike de folclore brasileiro",
-    "description": "A Cuca não dormiu, e as lendas vieram buscar as crianças. Um soulslike metódico de folclore brasileiro. Demo do Ato 1 para Windows e macOS.",
+    "description": "A Cuca não dormiu, e as lendas vieram buscar as crianças. Um soulslike metódico de folclore brasileiro, em desenvolvimento para Windows e macOS, com a demo do Ato 1 a caminho.",
     "og_title": "QUEBRANTO, um soulslike de folclore brasileiro",
     "og_description": "A Cuca não dormiu, e as lendas vieram buscar as crianças. Veja os trailers e acompanhe a demo do Ato 1.",
-    "og_image_alt": "O logo QUEBRANTO, com um olho fechado no lugar da última letra, sobre o Lobisomem rondando um curral à noite",
+    "og_image_alt": "O logo QUEBRANTO, com um olho fechado no lugar da última letra, sob o Lobisomem de pé no curral, com uma marca vermelha acesa no peito",
     "ld_description": "Um soulslike metódico feito de folclore brasileiro. Uma noite a Cuca não dormiu, e as lendas levaram as crianças do Sítio.",
     "genre": [
       "Soulslike",
       "RPG de ação"
-    ]
+    ],
+    "description_open": "A Cuca não dormiu, e as lendas vieram buscar as crianças. Um soulslike metódico de folclore brasileiro. Jogue a demo do Ato 1 no Windows e no macOS.",
+    "og_description_open": "A Cuca não dormiu, e as lendas vieram buscar as crianças. Veja os trailers e jogue a demo do Ato 1."
   },
   "nav": {
     "skip": "Pular para os trailers",
@@ -57,14 +59,14 @@
     "tag_beyond": "depois da demo",
     "motion_pause": "Pausar o movimento",
     "motion_play": "Ligar o movimento",
-    "scroll": "Role"
+    "status_demo_open": "Demo do Ato 1 já disponível"
   },
   "trailers": {
     "label": "Veja o jogo andando",
     "gameplay_title": "Trailer de gameplay",
     "gameplay_text": "Três lendas, um facão e uma peneira de palha. Aparo, golpe crítico e chefes que mudam conforme sangram.",
     "gameplay_aria": "Tocar o trailer de gameplay, 1 minuto e 32 segundos",
-    "gameplay_alt": "Gameplay: o andarilho diante do Boitatá, uma serpente de fogo enrolada num campo queimado, com a barra de vida do chefe embaixo da tela",
+    "gameplay_alt": "Gameplay: o Boitatá, uma serpente de fogo, se ergue sobre o andarilho num campo queimado",
     "story_title": "Trailer de história",
     "story_text": "A roda em volta da fogueira, o covil e a manhã seguinte.",
     "story_aria": "Tocar o trailer de história, 1 minuto e 24 segundos",
@@ -113,16 +115,16 @@
     "elders_title": "Quem ficou no Sítio",
     "benta_name": "Dona Benta",
     "benta_line": "Os meninos vão voltar. Eu marquei a página onde eles pararam.",
-    "benta_alt": "Dona Benta, de coque branco e óculos redondos, com a mão na boca",
+    "benta_alt": "Dona Benta sentada na cadeira de balanço, de xale vinho, com um livro no colo",
     "nastacia_name": "Tia Nastácia",
     "nastacia_line": "Fica de pé, se quiser. Desde aquela noite eu não sento mais perto do fogo.",
-    "nastacia_alt": "Tia Nastácia de pé no terreiro, de lenço branco e xale verde, com uma mão estendida",
+    "nastacia_alt": "Tia Nastácia de pé no terreiro, de lenço branco e xale verde",
     "barnabe_name": "Barnabé",
     "barnabe_line": "Faz três noites que as galinhas somem sem barulho. O que leva galinha sem barulho não é raposa.",
-    "barnabe_alt": "Barnabé, de barba branca e chapéu de palha, olhando de lado com meio sorriso",
+    "barnabe_alt": "Barnabé sentado diante do galinheiro, de chapéu de palha, falando com a mão erguida",
     "rabico_name": "Rabicó",
     "rabico_line": "Não vi o bicho. Mas quase vi.",
-    "rabico_alt": "O porco Rabicó com o focinho enfiado entre as tábuas de uma cerca"
+    "rabico_alt": "O porco Rabicó no terreiro, de coleira de couro, com o focinho no chão"
   },
   "act2": {
     "kicker": "Ato II · As lendas",
@@ -188,12 +190,15 @@
   "gate": {
     "title": "Esteja lá quando a porteira abrir.",
     "text": "A demo do Ato 1 ainda não é pública. Não tem data nem página de loja. Os vídeos novos e o dia da abertura saem primeiro no TikTok.",
-    "text_open": "A demo do Ato 1 já saiu para Windows e macOS."
+    "text_open": "A demo do Ato 1 já saiu para Windows e macOS.",
+    "title_open": "A porteira está aberta.",
+    "text_store": "A demo do Ato 1 ainda não é pública e não tem data. A página do jogo na loja já está no ar: seguir por lá é o jeito de saber o dia da abertura.",
+    "text_news": "A demo do Ato 1 ainda não é pública e não tem data. Deixe o seu e-mail e o dia da abertura chega primeiro por lá."
   },
   "act3": {
     "kicker": "Ato III · A luta",
     "line1": "Leia. Apare. Castigue.",
-    "card_alt": "O Boitatá baixa a cabeça em chamas sobre o andarilho num campo queimado",
+    "card_alt": "O Boitatá cospe um jato de fogo sobre o campo queimado, com o andarilho firme diante dele",
     "head1": "Mão lenta perde.",
     "head2": "Mão gulosa também.",
     "p1": "Toda troca de golpes é uma leitura. O fôlego paga cada golpe, cada esquiva e cada guarda erguida. Apare o golpe que você conseguir ler e, quando a brecha abrir, crave o crítico.",
@@ -218,12 +223,12 @@
     "rapadura": "Rapadura",
     "rapadura_note": "Devolve o fôlego.",
     "world_title": "Um mundo que se dobra",
-    "world_text": "Terreiros, barrancos de barro vermelho e currais empilhados uns sobre os outros. Um atalho se abre pelo outro lado e você está num lugar que conhece. As fogueiras são os únicos lugares seguros da noite.",
-    "world_alt": "O andarilho numa estrada de terra à noite, descendo rumo a uma fogueira acesa ao lado de uma cerca",
+    "world_text": "Terreiros, barrancos de barro vermelho, currais e cânions que dão a volta e se reencontram. Um atalho se abre pelo outro lado e você está num lugar que conhece. As fogueiras são os únicos lugares seguros da noite.",
+    "world_alt": "O andarilho corre por uma trilha de terra entre o capim alto, rumo às casas do Sítio, com barrancos de barro vermelho dos dois lados",
     "causos_title": "Toda lenda é uma história que você guarda",
     "causo_name": "A Peneira no Redemoinho",
     "causos_text": "Cada causo que os mais velhos contam vira um folheto de cordel, gravado em xilogravura e preso no seu varal. Cada um guarda o que o povo diz que se faz.",
-    "causos_alt": "A tela de Causos do jogo: folhetos em xilogravura presos num varal com pregadores, um deles aberto em A Peneira no Redemoinho"
+    "causos_alt": "Um folheto de causo aberto: a xilogravura de um redemoinho com uma peneira por cima, o título A Peneira no Redemoinho e o mote"
   },
   "act4": {
     "kicker": "Ato IV · A demo",
@@ -263,28 +268,30 @@
     "langs_dt": "Interface, legendas e vozes",
     "release_dt": "Lançamento",
     "release_dd": "Em desenvolvimento. Ainda sem data e sem página de loja.",
-    "release_dd_open": "Já disponível.",
+    "release_dd_open": "A demo do Ato 1 já está disponível. O jogo completo segue em desenvolvimento, sem data.",
     "tongues_title": "Contado em quatro línguas",
     "tongues_text": "A demo inteira roda em português do Brasil, inglês, espanhol e japonês: interface, legendas e vozes.",
     "tongues_group": "Mostrar a tela de Lendas em",
-    "tongues_alt": "A tela de Lendas do jogo: um armário verde-escuro com o Lobisomem dentro, o nome riscado e trocado por O Sétimo Filho"
+    "tongues_alt": "A tela de Lendas do jogo: um armário verde-escuro com o Lobisomem dentro, o nome riscado e trocado por O Sétimo Filho",
+    "release_dd_store": "Em desenvolvimento, ainda sem data. A página da loja já está no ar."
   },
   "stills": {
     "title": "Imagens do jogo",
     "hint": "Escolha uma imagem para ver maior.",
     "lobisomem": "O Lobisomem de pé sobre o andarilho no curral, à noite, com a barra de vida dele embaixo da tela",
-    "boitata": "O andarilho diante do Boitatá, uma serpente de fogo enrolada num campo queimado",
     "mapinguari": "O Mapinguari, de boca aberta na barriga, fechando o cerco sobre o andarilho numa clareira",
-    "kids": "Pedrinho, Narizinho e a boneca Emília junto ao banco do terreiro, escutando",
     "title_screen": "A tela de título: a casa do Sítio à noite, a fogueira no terreiro e o logo QUEBRANTO com um olho fechado no lugar da última letra",
-    "inventory": "O inventário, arrumado como uma mesa com toalhinhas de crochê: bodoque, peneira, facão, faca de sangrar, enxada, mel e rapadura",
+    "inventory": "O inventário: o Bodoque do Pedrinho em destaque sobre uma toalhinha de crochê, com a descrição dele e as três ferramentas da mão direita",
     "legends": "A tela de Lendas: um armário verde-escuro com o Lobisomem dentro, o nome riscado e trocado por O Sétimo Filho",
-    "causos": "A tela de Causos: folhetos em xilogravura presos num varal, um deles aberto em A Peneira no Redemoinho",
     "viewer": "Visor de imagens",
     "prev": "Imagem anterior",
     "next": "Próxima imagem",
     "close": "Fechar",
-    "of": "de"
+    "of": "de",
+    "gate": "O andarilho atravessa a porteira do curral, com um véu de névoa azul fechando a passagem atrás dele",
+    "trail": "O andarilho numa trilha entre o capim, diante de degraus de madeira que sobem um barranco de barro vermelho",
+    "road": "O andarilho numa estrada de terra à noite, descendo rumo a uma fogueira acesa ao lado de uma cerca",
+    "zoom_hint": "Toque na imagem para ampliar."
   },
   "player": {
     "aria": "Trailer",

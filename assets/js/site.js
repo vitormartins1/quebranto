@@ -5,7 +5,9 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var saveData = !!(navigator.connection && navigator.connection.saveData);
-  var query = location.search;
+  // Test switches, by exact parameter name (?foto, ?still, ?attract). A campaign link such as ?utm_campaign=fotos never matches one.
+  var params; try { params = new URLSearchParams(location.search); } catch (e) { params = null; }
+  function flag(name) { return !!params && params.has(name); }
   var store = {
     get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) { /* private window: the page works without it */ } }
@@ -90,10 +92,11 @@
   /* ---------- 3. motion: one switch for the whole page, one button per loop ---------- */
   var reel = $('#reel'), motionBtn = $('#motion-toggle');
   var loops = $$('video.loop');
-  var motionOff = calm || saveData || store.get('qb-motion') === 'off';
+  var motionOff = calm || saveData || store.get('qb-motion') === 'off' || flag('still'); // ?still: nothing moves, and the button says so
   var playerOpen = false;
   function arm(v) { // attach the sources only when the loop is about to be needed
     if (v.dataset.armed) return; v.dataset.armed = '1';
+    if ($('source', v) || !v.dataset.src) return; // the sources are in the HTML (so the loops also work without this script); preload="none" keeps them unfetched until play
     ['webm', 'mp4'].forEach(function (ext) {
       var s = document.createElement('source'); s.src = v.dataset.src + '.' + ext; s.type = 'video/' + ext; v.appendChild(s);
     });
@@ -157,8 +160,8 @@
       var off = !motionOff; store.set('qb-motion', off ? 'off' : 'on'); setMotion(off);
     });
   }
-  if (reel && !motionOff && query.indexOf('still') < 0) {
-    var kick = function () { setTimeout(function () { if (!motionOff) startReel(); }, query.indexOf('attract') > -1 ? 0 : 700); };
+  if (reel && !motionOff) {
+    var kick = function () { setTimeout(function () { if (!motionOff) startReel(); }, flag('attract') ? 0 : 700); };
     if (document.readyState === 'complete') kick(); else window.addEventListener('load', kick);
   }
   if (reel && 'IntersectionObserver' in window) {
@@ -195,11 +198,18 @@
   });
 
   /* ---------- 6. stills viewer: previous, next, counter, arrow keys ---------- */
-  var viewer = $('#viewer'), viewerImg = $('#viewer-img'), count = $('#viewer-count');
+  var viewer = $('#viewer'), viewerImg = $('#viewer-img'), count = $('#viewer-count'), viewerScroll = $('#viewer-scroll');
   var stills = [], at = 0, opener = null;
+  var narrow = window.matchMedia('(max-width: 699px)');
+  function zoom(on) { // phones only: the still opens whole; a tap blows it up and it scrolls sideways from its centre
+    if (!viewerScroll) return;
+    viewerScroll.classList.toggle('is-zoomed', on);
+    if (on) requestAnimationFrame(function () { viewerScroll.scrollLeft = (viewerScroll.scrollWidth - viewerScroll.clientWidth) / 2; });
+  }
   function show(i) {
     at = (i + stills.length) % stills.length;
     var a = stills[at];
+    zoom(false);
     viewerImg.src = a.href; viewerImg.alt = $('img', a).alt;
     count.textContent = (at + 1) + ' ' + count.dataset.of + ' ' + stills.length;
   }
@@ -214,13 +224,14 @@
     });
   });
   if (viewer) {
+    viewerImg.addEventListener('click', function () { if (narrow.matches) zoom(!viewerScroll.classList.contains('is-zoomed')); });
     $('#viewer-prev').addEventListener('click', function () { show(at - 1); });
     $('#viewer-next').addEventListener('click', function () { show(at + 1); });
     viewer.addEventListener('keydown', function (e) {
       if (e.key === 'ArrowLeft') { e.preventDefault(); show(at - 1); }
       if (e.key === 'ArrowRight') { e.preventDefault(); show(at + 1); }
     });
-    viewer.addEventListener('close', function () { viewerImg.removeAttribute('src'); if (opener) opener.focus(); });
+    viewer.addEventListener('close', function () { zoom(false); viewerImg.removeAttribute('src'); if (opener) opener.focus(); });
   }
   [player, viewer].forEach(function (d) {
     if (d) d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
@@ -262,7 +273,7 @@
         if (hit) { if (hit.code !== data.current) target = hit; break; }
       }
     }
-    if (!target || sessionAsked() || query.indexOf('foto') > -1) return;
+    if (!target || sessionAsked() || flag('foto')) return;
     var text = $('#suggest-text'), go = $('#suggest-go'), x = $('#suggest-x');
     text.textContent = target.text; text.lang = target.html_lang;
     go.textContent = target.go; go.lang = target.html_lang; go.href = target.href; go.hreflang = target.html_lang;
@@ -277,7 +288,7 @@
   })();
 
   /* ---------- 10. for photographing the page: ?foto loads every lazy image at once (?still keeps the title plate, ?attract starts the reel now) ---------- */
-  if (query.indexOf('foto') > -1) $$('img').forEach(function (im) { im.loading = 'eager'; im.decoding = 'sync'; });
+  if (flag('foto')) $$('img').forEach(function (im) { im.loading = 'eager'; im.decoding = 'sync'; });
 
   /* ---------- 9. copy the e-mail ---------- */
   $$('.copy').forEach(function (b) {

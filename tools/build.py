@@ -121,6 +121,14 @@ def picture(atribs, imagens, raiz_rel):
     return f'<picture>{fonte_avif}{img}</picture>'
 
 
+def maior(nome, imagens, raiz_rel):
+    """@big:nome no molde vira o caminho do maior .webp da imagem (o que o visor abre)."""
+    if nome not in imagens:
+        raise Faltou(f'imagem "{nome}" não está em data/images.json (rode tools/build_images.py)')
+    ws = imagens[nome]['widths']
+    return f'{raiz_rel}assets/img/{nome}-{ws[-1]}.webp' if ws else f'{raiz_rel}assets/img/{nome}.webp'
+
+
 # ---------------------------------------------------------------- contexto de cada página
 def chaves(d, pref=''):
     for k, v in d.items():
@@ -128,6 +136,29 @@ def chaves(d, pref=''):
             yield from chaves(v, pref + k + '.')
         else:
             yield pref + k
+
+
+def estado(site):
+    """Em que pé está o lançamento, pelo que há em data/site.json. Cada texto que fala de data, loja ou demo tem uma versão por estado:
+         demo   há link de demo                       -> hero.status_demo_open, gate.title_open, gate.text_open, act4.release_dd_open, meta.description_open
+         store  há Steam ou itch.io, sem demo         -> gate.text_store, act4.release_dd_store
+         news   só há newsletter                      -> gate.text_news
+         none   nada publicado (o estado de hoje)     -> os textos sem sufixo
+    """
+    L = site['links']
+    return 'demo' if L.get('demo') else 'store' if (L.get('steam') or L.get('itch')) else 'news' if L.get('newsletter') else 'none'
+
+
+def textos_do_estado(t, est):
+    escolhe = lambda grupo, chave, sufixos: t[grupo].get(chave + sufixos.get(est, ''), t[grupo][chave])
+    return {
+        'status': escolhe('hero', 'status_demo', {'demo': '_open'}),
+        'gate_title': escolhe('gate', 'title', {'demo': '_open'}),
+        'gate_text': escolhe('gate', 'text', {'demo': '_open', 'store': '_store', 'news': '_news'}),
+        'release': escolhe('act4', 'release_dd', {'demo': '_open', 'store': '_store'}),
+        'description': escolhe('meta', 'description', {'demo': '_open'}),
+        'og_description': escolhe('meta', 'og_description', {'demo': '_open'}),
+    }
 
 
 def cta(site, t, raiz_rel):
@@ -143,8 +174,9 @@ def cta(site, t, raiz_rel):
     extras = [{'href': L[k], 'label': t['cta'][k]} for k in fila[1:]]
     if fila:
         extras.append({'href': L['tiktok'], 'label': t['cta']['tiktok']})
-    extras += [{'href': L[k], 'label': t['cta'][k]} for k in ('discord', 'youtube_channel') if L.get(k)]
-    principal['extras'] = extras
+    outros = [{'href': L[k], 'label': t['cta'][k]} for k in ('youtube_channel', 'discord') if L.get(k)]
+    principal['extras'] = extras + outros
+    principal['channels'] = outros      # os canais além do TikTok, para o rodapé e o meio da página
     return principal
 
 
@@ -158,13 +190,19 @@ def json_ld(site, t, lingua, url, og):
         if tr.get('upload_date'):
             v['uploadDate'] = tr['upload_date']
         return v
-    estudio = {'@type': 'Organization', 'name': 'Causo Studio', 'url': site['links']['studio'], 'email': site['links']['email'],
-               'sameAs': [site['links']['tiktok']]}
+    L = site['links']
+    estudio = {'@type': 'Organization', 'name': 'Causo Studio', 'url': L['studio'], 'email': L['email'],
+               'sameAs': [L[k] for k in ('tiktok', 'youtube_channel', 'discord') if L.get(k)]}
     jogo = {'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'QUEBRANTO', 'url': url, 'image': og,
             'description': t['meta']['ld_description'], 'genre': t['meta']['genre'], 'gamePlatform': ['Windows', 'macOS'],
             'operatingSystem': 'Windows, macOS', 'applicationCategory': 'Game', 'playMode': 'SinglePlayer',
             'inLanguage': ['en', 'pt-BR', 'es', 'ja'], 'author': estudio, 'publisher': estudio,
             'trailer': [video('gameplay'), video('story')]}
+    lojas = [L[k] for k in ('steam', 'itch') if L.get(k)]      # a página de loja, quando existir, entra nos dados estruturados
+    if lojas:
+        jogo['sameAs'] = lojas
+    if L.get('demo'):
+        jogo['installUrl'] = L['demo']
     return json.dumps(jogo, ensure_ascii=False, indent=1).replace('</', '<\\/')
 
 
@@ -177,7 +215,7 @@ def contexto(site, textos, lingua, imagens, versao):
               'href': (raiz_rel + l['dir']) or './'} for l in site['languages']]
     alternates = [{'hreflang': l['html_lang'], 'url': f'{base}/{l["dir"]}'} for l in site['languages']]
     alternates.append({'hreflang': 'x-default', 'url': f'{base}/'})
-    tem_demo = bool(site['links'].get('demo'))
+    e = textos_do_estado(t, estado(site))
     c = cta(site, t, raiz_rel)
     # para a sugestão de língua: cada língua leva o seu próprio convite, escrito nela mesma
     lang_json = {'current': lingua['code'], 'langs': [
@@ -191,8 +229,10 @@ def contexto(site, textos, lingua, imagens, versao):
         'lang_short': lingua['short'], 'root': raiz_rel, 'url': url, 'og_image': og, 'langs': langs, 'alternates': alternates,
         'og_alternates': [l['og_locale'] for l in site['languages'] if l['code'] != lingua['code']],
         'links': site['links'], 'flags': site.get('flags', {}), 'trailer': site['trailers'], 'cta': dict(t['cta'], **c),
-        'gate': dict(t['gate'], text_now=t['gate']['text_open'] if tem_demo else t['gate']['text']),
-        'act4': dict(t['act4'], release_now=t['act4']['release_dd_open'] if tem_demo else t['act4']['release_dd']),
+        'meta': dict(t['meta'], description_now=e['description'], og_description_now=e['og_description']),
+        'hero': dict(t['hero'], status_now=e['status']),
+        'gate': dict(t['gate'], title_now=e['gate_title'], text_now=e['gate_text']),
+        'act4': dict(t['act4'], release_now=e['release']),
         'proof': prova, 'version': versao, 'json_ld': json_ld(site, t, lingua, url, og),
         'lang_json': json.dumps(lang_json, ensure_ascii=False).replace('</', '<\\/'),
     }
@@ -257,7 +297,7 @@ def escreve(rel, conteudo):
 
 def pagina_404(site, textos):
     blocos = ''.join(
-        f'<p lang="{l["html_lang"]}"><b>{html.escape(textos[l["code"]]["notfound"]["title"])}.</b> '
+        f'<p lang="{l["html_lang"]}"><b>{html.escape(textos[l["code"]]["notfound"]["title"])}{"。" if l["code"] == "ja" else "."}</b> '
         f'{html.escape(textos[l["code"]]["notfound"]["text"])} '
         f'<a href="/{l["dir"]}">{html.escape(textos[l["code"]]["notfound"]["back"])}</a></p>' for l in site['languages'])
     return ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
@@ -281,9 +321,10 @@ def main():
         try:
             pagina = monta(molde, ctx)
             pagina = re.sub(r'<x-pic\s+([^>]*?)\s*/?>', lambda m: picture(m.group(1), imagens, raiz_rel), pagina)
+            pagina = re.sub(r'@big:([\w\-]+)', lambda m: maior(m.group(1), imagens, raiz_rel), pagina)
         except Faltou as e:
             sys.exit(f'ERRO em {lingua["code"]}: falta {e}')
-        resto = re.search(r'\{\{[^}]*\}\}|<x-pic', pagina)
+        resto = re.search(r'\{\{[^}]*\}\}|<x-pic|@big:', pagina)
         if resto:
             sys.exit(f'ERRO em {lingua["code"]}: sobrou no HTML: {resto.group(0)}')
         rel = lingua['dir'] + 'index.html'

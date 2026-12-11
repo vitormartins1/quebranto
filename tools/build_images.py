@@ -25,6 +25,11 @@ FONTES, FONTES_JA = JOGO + 'Assets/_Project/Art/Fonts/Benzedura/', JOGO + 'Asset
 AVIF = features.check('avif')
 LINGUAS = {'en': 'en', 'pt-br': 'pt-BR', 'es': 'es', 'ja': 'ja'}   # pasta do site -> sufixo das capturas do jogo
 FAIXA = (0, 131, 1920, 948)   # a área de imagem das cenas em 2,35:1 (sem as barras pretas)
+# A faixa SEM HUD das capturas de gameplay (1080 linhas): acima de 130 fica a barra de vida, abaixo de 900 os itens e a barra
+# do chefe, com o nome dele em inglês. É a mesma faixa dos laços (tools/build_video.sh).
+LIMPA_Y = (130, 900)
+def limpa(x0=0, larg=1920):
+    return (x0, LIMPA_Y[0], x0 + larg, LIMPA_Y[1])
 os.makedirs(OUT, exist_ok=True)
 indice = {}
 
@@ -56,23 +61,25 @@ salva(abre(Q + 'hero-still-m.png'), 'hero-still-m', [480], 72)
 # ---------- cartelas dos atos (2,39:1) ----------
 salva(abre(PRESS + 'quebranto_prologue_4.jpg').crop(FAIXA), 'act-lullaby', [1920, 1280, 800], 72)
 salva(abre(PRESS + 'quebranto_gameplay_4.jpg').crop(FAIXA), 'act-legends', [1920, 1280, 800], 72)
-salva(abre(Q + 'card-fight.png').crop((0, 92, 1920, 896)), 'act-fight', [1920, 1280, 800], 70)
+salva(abre(Q + 'card-fight.png').crop(limpa()), 'act-fight', [1920, 1280, 800], 70)   # o Boitatá cuspindo fogo
 for pasta, sufixo in LINGUAS.items():
     salva(abre(f'{UX}ux_{sufixo}_23_vitoria_frase.png').crop((0, 44, 1920, 848)), f'act-demo-{pasta}', [1920, 1280, 800], 76)
 
 # ---------- trailers (pôster 16:9) e quadros dos laços ----------
-salva(abre(Q + 'shot-boitata.png'), 'poster-gameplay', [1600, 1280, 800], 72)
+salva(abre(Q + 'shot-boitata.png').crop(limpa(420, 1368)), 'poster-gameplay', [1368, 800], 72)   # 16:9 da faixa sem HUD
 salva(abre(PRESS + 'quebranto_prologue_2.jpg').crop((0, 131, 1452, 948)), 'poster-story', [1280, 800], 74)
 for n in ['lobisomem', 'boitata', 'mapinguari', 'cuca', 'combat']:
     salva(abre(Q + f'poster-{n}.png'), f'poster-{n}', [800], 66, avif=False)
 
-# ---------- quem ficou no Sítio (retratos 4:5) ----------
-def retrato(src, caixa, nome):
-    salva(abre(src).crop(caixa).resize((480, 600), Image.LANCZOS), nome, [480], 76)
-retrato(PRESS + 'quebranto_prologue_1.jpg', (604, 131, 1258, 948), 'elder-benta')
-retrato(PRESS + 'quebranto_prologue_3.jpg', (667, 131, 1287, 906), 'elder-barnabe')
-retrato(Q + 'nastacia.png', (455, 330, 835, 805), 'elder-nastacia')
-retrato(UX + 'ux_en_25_legenda_cena.png', (700, 148, 1340, 948), 'elder-rabico')
+# ---------- quem ficou no Sítio: medalhões (1:1, mostrados redondos), cada um no seu canto, na conversa com o andarilho ----------
+# São quadros do jogo andando (tools/build_video.sh), não closes de cutscene: nítidos no tamanho em que aparecem (até 152 px).
+# Retratos gravados de propósito no jogo trocam estas quatro linhas (e podem voltar a ser grandes).
+def medalhao(src, caixa, nome):
+    salva(abre(src).crop(caixa).resize((360, 360), Image.LANCZOS), nome, [360], 80)
+medalhao(Q + 'benta.png', (1130, 420, 1450, 740), 'elder-benta')
+medalhao(Q + 'barnabe.png', (400, 390, 760, 750), 'elder-barnabe')
+medalhao(Q + 'nastacia.png', (460, 330, 820, 690), 'elder-nastacia')
+medalhao(JOGO + 'Temp/e2e-shots/conversa_rabico.jpg', (765, 385, 995, 615), 'elder-rabico')
 
 # ---------- a prateleira do armário: as miniaturas do próprio jogo sobre a madeira verde ----------
 for n in ['lobisomem', 'cuca', 'boitata', 'mapinguari', 'saci']:
@@ -86,15 +93,67 @@ for f in sorted(os.listdir(FIXOS)):
         shutil.copy(FIXOS + f, OUT + f)
         im = Image.open(FIXOS + f); indice[f[:-5]] = {'w': im.width, 'h': im.height, 'widths': [], 'avif': False}
 
+# Três ícones são REMONTADOS a partir do ícone do próprio jogo (Assets/_Project/Art/Icons, com alfa), porque o recorte da mesa
+# trazia o que é da HUD e não do item: o contador "3" e "2" do mel e da rapadura, e o bodoque no estado "em destaque".
+ICONES = JOGO + 'Assets/_Project/Art/Icons/'
+def disco(im, cx, cy, raio, centro, borda):
+    """Repinta o miolo do medalhão (um degradê radial do centro para a borda), com a beirada suavizada."""
+    k = 4; lado = raio * 2 * k
+    grad = Image.new('RGB', (lado, lado)); px = grad.load()
+    for y in range(lado):
+        for x in range(lado):
+            t = min(1, (((x - lado / 2) ** 2 + (y - lado / 2) ** 2) ** .5) / (lado / 2)) ** 1.6
+            px[x, y] = tuple(round(a + (b - a) * t) for a, b in zip(centro, borda))
+    masc = Image.new('L', (lado, lado), 0); ImageDraw.Draw(masc).ellipse([0, 0, lado - 1, lado - 1], fill=255)
+    im.paste(grad.resize((raio * 2, raio * 2), Image.LANCZOS), (cx - raio, cy - raio), masc.resize((raio * 2, raio * 2), Image.LANCZOS))
+
+def cola_icone(im, arq, altura, cx, cy):
+    ic = Image.open(ICONES + arq).convert('RGBA'); ic = ic.crop(ic.getbbox())
+    ic = ic.resize((round(ic.width * altura / ic.height), altura), Image.LANCZOS)
+    im.paste(ic, (round(cx - ic.width / 2), round(cy - ic.height / 2)), ic)
+
+def item_da_matula(base, icone, altura, cy, nome):
+    """Mel e rapadura: o aro do recorte fica; o quadrante de baixo à direita (onde estava o número) vem espelhado da esquerda."""
+    im = Image.open(FIXOS + base).convert('RGB'); cx = 86; ccy = 86; px = im.load(); orig = im.copy().load()
+    for y in range(ccy, im.height):
+        for x in range(cx, im.width):
+            if ((x - cx) ** 2 + (y - ccy) ** 2) ** .5 >= 56: px[x, y] = orig[2 * cx - x, y]
+    disco(im, cx, ccy, 63, (58, 38, 26), (38, 24, 17))
+    cola_icone(im, icone, altura, cx, cy)
+    im.save(f'{OUT}{nome}.webp', quality=90, method=6); indice[nome] = {'w': im.width, 'h': im.height, 'widths': [], 'avif': False}
+item_da_matula('item-honey.webp', 'Resources/Matula/Mel.png', 112, 88, 'item-honey')
+item_da_matula('item-rapadura.webp', 'Resources/Matula/Rapadura.png', 84, 88, 'item-rapadura')
+# o bodoque em repouso: a toalhinha do recorte da faca, com o miolo repintado e o ícone do jogo por cima
+im = Image.open(FIXOS + 'item-knife.webp').convert('RGB'); disco(im, 86, 82, 50, (34, 52, 45), (22, 35, 31))
+cola_icone(im, 'Equip/Weapon_Bodoque.png', 84, 86, 82)
+im.save(f'{OUT}item-slingshot.webp', quality=90, method=6); indice['item-slingshot'] = {'w': im.width, 'h': im.height, 'widths': [], 'avif': False}
+
 # ---------- o mundo e as capturas ----------
-salva(abre(PRESS + 'quebranto_gameplay_6.jpg'), 'shot-road', [1600, 800], 72)
-salva(abre(Q + 'shot-lobisomem.png'), 'shot-lobisomem', [1600, 800], 72)
-salva(abre(Q + 'shot-mapinguari.png'), 'shot-mapinguari', [1600, 800], 72)
+salva(abre(Q + 'shot-path.png').crop(limpa(276, 1368)), 'shot-path', [1368, 800], 74)     # a trilha do Sítio (o pilar do mundo)
+salva(abre(PRESS + 'quebranto_gameplay_2.jpg'), 'shot-trail', [1600, 800], 72)             # o barranco e os degraus
+salva(abre(PRESS + 'quebranto_gameplay_6.jpg'), 'shot-road', [1600, 800], 72)              # a estrada e a fogueira
+salva(abre(Q + 'shot-gate.png').crop(FAIXA), 'shot-gate', [1600, 800], 72)                 # a porteira e o véu
+salva(abre(Q + 'shot-lobisomem.png'), 'shot-lobisomem', [1600, 800], 72)                   # captura inteira, com a HUD (o nome é igual nas 4 línguas)
+salva(abre(Q + 'shot-mapinguari.png').crop(limpa(276, 1368)), 'shot-mapinguari', [1368, 800], 72)
 
 # ---------- a UI do jogo, na língua da página (texto: qualidade alta) ----------
+# RECORTES que tiram o que hoje é estado de teste ou bug do jogo nas capturas de Temp/e2e-shots (ver docs/PLANO-DE-VIDEO-E-VENDA.md):
+#   Lendas:     só o armário. Fora o contador ("15 desencantadas") e a prateleira com as 15 lendas, que são o estado de teste.
+#   Inventário: o item em destaque e a mão direita. Fora a matula, cuja linha de notas vaza marcação em ja e encavala em pt-BR.
+#   Causos:     a página da esquerda do folheto (xilogravura, título e mote). Fora o varal, onde o título da capa quebra no meio
+#               da palavra, e o pé da página, onde "Onde se ouviu" estoura a moldura.
+# Quando as telas forem regravadas sem esses defeitos, troque cada caixa por None para voltar à tela inteira.
+RECORTE_UI = {
+    'ui-legends':   lambda pasta: (76, 128, 1844, 853),
+    'ui-inventory': lambda pasta: (650, 150, 1848, 824),
+    'ui-causos':    lambda pasta: (243, 458, 943, 908 if pasta == 'ja' else 885),
+    'ui-title':     lambda pasta: None,
+}
 for pasta, sufixo in LINGUAS.items():
     for nome, tela in [('ui-legends', '13_lendas'), ('ui-inventory', '12_mesa'), ('ui-causos', '15_causos'), ('ui-title', '26_titulo')]:
-        salva(abre(f'{UX}ux_{sufixo}_{tela}.png'), f'{nome}-{pasta}', [1600, 800], 80)
+        im = abre(f'{UX}ux_{sufixo}_{tela}.png'); caixa = RECORTE_UI[nome](pasta)
+        if caixa: im = im.crop(caixa)
+        salva(im, f'{nome}-{pasta}', [1600, 800], 82)
 
 # ---------- xilogravuras dos causos: tinta com alfa, para assentar no papel ----------
 for nome, arq in [('xilo-gente', 'Xilo_gente'), ('xilo-lugares', 'Xilo_lugares')]:
@@ -144,7 +203,7 @@ open(SITE + 'assets/img/favicon.svg', 'w').write(
     f'<g transform="translate(20 24)"><path fill="#f2e5cc" d="{svg_bola}"/><path fill="#0b0e0c" d="M22 59Q60 70 98 59Q60 83 22 59Z"/>'
     f'<path fill="#0b0e0c" d="{svg_cilios}"/></g></svg>\n')
 
-# ---------- a imagem de compartilhamento (1200x630), uma por língua: o Lobisomem no curral, o logo e a frase ----------
+# ---------- a imagem de compartilhamento (1200x630), uma por língua: o Lobisomem de frente no curral, o logo e a frase ----------
 def fonte(arq, tam, ja=False):
     return ImageFont.truetype((FONTES_JA if ja else FONTES) + arq, tam)
 
@@ -157,10 +216,13 @@ def largura_espacada(d, texto, f, esp):
     return sum(d.textlength(ch, font=f) + esp for ch in texto) - esp
 
 textos = json.load(open(SITE + 'data/og.json', encoding='utf-8')) if os.path.exists(SITE + 'data/og.json') else {}
-base = abre(PRESS + 'quebranto_gameplay_4.jpg').crop((430, 300, 1630, 930))
-sombra = Image.new('L', (1, 630)); sombra.putdata([round(255 * max(0, min(1, (y - 330) / 190)) ** 1.1 * 0.96) for y in range(630)])
+# O Lobisomem DE FRENTE, de pé sobre o andarilho, com a marca vermelha do crítico aberta no peito (trailer de história, 62,8 s):
+# a faixa sem HUD ocupa os 472 px de cima; embaixo o quadro some no breu, onde entram o logo e as duas frases.
+quadro = abre(Q + 'og-lobisomem.png').crop((160, LIMPA_Y[0], 1760, 760)).resize((1200, 472), Image.LANCZOS)
+base = Image.new('RGB', (1200, 630), BREU); base.paste(quadro, (0, 0))
+sombra = Image.new('L', (1, 630)); sombra.putdata([round(255 * max(0, min(1, (y - 300) / 172)) ** 1.25) for y in range(630)])
 sombra = sombra.resize((1200, 630)); base.paste(Image.new('RGB', (1200, 630), BREU), (0, 0), sombra)
-topo = Image.new('L', (1, 630)); topo.putdata([round(255 * max(0, 1 - y / 150) * 0.45) for y in range(630)])
+topo = Image.new('L', (1, 630)); topo.putdata([round(255 * max(0, 1 - y / 120) * 0.35) for y in range(630)])
 base.paste(Image.new('RGB', (1200, 630), BREU), (0, 0), topo.resize((1200, 630)))
 for pasta in LINGUAS:
     t = textos.get(pasta, {}); ja = pasta == 'ja'
@@ -180,6 +242,17 @@ for pasta in LINGUAS:
         d.text((600, 606), t['genre'], font=fg, fill=CERA, anchor='ms')
     im.convert('RGB').save(f'{OUT}og-{pasta}.jpg', quality=86, optimize=True, progressive=True)
     print(f'og-{pasta}.jpg', os.path.getsize(f'{OUT}og-{pasta}.jpg') // 1024, 'KB')
+
+# ---------- faxina: o que sobrou de versões anteriores (outra largura, outro nome) sai da pasta ----------
+esperados = {'favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'icon-512.png'} | {f'og-{p}.jpg' for p in LINGUAS}
+for nome, im in indice.items():
+    if not im['widths']: esperados.add(f'{nome}.webp')
+    for w in im['widths']:
+        esperados.add(f'{nome}-{w}.webp')
+        if im['avif']: esperados.add(f'{nome}-{w}.avif')
+for f in sorted(os.listdir(OUT)):
+    if f not in esperados and not f.startswith('.'):
+        os.remove(OUT + f); print('apagado (não é mais usado):', f)
 
 json.dump(indice, open(SITE + 'data/images.json', 'w'), indent=1, sort_keys=True)
 print('avif:', AVIF, '| imagens no índice:', len(indice))

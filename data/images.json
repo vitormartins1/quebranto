@@ -41,7 +41,7 @@
  },
  "act-fight": {
   "avif": true,
-  "h": 804,
+  "h": 770,
   "w": 1920,
   "widths": [
    800,
@@ -71,34 +71,34 @@
  },
  "elder-barnabe": {
   "avif": true,
-  "h": 600,
-  "w": 480,
+  "h": 360,
+  "w": 360,
   "widths": [
-   480
+   360
   ]
  },
  "elder-benta": {
   "avif": true,
-  "h": 600,
-  "w": 480,
+  "h": 360,
+  "w": 360,
   "widths": [
-   480
+   360
   ]
  },
  "elder-nastacia": {
   "avif": true,
-  "h": 600,
-  "w": 480,
+  "h": 360,
+  "w": 360,
   "widths": [
-   480
+   360
   ]
  },
  "elder-rabico": {
   "avif": true,
-  "h": 600,
-  "w": 480,
+  "h": 360,
+  "w": 360,
   "widths": [
-   480
+   360
   ]
  },
  "hero-plate": {
@@ -120,7 +120,7 @@
  },
  "hero-still": {
   "avif": true,
-  "h": 720,
+  "h": 800,
   "w": 1280,
   "widths": [
    800,
@@ -167,8 +167,8 @@
  },
  "item-slingshot": {
   "avif": false,
-  "h": 340,
-  "w": 340,
+  "h": 172,
+  "w": 172,
   "widths": []
  },
  "item-urupema": {
@@ -203,12 +203,11 @@
  },
  "poster-gameplay": {
   "avif": true,
-  "h": 900,
-  "w": 1600,
+  "h": 770,
+  "w": 1368,
   "widths": [
    800,
-   1280,
-   1600
+   1368
   ]
  },
  "poster-lobisomem": {
@@ -236,6 +235,15 @@
    1280
   ]
  },
+ "shot-gate": {
+  "avif": true,
+  "h": 681,
+  "w": 1600,
+  "widths": [
+   800,
+   1600
+  ]
+ },
  "shot-lobisomem": {
   "avif": true,
   "h": 900,
@@ -247,6 +255,24 @@
  },
  "shot-mapinguari": {
   "avif": true,
+  "h": 770,
+  "w": 1368,
+  "widths": [
+   800,
+   1368
+  ]
+ },
+ "shot-path": {
+  "avif": true,
+  "h": 770,
+  "w": 1368,
+  "widths": [
+   800,
+   1368
+  ]
+ },
+ "shot-road": {
+  "avif": true,
   "h": 900,
   "w": 1600,
   "widths": [
@@ -254,7 +280,7 @@
    1600
   ]
  },
- "shot-road": {
+ "shot-trail": {
   "avif": true,
   "h": 900,
   "w": 1600,
@@ -305,79 +331,75 @@
  },
  "ui-causos-en": {
   "avif": true,
-  "h": 900,
-  "w": 1600,
+  "h": 427,
+  "w": 700,
   "widths": [
-   800,
-   1600
+   700
   ]
  },
  "ui-causos-es": {
   "avif": true,
-  "h": 900,
-  "w": 1600,
+  "h": 427,
+  "w": 700,
   "widths": [
-   800,
-   1600
+   700
   ]
  },
  "ui-causos-ja": {
   "avif": true,
-  "h": 900,
-  "w": 1600,
+  "h": 450,
+  "w": 700,
   "widths": [
-   800,
-   1600
+   700
   ]
  },
  "ui-causos-pt-br": {
   "avif": true,
-  "h": 900,
-  "w": 1600,
+  "h": 427,
+  "w": 700,
   "widths": [
-   800,
-   1600
+   700
   ]
  },
  "ui-inventory-en": {
   "avif": true,
-  "h": 900,
-  "w": 1600,
+  "h": 674,
+  "w": 1198,
   "widths": [
    800,
-   1600
+   1198
   ]
  },
  "ui-inventory-es": {
   "avif": true,
-  "h": 900,
-  "w": 1600,
+  "h": 674,
+  "w": 1198,
   "widths": [
    800,
-   1600
+   1198
   ]
  },
  "ui-inventory-ja": {
   "avif": true,
-  "h": 900,
-  "w": 1600,
+  "h": 674,
+  "w": 1198,
   "widths": [
    800,
-   1600
+   1198
   ]
  },
  "ui-inventory-pt-br": {
   "avif": true,
-  "h": 900,
-  "w": 1600,
+  "h": 674,
+  "w": 1198,
   "widths": [
    800,
-   1600
+   1198
   ]
  },
  "ui-legends-en": {
   "avif": true,
-  "h": 900,
+  "h": 656,
   "w": 1600,
   "widths": [
    800,
@@ -386,7 +408,7 @@
  },
  "ui-legends-es": {
   "avif": true,
-  "h": 900,
+  "h": 656,
   "w": 1600,
   "widths": [
    800,
@@ -395,7 +417,7 @@
  },
  "ui-legends-ja": {
   "avif": true,
-  "h": 900,
+  "h": 656,
   "w": 1600,
   "widths": [
    800,
@@ -404,7 +426,7 @@
  },
  "ui-legends-pt-br": {
   "avif": true,
-  "h": 900,
+  "h": 656,
   "w": 1600,
   "widths": [
    800,

@@ -1,15 +1,17 @@
 {
   "meta": {
     "title": "QUEBRANTO · Un soulslike de folclore brasileño",
-    "description": "La Cuca no durmió, y las leyendas vinieron por los niños. Un soulslike metódico de folclore brasileño. Demo del Acto 1 para Windows y macOS.",
+    "description": "La Cuca no durmió, y las leyendas vinieron por los niños. Un soulslike metódico de folclore brasileño, en desarrollo para Windows y macOS, con la demo del Acto 1 en camino.",
     "og_title": "QUEBRANTO, un soulslike de folclore brasileño",
     "og_description": "La Cuca no durmió, y las leyendas vinieron por los niños. Mira los tráileres y sigue la demo del Acto 1.",
-    "og_image_alt": "El logo de QUEBRANTO, con un ojo cerrado en lugar de la última letra, sobre el Lobisomem rondando un corral de noche",
+    "og_image_alt": "El logo de QUEBRANTO, con un ojo cerrado en lugar de la última letra, bajo el Lobisomem de pie en el corral, con una marca roja encendida en el pecho",
     "ld_description": "Un soulslike metódico hecho de folclore brasileño. Una noche la Cuca no durmió, y las leyendas se llevaron a los niños de la vieja finca.",
     "genre": [
       "Soulslike",
       "RPG de acción"
-    ]
+    ],
+    "description_open": "La Cuca no durmió, y las leyendas vinieron por los niños. Un soulslike metódico de folclore brasileño. Juega la demo del Acto 1 en Windows y macOS.",
+    "og_description_open": "La Cuca no durmió, y las leyendas vinieron por los niños. Mira los tráileres y juega la demo del Acto 1."
   },
   "nav": {
     "skip": "Saltar a los tráileres",
@@ -57,14 +59,14 @@
     "tag_beyond": "después de la demo",
     "motion_pause": "Pausar el movimiento",
     "motion_play": "Activar el movimiento",
-    "scroll": "Desliza"
+    "status_demo_open": "Demo del Acto 1 ya disponible"
   },
   "trailers": {
     "label": "Míralo en movimiento",
     "gameplay_title": "Tráiler de jugabilidad",
     "gameplay_text": "Tres leyendas, un machete y un cedazo de paja. Desvíos, golpes críticos y jefes que cambian mientras sangran.",
     "gameplay_aria": "Reproducir el tráiler de jugabilidad, 1 minuto y 32 segundos",
-    "gameplay_alt": "Jugabilidad: el caminante frente al Boitatá, una serpiente de fuego enroscada en un campo quemado, con la barra de vida del jefe en la parte baja de la pantalla",
+    "gameplay_alt": "Jugabilidad: el Boitatá, una serpiente de fuego, se alza sobre el caminante en un campo quemado",
     "story_title": "Tráiler de historia",
     "story_text": "La rueda alrededor de la hoguera, la guarida y la mañana siguiente.",
     "story_aria": "Reproducir el tráiler de historia, 1 minuto y 24 segundos",
@@ -113,16 +115,16 @@
     "elders_title": "Quién se quedó en el Sítio",
     "benta_name": "Dona Benta",
     "benta_line": "Los niños van a volver. Marqué la página donde se quedaron.",
-    "benta_alt": "Dona Benta, de moño blanco y anteojos redondos, con una mano sobre la boca",
+    "benta_alt": "Dona Benta sentada en su mecedora, con chal color vino y un libro en el regazo",
     "nastacia_name": "Tia Nastácia",
     "nastacia_line": "Quédate de pie, si quieres. Desde aquella noche ya no me siento cerca del fuego.",
-    "nastacia_alt": "Tia Nastácia de pie en el patio, con pañuelo blanco y chal verde, una mano extendida",
+    "nastacia_alt": "Tia Nastácia de pie en el patio, con pañuelo blanco y chal verde",
     "barnabe_name": "Barnabé",
     "barnabe_line": "Hace tres noches que las gallinas desaparecen sin ruido. Lo que se lleva una gallina sin ruido no es zorro.",
-    "barnabe_alt": "Barnabé, de barba blanca y sombrero de paja, mirando de lado con media sonrisa",
+    "barnabe_alt": "Barnabé sentado junto al gallinero, con sombrero de paja, hablando con una mano en alto",
     "rabico_name": "Rabicó",
     "rabico_line": "No vi al bicho. Pero casi lo vi.",
-    "rabico_alt": "El cerdo Rabicó con el hocico metido entre las tablas de una cerca"
+    "rabico_alt": "El cerdo Rabicó en el patio, con collar de cuero y el hocico en el suelo"
   },
   "act2": {
     "kicker": "Acto II · Las leyendas",
@@ -188,12 +190,15 @@
   "gate": {
     "title": "Que estés ahí cuando se abra el portón.",
     "text": "La demo del Acto 1 todavía no es pública. No tiene fecha ni página de tienda. Los videos nuevos y el día de apertura salen primero en TikTok.",
-    "text_open": "La demo del Acto 1 ya está disponible para Windows y macOS."
+    "text_open": "La demo del Acto 1 ya está disponible para Windows y macOS.",
+    "title_open": "El portón está abierto.",
+    "text_store": "La demo del Acto 1 todavía no es pública y no tiene fecha. La página del juego en la tienda ya está abierta: seguirlo ahí es la forma de enterarte del día de apertura.",
+    "text_news": "La demo del Acto 1 todavía no es pública y no tiene fecha. Deja tu correo y el día de apertura te llega primero ahí."
   },
   "act3": {
     "kicker": "Acto III · La pelea",
     "line1": "Lee. Desvía. Castiga.",
-    "card_alt": "El Boitatá baja su cabeza en llamas sobre el caminante en un campo quemado",
+    "card_alt": "El Boitatá escupe un chorro de fuego sobre el campo quemado, con el caminante firme frente a él",
     "head1": "La mano lenta pierde.",
     "head2": "La codiciosa también.",
     "p1": "Cada intercambio es una lectura. El aliento paga cada golpe, cada esquiva y cada guardia en alto. Desvía el golpe que sepas leer y, cuando se abra el hueco, clava el crítico.",
@@ -218,12 +223,12 @@
     "rapadura": "Rapadura",
     "rapadura_note": "Devuelve el aliento.",
     "world_title": "Un mundo que se pliega",
-    "world_text": "Patios, barrancos de barro rojo y corrales apilados unos sobre otros. Un atajo se abre desde el otro lado y estás en un lugar que conoces. Las hogueras son los únicos lugares seguros de la noche.",
-    "world_alt": "El caminante en un camino de tierra, de noche, bajando hacia una hoguera encendida junto a una cerca",
+    "world_text": "Patios, barrancos de barro rojo, corrales y cañones que vuelven sobre sí mismos. Un atajo se abre desde el otro lado y estás en un lugar que conoces. Las hogueras son los únicos lugares seguros de la noche.",
+    "world_alt": "El caminante corre por un sendero de tierra entre la hierba alta, hacia las casas del Sítio, con barrancos de barro rojo a ambos lados",
     "causos_title": "Cada leyenda es una historia que guardas",
     "causo_name": "El Cedazo en el Remolino",
     "causos_text": "Cada <i lang=\"pt-BR\">causo</i> que cuentan los mayores se vuelve un folleto de cordel, grabado en madera y colgado en tu cuerda. Cada uno guarda lo que la gente dice que hay que hacer.",
-    "causos_alt": "La pantalla de Causos del juego: folletos grabados en madera colgados de una cuerda con pinzas, uno de ellos abierto en El Cedazo en el Remolino"
+    "causos_alt": "Un folleto abierto: el grabado de un remolino con un cedazo encima, el título El Cedazo en el Remolino y su lema"
   },
   "act4": {
     "kicker": "Acto IV · La demo",
@@ -263,28 +268,30 @@
     "langs_dt": "Interfaz, subtítulos y voces",
     "release_dt": "Lanzamiento",
     "release_dd": "En desarrollo. Aún sin fecha ni página de tienda.",
-    "release_dd_open": "Ya disponible.",
+    "release_dd_open": "La demo del Acto 1 ya está disponible. El juego completo sigue en desarrollo, sin fecha.",
     "tongues_title": "Contado en cuatro idiomas",
     "tongues_text": "Toda la demo está en español, inglés, portugués de Brasil y japonés: interfaz, subtítulos y voces.",
     "tongues_group": "Mostrar la pantalla de Leyendas en",
-    "tongues_alt": "La pantalla de Leyendas del juego: un armario verde oscuro con el Lobisomem dentro, su nombre tachado y reemplazado por El Séptimo Hijo"
+    "tongues_alt": "La pantalla de Leyendas del juego: un armario verde oscuro con el Lobisomem dentro, su nombre tachado y reemplazado por El Séptimo Hijo",
+    "release_dd_store": "En desarrollo, aún sin fecha. La página de la tienda ya está abierta."
   },
   "stills": {
     "title": "Imágenes del juego",
     "hint": "Elige una imagen para verla más grande.",
     "lobisomem": "El Lobisomem de pie sobre el caminante en el corral, de noche, con su barra de vida en la parte baja de la pantalla",
-    "boitata": "El caminante frente al Boitatá, una serpiente de fuego enroscada en un campo quemado",
     "mapinguari": "El Mapinguari, con la boca abierta en el vientre, cerrándose sobre el caminante en un claro",
-    "kids": "Pedrinho, Narizinho y la muñeca Emília junto al banco del patio, escuchando",
     "title_screen": "La pantalla de título: la casa de la finca de noche, una hoguera en el patio y el logo de QUEBRANTO con un ojo cerrado en lugar de la última letra",
-    "inventory": "El inventario, dispuesto como una mesa con tapetes de ganchillo: resortera, cedazo, machete, cuchillo de sangrar, azada, miel y rapadura",
+    "inventory": "El inventario: la Resortera de Pedrinho destacada sobre un tapete de ganchillo, con su descripción y las tres herramientas de la mano derecha",
     "legends": "La pantalla de Leyendas: un armario verde oscuro con el Lobisomem dentro, su nombre tachado y reemplazado por El Séptimo Hijo",
-    "causos": "La pantalla de Causos: folletos grabados en madera colgados de una cuerda, uno abierto en El Cedazo en el Remolino",
     "viewer": "Visor de imágenes",
     "prev": "Imagen anterior",
     "next": "Imagen siguiente",
     "close": "Cerrar",
-    "of": "de"
+    "of": "de",
+    "gate": "El caminante cruza el portón del corral, con un velo de niebla azul cerrando el paso a su espalda",
+    "trail": "El caminante en un sendero entre la hierba, frente a unos escalones de madera que suben un barranco de barro rojo",
+    "road": "El caminante en un camino de tierra, de noche, bajando hacia una hoguera encendida junto a una cerca",
+    "zoom_hint": "Toca la imagen para ampliarla."
   },
   "player": {
     "aria": "Tráiler",

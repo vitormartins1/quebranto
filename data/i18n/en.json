@@ -1,15 +1,17 @@
 {
   "meta": {
     "title": "QUEBRANTO · A soulslike made of Brazilian folklore",
-    "description": "The Cuca did not sleep, and the legends came for the children. A methodical soulslike made of Brazilian folklore. Act 1 demo for Windows and macOS.",
+    "description": "The Cuca did not sleep, and the legends came for the children. A methodical soulslike made of Brazilian folklore, in development for Windows and macOS. Act 1 demo on the way.",
     "og_title": "QUEBRANTO, a soulslike made of Brazilian folklore",
     "og_description": "The Cuca did not sleep, and the legends came for the children. Watch the trailers and follow the Act 1 demo.",
-    "og_image_alt": "The QUEBRANTO logo, its last letter a closed eye, over the Lobisomem prowling a corral at night",
+    "og_image_alt": "The QUEBRANTO logo, its last letter a closed eye, beneath the Lobisomem standing in the corral with a red mark burning on his chest",
     "ld_description": "A methodical soulslike made of Brazilian folklore. One night the Cuca did not sleep, and the legends carried off the children of the old farm.",
     "genre": [
       "Soulslike",
       "Action RPG"
-    ]
+    ],
+    "description_open": "The Cuca did not sleep, and the legends came for the children. A methodical soulslike made of Brazilian folklore. Play the Act 1 demo on Windows and macOS.",
+    "og_description_open": "The Cuca did not sleep, and the legends came for the children. Watch the trailers and play the Act 1 demo."
   },
   "nav": {
     "skip": "Skip to the trailers",
@@ -57,14 +59,14 @@
     "tag_beyond": "beyond the demo",
     "motion_pause": "Pause motion",
     "motion_play": "Play motion",
-    "scroll": "Scroll"
+    "status_demo_open": "Act 1 demo out now"
   },
   "trailers": {
     "label": "See it move",
     "gameplay_title": "Gameplay trailer",
     "gameplay_text": "Three legends, a bush knife and a straw sieve. Parries, critical strikes, bosses that change as they bleed.",
     "gameplay_aria": "Play the gameplay trailer, 1 minute 32 seconds",
-    "gameplay_alt": "Gameplay: the wanderer faces the Boitatá, a serpent of fire coiled in a burnt field, with the boss health bar at the bottom of the screen",
+    "gameplay_alt": "Gameplay: the Boitatá, a serpent of fire, rears over the wanderer in a burnt field",
     "story_title": "Story trailer",
     "story_text": "The circle around the fire, the lair, and the morning after.",
     "story_aria": "Play the story trailer, 1 minute 24 seconds",
@@ -113,16 +115,16 @@
     "elders_title": "Who stayed at the Sítio",
     "benta_name": "Dona Benta",
     "benta_line": "The children will come back. I marked the page where they stopped.",
-    "benta_alt": "Dona Benta, white hair in a bun and round glasses, a hand over her mouth",
+    "benta_alt": "Dona Benta in her rocking chair, a wine-red shawl on her shoulders and a book in her lap",
     "nastacia_name": "Tia Nastácia",
     "nastacia_line": "Stay on your feet, if you like. Since that night I don't sit near the fire anymore.",
-    "nastacia_alt": "Tia Nastácia standing in the yard in a white headscarf and green shawl, one hand held out",
+    "nastacia_alt": "Tia Nastácia standing in the yard in a white headscarf and green shawl",
     "barnabe_name": "Barnabé",
     "barnabe_line": "Three nights now the hens vanish without a sound. What takes a hen without a sound is no fox.",
-    "barnabe_alt": "Barnabé, white beard and straw hat, looking aside with half a smile",
+    "barnabe_alt": "Barnabé sitting by the henhouse in a straw hat, talking with one hand raised",
     "rabico_name": "Rabicó",
     "rabico_line": "I didn't see the beast. But I almost saw it.",
-    "rabico_alt": "Rabicó the pig, his snout pushed between the rails of a fence"
+    "rabico_alt": "Rabicó the pig in the farmyard, a leather collar on his neck, snout to the ground"
   },
   "act2": {
     "kicker": "Act II · The legends",
@@ -188,12 +190,15 @@
   "gate": {
     "title": "Be there when the gate opens.",
     "text": "The Act 1 demo is not public yet. There is no date and no store page. New footage and the opening day go out first on TikTok.",
-    "text_open": "The Act 1 demo is out for Windows and macOS."
+    "text_open": "The Act 1 demo is out for Windows and macOS.",
+    "title_open": "The gate is open.",
+    "text_store": "The Act 1 demo is not public yet and has no date. The store page is up: following the game there is how you hear the day it opens.",
+    "text_news": "The Act 1 demo is not public yet and has no date. Leave your email and the opening day reaches you there first."
   },
   "act3": {
     "kicker": "Act III · The fight",
     "line1": "Read. Parry. Punish.",
-    "card_alt": "The Boitatá lowers its burning head over the wanderer in a scorched field",
+    "card_alt": "The Boitatá breathes a jet of fire across a scorched field while the wanderer stands his ground",
     "head1": "Slow hands lose.",
     "head2": "So do greedy ones.",
     "p1": "Every exchange is a reading. Stamina pays for each swing, each dodge and each raised guard. Parry the blow you can read, and when the opening shows, drive the critical strike home.",
@@ -218,12 +223,12 @@
     "rapadura": "Rapadura",
     "rapadura_note": "Gives back your breath.",
     "world_title": "A world that folds back",
-    "world_text": "Farmyards, red clay ravines and corrals stacked over one another. A shortcut opens from the far side and you are standing somewhere you know. Bonfires are the only safe places in the night.",
-    "world_alt": "The wanderer on a dirt road at night, walking down toward a bonfire burning beside a fence",
+    "world_text": "Farmyards, red clay ravines, corrals and canyons that loop back on themselves. A shortcut opens from the far side and you are standing somewhere you know. Bonfires are the only safe places in the night.",
+    "world_alt": "The wanderer runs down a dirt trail through tall grass toward the farm buildings, red clay banks on either side",
     "causos_title": "Every legend is a story you keep",
     "causo_name": "The Sieve in the Whirlwind",
     "causos_text": "Each <i lang=\"pt-BR\">causo</i> the elders tell becomes a cordel chapbook, cut in woodblock and pinned to your line. Each one keeps what folk say is to be done about it.",
-    "causos_alt": "The Causos screen of the game: woodcut chapbooks pinned to a line with clothespins, one of them open to The Sieve in the Whirlwind"
+    "causos_alt": "An open chapbook: a woodcut of a whirlwind with a sieve over it, the title The Sieve in the Whirlwind and its motto"
   },
   "act4": {
     "kicker": "Act IV · The demo",
@@ -263,28 +268,30 @@
     "langs_dt": "Interface, subtitles and voices",
     "release_dt": "Release",
     "release_dd": "In development. No date or store page yet.",
-    "release_dd_open": "Out now.",
+    "release_dd_open": "The Act 1 demo is out now. The full game is still in development, with no date.",
     "tongues_title": "Told in four languages",
     "tongues_text": "The whole demo plays in English, Brazilian Portuguese, Spanish and Japanese: interface, subtitles and voices.",
     "tongues_group": "Show the Legends screen in",
-    "tongues_alt": "The Legends screen of the game: a dark green cabinet with the Lobisomem inside, his name struck out and replaced by The Seventh Son"
+    "tongues_alt": "The Legends screen of the game: a dark green cabinet with the Lobisomem inside, his name struck out and replaced by The Seventh Son",
+    "release_dd_store": "In development, no date yet. The store page is up."
   },
   "stills": {
     "title": "Stills from the game",
     "hint": "Select a still to see it larger.",
     "lobisomem": "The Lobisomem stands over the wanderer in the corral at night, his health bar across the bottom of the screen",
-    "boitata": "The wanderer faces the Boitatá, a serpent of fire coiled in a burnt field",
     "mapinguari": "The Mapinguari, mouth open in its belly, closing on the wanderer in a forest clearing",
-    "kids": "Pedrinho, Narizinho and the doll Emília by the bench in the farmyard, listening",
     "title_screen": "The title screen: the farmhouse at night, a fire in the yard, the QUEBRANTO logo with a closed eye for its last letter",
-    "inventory": "The inventory, laid out like a table with crochet doilies: slingshot, sieve, bush knife, bleeding knife, hoe, honey and rapadura",
+    "inventory": "The inventory: Pedrinho's Slingshot shown on a crochet doily with its description, beside the three tools of the right hand",
     "legends": "The Legends screen: a dark green cabinet with the Lobisomem inside, his name struck out and replaced by The Seventh Son",
-    "causos": "The Causos screen: woodcut chapbooks pinned to a line, one open to The Sieve in the Whirlwind",
     "viewer": "Still viewer",
     "prev": "Previous still",
     "next": "Next still",
     "close": "Close",
-    "of": "of"
+    "of": "of",
+    "gate": "The wanderer steps through the corral gate, a veil of blue mist sealing the way behind him",
+    "trail": "The wanderer on a trail through the grass, facing wooden steps that climb a red clay bank",
+    "road": "The wanderer on a dirt road at night, walking down toward a bonfire burning beside a fence",
+    "zoom_hint": "Tap the image to zoom in."
   },
   "player": {
     "aria": "Trailer",

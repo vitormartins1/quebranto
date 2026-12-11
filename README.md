@@ -29,10 +29,21 @@ Tudo que ainda não existe está em **um lugar só**: `data/site.json`, no bloco
 | `steam` | Sem `demo`, vira o botão principal ("Wishlist on Steam"). Com `demo`, aparece como botão secundário. |
 | `itch` | Idem, na sequência. |
 | `newsletter` | Idem ("Get the demo by email"). É o único canal que não depende de algoritmo: vale abrir antes do festival. |
-| `discord`, `youtube_channel` | Botões extras no bilhete da demo. |
+| `youtube_channel`, `discord` | Botões ao lado do TikTok no bilhete da demo, na faixa do meio da página e nos créditos, e entram no `sameAs` do estúdio (JSON-LD). Hoje o TikTok é o único canal: o canal do YouTube que hospeda os dois trailers entra aqui, com o ok do dono. |
 | `presskit` | Link "Press kit" na linha de imprensa dos créditos. |
 
 A fila do botão principal é `demo > steam > itch > newsletter`. Com todos vazios (o estado de hoje), a barra diz "Follow the demo" e leva ao bilhete, e o bilhete leva ao TikTok.
+
+**Os textos acompanham o link.** Toda frase que fala de data, loja ou demo tem uma versão por estado, e o `build.py` escolhe sozinho (função `estado`):
+
+| Estado | Quando | Chaves usadas em `data/i18n/*.json` |
+|---|---|---|
+| `none` | nada preenchido (hoje) | `hero.status_demo`, `gate.title`, `gate.text`, `act4.release_dd`, `meta.description`, `meta.og_description` |
+| `news` | só `newsletter` | `gate.text_news` (o resto como em `none`) |
+| `store` | `steam` ou `itch`, sem `demo` | `gate.text_store`, `act4.release_dd_store` |
+| `demo` | `demo` preenchido | `hero.status_demo_open`, `gate.title_open`, `gate.text_open`, `act4.release_dd_open`, `meta.description_open`, `meta.og_description_open` |
+
+O link da loja entra também no JSON-LD (`sameAs` do jogo) e o da demo em `installUrl`. Mudou de estado? Leia as quatro frases na página antes de publicar.
 
 No mesmo arquivo:
 
@@ -61,7 +72,7 @@ tools/_fixos/                  peças retocadas à mão: a chapa do título sem 
 docs/PLANO-DE-VIDEO-E-VENDA.md o plano das peças de vídeo que faltam e onde entram
 ```
 
-O molde entende quatro coisas: `{{chave}}` (texto com escape), `{{{chave}}}` (texto cru, pode ter `<i>`), `{{#each lista}}...{{/each}}`, `{{#if chave}}...{{else}}...{{/if}}`, e a etiqueta `<x-pic name="..." alt="...">`, que vira `<picture>` com AVIF, WebP, `srcset`, largura e altura.
+O molde entende quatro coisas: `{{chave}}` (texto com escape), `{{{chave}}}` (texto cru, pode ter `<i>`), `{{#each lista}}...{{/each}}`, `{{#if chave}}...{{else}}...{{/if}}`, e a etiqueta `<x-pic name="..." alt="...">`, que vira `<picture>` com AVIF, WebP, `srcset`, largura e altura. `@big:nome` vira o caminho do maior `.webp` da imagem (é o que o visor abre).
 
 ## Trocar imagem ou vídeo
 
@@ -74,8 +85,10 @@ zsh tools/build_fonts.sh                                  # fontes (usa uv para 
 python3 tools/build.py
 ```
 
-- Cada corte de vídeo é uma linha do `build_video.sh` (arquivo, início, duração, peso em kbps). Se mudar os tempos do laço da dobra, mude também os `data-from` e `data-to` das legendas em `src/template.html`.
-- Cada imagem é uma linha do `build_images.py` (arquivo, recorte, larguras).
+- Cada corte de vídeo é uma linha do `build_video.sh` (arquivo, início, duração, x do recorte, peso em kbps). Se mudar os tempos do laço da dobra, mude também os `data-from` e `data-to` das legendas em `src/template.html`.
+- **A HUD fica fora dos laços.** O material do press kit tem a HUD queimada (com o nome do chefe em inglês), e ela batia nos botões e nas legendas do site. Todo corte sai da faixa limpa do quadro (`Y0=130`, `ALT=770` no `build_video.sh`; `LIMPA_Y` no `build_images.py`). Material gravado sem HUD dispensa o recorte.
+- Cada imagem é uma linha do `build_images.py` (arquivo, recorte, larguras). O script apaga de `assets/img` o que deixou de ser usado.
+- **Três telas da UI estão recortadas de propósito** (`RECORTE_UI` no `build_images.py`), porque as capturas de hoje mostram estado de teste ou bug do jogo: Lendas (só o armário), Inventário (sem a matula) e Causos (só a página do folheto). Regravou as telas sem os defeitos? Troque a caixa por `None`.
 - A UI do jogo aparece **na língua da página**: as capturas `ux_{pt-BR,en,es,ja}_*.png` viram `ui-*-{pt-br,en,es,ja}`. Regravou as telas no jogo? Rode o `build_images.py`.
 
 ## Como as línguas funcionam
@@ -86,8 +99,9 @@ python3 tools/build.py
 
 ## Parâmetros para testar e fotografar
 
-- `?still` mantém a chapa do título (o laço não começa); `?attract` começa o laço na hora.
+- `?still` deixa tudo parado (a chapa do título, os laços em pausa, o botão dizendo "Ligar o movimento"); `?attract` começa o laço na hora.
 - `?foto` carrega todas as imagens de uma vez e esconde o convite de língua, para a foto de página inteira.
+- Os três valem pelo **nome exato** do parâmetro: um link de campanha como `?utm_campaign=fotos` não liga nenhum deles.
 - Fotografar: `uv run -q --with playwright==1.65.3 python foto.py "http://localhost:8800/?foto" saida.png 1440 900 inteira`.
 
 ## Publicar
@@ -96,4 +110,4 @@ O GitHub Pages serve o branch `main`. Este trabalho está no branch `landing-nov
 
 ## Antes de publicar, falta decidir
 
-Ver a lista completa no fim de `docs/PLANO-DE-VIDEO-E-VENDA.md`. Em resumo: a redação do verbete "quebranto", a nota de IA e o crédito a Lobato, "teclado e mouse ou controle" na ficha, a revisão por nativo do espanhol e do japonês desta página, e o teste em Safari, iPhone e leitor de tela.
+Ver a lista completa em `docs/PLANO-DE-VIDEO-E-VENDA.md` (seções 5 e 6). Em resumo: a redação do verbete "quebranto", a nota de IA e o crédito a Lobato, "teclado e mouse ou controle" na ficha, o canal do YouTube (`links.youtube_channel`), a revisão por nativo do espanhol e do japonês desta página, o teste em Safari, iPhone e leitor de tela, e as três telas do jogo que estão recortadas à espera de regravação (seção 6.1).
