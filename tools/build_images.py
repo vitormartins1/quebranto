@@ -97,7 +97,7 @@ for pasta, sufixo in LINGUAS.items():
         salva(abre(f'{UX}ux_{sufixo}_{tela}.png'), f'{nome}-{pasta}', [1600, 800], 80)
 
 # ---------- xilogravuras dos causos: tinta com alfa, para assentar no papel ----------
-for nome, arq in [('xilo-gente', 'Xilo_gente'), ('xilo-lugares', 'Xilo_lugares'), ('xilo-setimo', 'Xilo_OSetimoFilho')]:
+for nome, arq in [('xilo-gente', 'Xilo_gente'), ('xilo-lugares', 'Xilo_lugares')]:
     g = Image.open(f'{XILO}{arq}.png').convert('L')
     alfa = g.point(lambda v: max(0, min(255, round((0.62 - v / 255) / 0.34 * 255))))
     im = Image.new('RGBA', g.size, (28, 22, 17, 0)); im.putalpha(alfa); im = im.crop(im.getbbox())

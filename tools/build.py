@@ -158,12 +158,13 @@ def json_ld(site, t, lingua, url, og):
         if tr.get('upload_date'):
             v['uploadDate'] = tr['upload_date']
         return v
-    estudio = {'@type': 'Organization', 'name': 'Causo Studio', 'url': site['links']['studio']}
+    estudio = {'@type': 'Organization', 'name': 'Causo Studio', 'url': site['links']['studio'], 'email': site['links']['email'],
+               'sameAs': [site['links']['tiktok']]}
     jogo = {'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'QUEBRANTO', 'url': url, 'image': og,
             'description': t['meta']['ld_description'], 'genre': t['meta']['genre'], 'gamePlatform': ['Windows', 'macOS'],
             'operatingSystem': 'Windows, macOS', 'applicationCategory': 'Game', 'playMode': 'SinglePlayer',
             'inLanguage': ['en', 'pt-BR', 'es', 'ja'], 'author': estudio, 'publisher': estudio,
-            'sameAs': [site['links']['tiktok']], 'trailer': [video('gameplay'), video('story')]}
+            'trailer': [video('gameplay'), video('story')]}
     return json.dumps(jogo, ensure_ascii=False, indent=1).replace('</', '<\\/')
 
 

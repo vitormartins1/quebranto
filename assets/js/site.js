@@ -262,7 +262,7 @@
         if (hit) { if (hit.code !== data.current) target = hit; break; }
       }
     }
-    if (!target || sessionAsked()) return;
+    if (!target || sessionAsked() || query.indexOf('foto') > -1) return;
     var text = $('#suggest-text'), go = $('#suggest-go'), x = $('#suggest-x');
     text.textContent = target.text; text.lang = target.html_lang;
     go.textContent = target.go; go.lang = target.html_lang; go.href = target.href; go.hreflang = target.html_lang;

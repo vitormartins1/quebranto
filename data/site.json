@@ -26,7 +26,7 @@
   "languages": [
     { "code": "en",    "dir": "",       "html_lang": "en",    "og_locale": "en_US", "label": "English",   "short": "EN" },
     { "code": "pt-br", "dir": "pt-br/", "html_lang": "pt-BR", "og_locale": "pt_BR", "label": "Português", "short": "PT" },
-    { "code": "es",    "dir": "es/",    "html_lang": "es",    "og_locale": "es_419", "label": "Español",  "short": "ES" },
+    { "code": "es",    "dir": "es/",    "html_lang": "es",    "og_locale": "es_LA", "label": "Español",  "short": "ES" },
     { "code": "ja",    "dir": "ja/",    "html_lang": "ja",    "og_locale": "ja_JP", "label": "日本語",     "short": "日本語" }
   ]
 }

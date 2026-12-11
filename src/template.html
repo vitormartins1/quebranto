@@ -21,6 +21,9 @@
   <meta property="og:locale" content="{{og_locale}}">
 {{#each og_alternates}}  <meta property="og:locale:alternate" content="{{this}}">
 {{/each}}  <meta property="og:video" content="https://www.youtube.com/embed/{{trailer.gameplay.id}}">
+  <meta property="og:video:type" content="text/html">
+  <meta property="og:video:width" content="1280">
+  <meta property="og:video:height" content="720">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{meta.og_title}}">
   <meta name="twitter:description" content="{{meta.og_description}}">
@@ -320,7 +323,7 @@
         </article>
       </div>
 
-      <aside class="gate" aria-labelledby="gate-title">
+      <div class="gate" role="group" aria-labelledby="gate-title">
         <div class="wrap gate-in">
           <div>
             <h2 class="gate-title" id="gate-title">{{gate.title}}</h2>
@@ -331,7 +334,7 @@
             <a class="btn btn-ghost btn-play" href="https://youtu.be/{{trailer.gameplay.id}}" data-trailer="{{trailer.gameplay.id}}"><span class="play" aria-hidden="true"></span>{{cta.watch_gameplay}}</a>
           </div>
         </div>
-      </aside>
+      </div>
     </section>
 
     <!-- ============ ACT III ============ -->
@@ -423,7 +426,7 @@
 {{/each}}          </ol>
         </div>
 
-        <aside class="demo-side" id="follow" aria-label="{{act4.side_aria}}">
+        <div class="demo-side" id="follow" role="group" aria-label="{{act4.side_aria}}">
           <dl class="demo-facts">
             <div><dt>{{act4.length_dt}}</dt><dd>{{act4.length_dd}}</dd></div>
             <div><dt>{{about.platforms_dt}}</dt><dd>{{about.platforms_dd}}</dd></div>
@@ -435,7 +438,7 @@
 {{#each cta.extras}}            <a class="btn btn-ghost" href="{{this.href}}" rel="noopener">{{this.label}}</a>
 {{/each}}            <p class="cta-note">{{gate.text_now}}</p>
           </div>
-        </aside>
+        </div>
       </div>
 {{#if proof}}
       <div class="wrap proof">

@@ -10,6 +10,11 @@
 @font-face { font-family: "Alegreya Sans"; src: url("../fonts/AlegreyaSans-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
 @font-face { font-family: "Bahianita"; src: url("../fonts/Bahianita-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Atkinson Next"; src: url("../fonts/AtkinsonHyperlegibleNext-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+/* Fallbacks cut to the width of the real faces, so the title block does not jump when the web fonts arrive (CLS) */
+@font-face { font-family: "Alegreya Fallback"; src: local("Georgia"); font-weight: 400; font-style: normal; size-adjust: 93%; }
+@font-face { font-family: "Alegreya Fallback"; src: local("Georgia Italic"), local("Georgia-Italic"); font-weight: 400; font-style: italic; size-adjust: 80%; }
+@font-face { font-family: "Alegreya Fallback"; src: local("Georgia Bold"), local("Georgia-Bold"); font-weight: 600 900; font-style: normal; size-adjust: 81%; }
+@font-face { font-family: "Alegreya Sans Fallback"; src: local("Trebuchet MS"), local("TrebuchetMS"), local("Arial"); font-weight: 500; font-style: normal; size-adjust: 86%; }
 /* Japanese: a subset of Noto Serif JP cut to the characters of the ja page (tools/build_fonts.sh). Only the ja page asks for it. */
 @font-face { font-family: "QB Serif JP"; src: url("../fonts/NotoSerifJP-Regular.ja.woff2") format("woff2"); font-weight: 400 500; font-style: normal; font-display: swap; }
 @font-face { font-family: "QB Serif JP"; src: url("../fonts/NotoSerifJP-Bold.ja.woff2") format("woff2"); font-weight: 600 900; font-style: normal; font-display: swap; }
@@ -33,8 +38,8 @@
   --acc-boitata: #f39a55;
   --acc-mapinguari: var(--palha);
 
-  --serif: "Alegreya", Georgia, "Times New Roman", serif;
-  --sans: "Alegreya Sans", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  --serif: "Alegreya", "Alegreya Fallback", Georgia, "Times New Roman", serif;
+  --sans: "Alegreya Sans", "Alegreya Sans Fallback", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
   --ui: "Atkinson Next", "Segoe UI", system-ui, sans-serif;
   --cordel: "Bahianita", "Arial Narrow", Impact, sans-serif;
   --track: .18em;       /* letter-spacing of the small uppercase labels */
@@ -62,6 +67,13 @@ body {
 html[lang="ja"] body { font-size: 1.0625rem; line-height: 1.85; line-break: strict; overflow-wrap: anywhere; }
 html[lang="ja"] i, html[lang="ja"] em, html[lang="ja"] blockquote, html[lang="ja"] .legend-quote, html[lang="ja"] .legend-epithet,
 html[lang="ja"] .credits-line, html[lang="ja"] .shelf-note, html[lang="ja"] .arsenal span { font-style: normal; }
+/* Japanese breaks lines by phrase where the browser can (Chromium); elsewhere it falls back to the normal rule */
+html[lang="ja"] :is(.title-genre, .title-hook, .card-line, .head, .gate-title, .gate-text, .pitch-lead, .legend-name, .legend-quote, .unseen-name, .arsenal b, .arsenal span,
+  .route b, .route span, .causo-title, .studio-line, .credits-line, .label, .btn, .say-line, .trailer figcaption, .demo-lead, .cabinet-intro, .arsenal-lead) { word-break: auto-phrase; }
+html[lang="ja"] .title-genre { font-size: clamp(1.35rem, 2.5vw, 2rem); }
+html[lang="ja"] .head { font-size: clamp(1.6rem, 2.9vw, 2.4rem); }
+html[lang="ja"] :is(.legend-facts dd, .facts dd, .demo-facts dd, .say-line, .unseen-world, .roll dd) { font-weight: 400; }
+html[lang="ja"] .arsenal { grid-template-columns: repeat(auto-fit, minmax(7.6rem, 1fr)); }
 /* 日本語 written on the other pages: a system face, so the Japanese web font is never fetched there */
 html:not([lang="ja"]) [lang="ja"] { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif; }
 
@@ -132,13 +144,13 @@ html[lang="ja"] .btn { letter-spacing: .06em; }
 .bar.is-solid { background: rgba(8, 11, 9, .93); backdrop-filter: blur(8px); border-bottom-color: rgba(169, 189, 139, .16); }
 .bar-mark { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--cera); font-size: 2.7rem; min-height: 44px; }
 .bar-mark:hover { color: var(--cera); }
-.bar-word { font: 900 1.15rem/1 "Alegreya", Georgia, serif; letter-spacing: .06em; text-transform: uppercase; opacity: 0; transform: translateX(-6px); transition: opacity .3s, transform .3s; }
+.bar-word { font: 900 1.15rem/1 "Alegreya", "Alegreya Fallback", Georgia, serif; letter-spacing: .06em; text-transform: uppercase; opacity: 0; transform: translateX(-6px); transition: opacity .3s, transform .3s; }
 .bar.is-solid .bar-word { opacity: 1; transform: none; }
 .bar-acts { margin-left: auto; display: flex; gap: clamp(.9rem, 2vw, 2rem); }
 .bar-acts a { font: 500 .8125rem/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; color: #d2cab5; padding: .9rem 0; border-bottom: 1px solid transparent; white-space: nowrap; }
 html[lang="ja"] .bar-acts a { letter-spacing: .06em; font-size: .875rem; }
 .bar-acts a:hover, .bar-acts a[aria-current] { color: var(--cera); border-bottom-color: var(--brasa); }
-.act-n { font-family: "Alegreya", Georgia, serif; letter-spacing: .05em; color: var(--brasa); margin-right: .35em; }
+.act-n { font-family: "Alegreya", "Alegreya Fallback", Georgia, serif; letter-spacing: .05em; color: var(--brasa); margin-right: .35em; }
 
 .lang { position: relative; }
 .lang summary { list-style: none; display: inline-flex; align-items: center; gap: .45em; min-height: 44px; padding: 0 .7em; cursor: pointer; font: 500 .8125rem/1 var(--sans); letter-spacing: .14em; color: var(--cera); border: 1px solid rgba(242, 229, 204, .3); border-radius: 2px; background: rgba(6, 8, 7, .5); }
@@ -178,7 +190,7 @@ html[lang="ja"] .bar-acts a { letter-spacing: .06em; font-size: .875rem; }
 .title-head { align-self: end; max-width: 46rem; }
 .logo {
   display: flex; align-items: baseline; white-space: nowrap;
-  font: 900 clamp(3rem, 14.2vw, 7.5rem)/.86 "Alegreya", Georgia, serif; letter-spacing: -.012em; color: var(--cera);
+  font: 900 clamp(3rem, 14.2vw, 7.5rem)/.86 "Alegreya", "Alegreya Fallback", Georgia, serif; letter-spacing: -.012em; color: var(--cera);
   text-shadow: 0 2px 30px rgba(0, 0, 0, .55);
 }
 .logo .eye { margin-left: .035em; transform: translateY(.012em); }
@@ -189,10 +201,11 @@ html[lang="ja"] .title-genre { line-height: 1.35; letter-spacing: 0; }
 html[lang="ja"] .title-hook { line-height: 1.75; }
 
 .title-actions { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
-.title-foot { display: flex; align-items: center; gap: .6rem 1.5rem; flex-wrap: wrap; font: 400 .875rem/1.4 var(--ui); color: #d2cab5; }
+/* the caption has a row of its own with a fixed height: when it changes with the reel, nothing above it moves (CLS) */
+.title-foot { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .35rem 1.5rem; font: 400 .875rem/1.4 var(--ui); color: #d2cab5; }
 .title-status { display: flex; flex-wrap: wrap; gap: .2rem 0; margin-right: auto; text-shadow: 0 1px 8px rgba(0, 0, 0, .9); }
 .title-status li + li::before { content: "·"; margin-inline: .7em; color: var(--brasa); }
-.reel-cap { display: flex; flex-wrap: wrap; gap: .2em .55em; align-items: baseline; text-shadow: 0 1px 8px rgba(0, 0, 0, .9); }
+.reel-cap { grid-column: 1 / -1; grid-row: 1; min-height: 1.75em; display: flex; flex-wrap: wrap; gap: .2em .55em; align-items: baseline; text-shadow: 0 1px 8px rgba(0, 0, 0, .9); }
 .reel-cap-label { font: 500 .8125rem/1 var(--sans); letter-spacing: var(--track); text-transform: uppercase; color: var(--brasa); }
 .reel-cap-line { display: none; color: var(--cera); }
 .reel-cap-line.is-on { display: inline; }
@@ -262,7 +275,7 @@ html[lang="ja"] .card-line { font-weight: 700; font-size: clamp(1.7rem, 3.9vw, 3
 /* ---------- act I: story ---------- */
 .story-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.6rem, 5vw, 4.5rem); align-items: start; padding-block: clamp(2.6rem, 6vw, 4.6rem); }
 .lullaby { padding-left: 1.2rem; border-left: 2px solid var(--feitico); }
-.lullaby p { font: italic 400 clamp(1.7rem, 3vw, 2.5rem)/1.18 "Alegreya", Georgia, serif; color: var(--lilas); text-wrap: balance; }
+.lullaby p { font: italic 400 clamp(1.7rem, 3vw, 2.5rem)/1.18 "Alegreya", "Alegreya Fallback", Georgia, serif; color: var(--lilas); text-wrap: balance; }
 .lullaby footer { margin-top: .6rem; font: 500 1rem/1.4 var(--sans); letter-spacing: .03em; color: var(--cera-dim); }
 .story-copy { display: grid; gap: 1.05rem; max-width: 40rem; }
 .story-copy > p { color: var(--cera-dim); }
@@ -293,7 +306,7 @@ html[lang="ja"] .say-line { line-height: 1.65; font-size: 1rem; }
   background: radial-gradient(circle at 50% 0, rgba(242, 229, 204, .7) 3.5px, transparent 4px) 0 0 / 11px 9px repeat-x; opacity: .7; }
 .door { display: grid; grid-template-rows: 1fr auto; background: #172520; border: 1px solid rgba(169, 189, 139, .22); min-width: 0; text-decoration: none; transition: transform .2s, border-color .2s, box-shadow .2s; }
 .door img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; opacity: .82; transition: opacity .2s; }
-.door span { display: block; padding: .4rem .2rem; background: var(--cera); color: var(--tinta); font: 500 clamp(.8125rem, 1vw, .875rem)/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.door span { display: block; padding: .4rem .2rem; background: var(--cera); color: var(--tinta); font: 500 clamp(.8125rem, 1vw, .875rem)/1.15 var(--sans); letter-spacing: .08em; text-transform: uppercase; text-align: center; overflow-wrap: anywhere; }
 a.door:hover, a.door:focus-visible { border-color: var(--acc); box-shadow: 0 0 0 2px var(--acc); transform: translateY(-3px); color: var(--tinta); }
 a.door:hover img, a.door:focus-visible img { opacity: 1; }
 .door-unseen img { opacity: .5; filter: saturate(.6); }
@@ -397,7 +410,7 @@ html[lang="ja"] .causo-title { font-weight: 700; font-size: clamp(1.4rem, 2.2vw,
 .demo-lead { font-size: clamp(1.15rem, 1.7vw, 1.38rem); line-height: 1.45; color: var(--cera-dim); max-width: 46ch; }
 .route { margin-top: .5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: column; grid-template-rows: repeat(3, auto); column-gap: clamp(1.2rem, 3vw, 2.4rem); counter-reset: stop; }
 .route li { counter-increment: stop; position: relative; display: grid; align-content: start; gap: .15rem; padding: 0 0 1.3rem 3.1rem; }
-.route li::before { content: counter(stop); position: absolute; left: 0; top: -.1rem; width: 2rem; height: 2rem; display: grid; place-items: center; border: 1px solid var(--palha); border-radius: 50%; font: 700 1rem/1 "Alegreya", Georgia, serif; color: var(--cera); background: var(--noite); z-index: 1; }
+.route li::before { content: counter(stop); position: absolute; left: 0; top: -.1rem; width: 2rem; height: 2rem; display: grid; place-items: center; border: 1px solid var(--palha); border-radius: 50%; font: 700 1rem/1 "Alegreya", "Alegreya Fallback", Georgia, serif; color: var(--cera); background: var(--noite); z-index: 1; }
 .route li::after { content: ""; position: absolute; left: 1rem; top: 1.9rem; bottom: -.1rem; border-left: 1px dashed rgba(169, 189, 139, .45); }
 .route li:nth-child(3n)::after { display: none; }
 .route li:last-child::before { border-color: var(--fio); background: var(--fio); color: #fff; }
@@ -526,32 +539,54 @@ html[lang="ja"] .studio-line { font-weight: 700; font-size: clamp(1.3rem, 2.2vw,
   .studio-xilo { max-width: 16rem; }
   .studio-link { justify-self: start; }
 }
+@media (min-width: 700px) and (max-width: 960px) {
+  .trailers-grid { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+  .legend-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; }
+  .pillar-world, .pillar-causos { grid-column: span 6; }
+  .demo-grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+  .route { grid-template-columns: minmax(0, 1fr); grid-auto-flow: row; grid-template-rows: none; }
+  .route li:nth-child(3n)::after { display: block; }
+  .route li:last-child::after { display: none; }
+  .gate-in { grid-template-columns: minmax(0, 1fr) auto; }
+}
+@media (max-width: 360px) {
+  .bar { gap: .4rem; }
+  .bar .btn-small { white-space: normal; max-width: 8.5rem; line-height: 1.1; padding-inline: .6em; }
+  .lang summary { padding-inline: .5em; }
+}
 @media (max-width: 699px) {
   body { font-size: 1.0625rem; }
   .title { min-height: clamp(640px, 100svh, 900px); }
   .title-media { bottom: auto; height: min(62%, 125vw); }
   .title-plate { object-position: 37% 50%; }
   .title-reel { left: 0; width: 100%; object-position: 50% 50%; -webkit-mask-image: none; mask-image: none; }
-  .title-shade { background: linear-gradient(180deg, rgba(6, 8, 7, .72) 0%, rgba(6, 8, 7, .12) 20%, rgba(6, 8, 7, 0) 42%, rgba(11, 14, 12, .82) 80%, var(--noite) 100%); }
+  .title-shade { background: linear-gradient(180deg, rgba(6, 8, 7, .72) 0%, rgba(6, 8, 7, .12) 20%, rgba(6, 8, 7, 0) 40%, rgba(11, 14, 12, .62) 62%, rgba(11, 14, 12, .94) 80%, var(--noite) 100%); }
   .title-ui { grid-template-rows: 1fr auto auto; row-gap: 1rem; }
-  .logo { font-size: clamp(2.9rem, 15.2vw, 4.4rem); }
+  .logo { font-size: min(13.6vw, 4.4rem); }
+  .logo-small { font-size: min(13vw, 4.4rem); }
+  .bar-word { display: none; }
+  .gate .cta .btn { white-space: normal; }
+  .lang ul { min-width: 9.5rem; }
+  .title-ui { grid-template-columns: minmax(0, 1fr); }
   .bar .btn-small { white-space: nowrap; letter-spacing: .06em; padding-inline: .8em; }
-  .title-actions .btn { letter-spacing: .06em; font-size: .9375rem; padding-inline: .8em; }
+  .title-actions .btn { letter-spacing: .06em; font-size: .9375rem; padding-inline: .8em; min-width: 0; }
   .reel-cap { min-height: 2.9em; align-content: start; }
   .reel-cap-label { flex-basis: 100%; }
-  .legend-facts div:first-child { display: none; }  /* phones: the quote, what you saw and where it is; the longer tale stays for wider screens */
+  .legend-facts div:not(:last-child) { display: none; }  /* phones: the quote and where the legend is; the longer tale stays for wider screens */
   .tongues-tabs { gap: .35rem; }
   .tongues-tabs button { flex: 1 1 auto; padding: .6em .5em; font-size: .9375rem; }
   .title-actions { display: grid; grid-template-columns: minmax(0, 1fr); gap: .6rem; }
   .title-actions .btn { width: 100%; }
-  .title-foot { display: grid; gap: .35rem; }
+  .title-foot { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
+  .reel-cap { grid-row: auto; }
   .title-status { display: grid; gap: .1rem; }
   .title-status li + li::before { content: none; }
   .motion-toggle { justify-self: start; }
-  .shelf { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .3rem; padding: .3rem; }
-  .door-shut { display: none; }
+  .shelf { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .3rem; padding: .3rem; }
+  .door-shut, .door-unseen { display: none; }  /* phones: four doors that fit their names; the Saci has its own block below */
   .door span { font-size: .8125rem; letter-spacing: 0; text-transform: none; padding-inline: 0; }
-  .facts { grid-template-columns: minmax(0, 1fr); }
+  .facts { gap: 0 1.2rem; }
+  .facts div:nth-child(3) { grid-column: 1 / -1; grid-row: 3; }
   .elders-list { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
   .elder { grid-template-columns: 34% minmax(0, 1fr); align-items: center; }
   .elder img { aspect-ratio: 1; }
@@ -590,7 +625,6 @@ html[lang="ja"] .studio-line { font-weight: 700; font-size: clamp(1.3rem, 2.2vw,
   .title-hook, .title-status li + li, .reel-cap { display: none; }
   .title-actions { display: flex; flex-wrap: nowrap; }
   .title-actions .btn { width: auto; min-height: 44px; padding-block: .6em; }
-  .title-foot { display: flex; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>QUEBRANTO · Um soulslike de folclore brasileiro</title>
-  <meta name="description" content="A Cuca não dormiu, e as lendas vieram buscar as crianças. QUEBRANTO é um soulslike metódico no interior do Brasil, com Cuca, Lobisomem, Boitatá e Mapinguari. Demo do Ato 1 para Windows e macOS.">
+  <meta name="description" content="A Cuca não dormiu, e as lendas vieram buscar as crianças. Um soulslike metódico de folclore brasileiro. Demo do Ato 1 para Windows e macOS.">
   <meta name="theme-color" content="#0b0e0c">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://quebranto.causostudio.com.br/pt-br/">
@@ -24,9 +24,12 @@
   <meta property="og:image:alt" content="O logo QUEBRANTO, com um olho fechado no lugar da última letra, sobre o Lobisomem rondando um curral à noite">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:locale:alternate" content="es_419">
+  <meta property="og:locale:alternate" content="es_LA">
   <meta property="og:locale:alternate" content="ja_JP">
   <meta property="og:video" content="https://www.youtube.com/embed/15CJXCvY8XA">
+  <meta property="og:video:type" content="text/html">
+  <meta property="og:video:width" content="1280">
+  <meta property="og:video:height" content="720">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="QUEBRANTO, um soulslike de folclore brasileiro">
   <meta name="twitter:description" content="A Cuca não dormiu, e as lendas vieram buscar as crianças. Veja os trailers e acompanhe a demo do Ato 1.">
@@ -39,7 +42,7 @@
   <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/Alegreya-Black.woff2" crossorigin>
   <link rel="preload" as="image" type="image/avif" href="../assets/img/hero-plate-1920.avif" imagesrcset="../assets/img/hero-plate-1280.avif 1280w, ../assets/img/hero-plate-1920.avif 1920w" imagesizes="100vw" media="(min-width: 700px) and (prefers-reduced-motion: no-preference)" fetchpriority="high">
   <link rel="preload" as="image" type="image/avif" href="../assets/img/hero-plate-m-800.avif" media="(max-width: 699px) and (prefers-reduced-motion: no-preference)" fetchpriority="high">
-  <link rel="stylesheet" href="../assets/css/site.css?v=22010115">
+  <link rel="stylesheet" href="../assets/css/site.css?v=24ffae32">
   <script>document.documentElement.className = 'js';</script>
   <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -68,16 +71,21 @@
  "author": {
   "@type": "Organization",
   "name": "Causo Studio",
-  "url": "https://causostudio.com.br/"
+  "url": "https://causostudio.com.br/",
+  "email": "causostudio@gmail.com",
+  "sameAs": [
+   "https://www.tiktok.com/@causostudio"
+  ]
  },
  "publisher": {
   "@type": "Organization",
   "name": "Causo Studio",
-  "url": "https://causostudio.com.br/"
+  "url": "https://causostudio.com.br/",
+  "email": "causostudio@gmail.com",
+  "sameAs": [
+   "https://www.tiktok.com/@causostudio"
+  ]
  },
- "sameAs": [
-  "https://www.tiktok.com/@causostudio"
- ],
  "trailer": [
   {
    "@type": "VideoObject",
@@ -390,7 +398,7 @@
         </article>
       </div>
 
-      <aside class="gate" aria-labelledby="gate-title">
+      <div class="gate" role="group" aria-labelledby="gate-title">
         <div class="wrap gate-in">
           <div>
             <h2 class="gate-title" id="gate-title">Esteja lá quando a porteira abrir.</h2>
@@ -401,7 +409,7 @@
             <a class="btn btn-ghost btn-play" href="https://youtu.be/15CJXCvY8XA" data-trailer="15CJXCvY8XA"><span class="play" aria-hidden="true"></span>Ver o trailer de gameplay</a>
           </div>
         </div>
-      </aside>
+      </div>
     </section>
 
     <!-- ============ ACT III ============ -->
@@ -498,7 +506,7 @@
           </ol>
         </div>
 
-        <aside class="demo-side" id="follow" aria-label="Dados da demo e como acompanhar">
+        <div class="demo-side" id="follow" role="group" aria-label="Dados da demo e como acompanhar">
           <dl class="demo-facts">
             <div><dt>Duração</dt><dd>De 20 a 30 minutos</dd></div>
             <div><dt>Plataformas</dt><dd>Windows · macOS</dd></div>
@@ -509,7 +517,7 @@
             <a class="btn btn-big" href="https://www.tiktok.com/@causostudio" rel="noopener">Seguir no TikTok</a>
             <p class="cta-note">A demo do Ato 1 ainda não é pública. Não tem data nem página de loja. Os vídeos novos e o dia da abertura saem primeiro no TikTok.</p>
           </div>
-        </aside>
+        </div>
       </div>
 
       <div class="wrap tongues">
@@ -607,6 +615,6 @@
     <button class="suggest-x" id="suggest-x" type="button"><span aria-hidden="true">×</span></button>
   </div>
   <script type="application/json" id="lang-data">{"current": "pt-br", "langs": [{"code": "en", "match": "en", "href": "../", "text": "This page is also available in English.", "go": "Read in English", "dismiss": "Dismiss", "html_lang": "en"}, {"code": "pt-br", "match": "pt", "href": "../pt-br/", "text": "Esta página também existe em português.", "go": "Ler em português", "dismiss": "Dispensar", "html_lang": "pt-BR"}, {"code": "es", "match": "es", "href": "../es/", "text": "Esta página también está en español.", "go": "Leer en español", "dismiss": "Cerrar", "html_lang": "es"}, {"code": "ja", "match": "ja", "href": "../ja/", "text": "このページは日本語でも読めます。", "go": "日本語で読む", "dismiss": "閉じる", "html_lang": "ja"}]}</script>
-  <script src="../assets/js/site.js?v=22010115" defer></script>
+  <script src="../assets/js/site.js?v=24ffae32" defer></script>
 </body>
 </html>
