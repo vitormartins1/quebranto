@@ -371,7 +371,7 @@
   "stills": {
     "title": "Imagens do jogo",
     "hint": "Escolha uma imagem para ver maior.",
-    "lobisomem": "O Lobisomem de pé sobre o andarilho no curral, à noite, com a barra de vida dele embaixo da tela",
+    "lobisomem": "O Lobisomem se ergue sobre o andarilho no curral, à noite, com o véu roxo na porteira e a barra de vida dele embaixo da tela",
     "mapinguari": "O Mapinguari, de boca aberta na barriga, fechando o cerco sobre o andarilho numa clareira",
     "title_screen": "A tela de título: a casa do Sítio à noite, a fogueira no terreiro e o logo QUEBRANTO com um olho fechado no lugar da última letra",
     "inventory": "O inventário: o Bodoque do Pedrinho em destaque sobre uma toalhinha de crochê, com a descrição dele e as três ferramentas da mão direita",
@@ -381,9 +381,9 @@
     "next": "Próxima imagem",
     "close": "Fechar",
     "of": "de",
-    "gate": "O andarilho atravessa a porteira do curral, com um véu de névoa azul fechando a passagem atrás dele",
-    "trail": "O andarilho numa trilha entre o capim, diante de degraus de madeira que sobem um barranco de barro vermelho",
-    "road": "O andarilho numa estrada de terra à noite, descendo rumo a uma fogueira acesa ao lado de uma cerca",
+    "gate": "O andarilho atravessa a porteira do curral, com um véu de névoa roxa fechando a passagem atrás dele",
+    "trail": "O andarilho corre por uma trilha de terra ao lado de um barranco de barro vermelho, com os galpões do sítio adiante",
+    "road": "O andarilho desce correndo um caminho de terra pelo pasto, à noite, com o paredão de pedra da serra ao fundo",
     "zoom_hint": "Toque na imagem para ampliar."
   },
   "player": {

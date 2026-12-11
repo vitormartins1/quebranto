@@ -371,7 +371,7 @@
   "stills": {
     "title": "Stills from the game",
     "hint": "Select a still to see it larger.",
-    "lobisomem": "The Lobisomem stands over the wanderer in the corral at night, his health bar across the bottom of the screen",
+    "lobisomem": "The Lobisomem rears over the wanderer in the corral at night, the purple veil at the gate and his health bar across the bottom of the screen",
     "mapinguari": "The Mapinguari, mouth open in its belly, closing on the wanderer in a forest clearing",
     "title_screen": "The title screen: the farmhouse at night, a fire in the yard, the QUEBRANTO logo with a closed eye for its last letter",
     "inventory": "The inventory: Pedrinho's Slingshot shown on a crochet doily with its description, beside the three tools of the right hand",
@@ -381,9 +381,9 @@
     "next": "Next still",
     "close": "Close",
     "of": "of",
-    "gate": "The wanderer steps through the corral gate, a veil of blue mist sealing the way behind him",
-    "trail": "The wanderer on a trail through the grass, facing wooden steps that climb a red clay bank",
-    "road": "The wanderer on a dirt road at night, walking down toward a bonfire burning beside a fence",
+    "gate": "The wanderer steps through the corral gate, a veil of purple mist sealing the way behind him",
+    "trail": "The wanderer runs along a dirt trail beside a red clay bank, the farm sheds ahead",
+    "road": "The wanderer runs down a dirt path through the pasture at night, the rock wall of the serra behind",
     "zoom_hint": "Tap the image to zoom in."
   },
   "player": {
