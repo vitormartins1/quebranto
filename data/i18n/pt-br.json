@@ -133,7 +133,7 @@
     "card_alt": "O Lobisomem, magro e cinzento, rondando de quatro dentro de um curral sob o céu estrelado",
     "intro": "Toda lenda que você encontra vai para o armário: o que o povo diz dela e o que você viu com os próprios olhos. Vencer uma lenda não a mata. Devolve a ela o nome de gente.",
     "shelf_label": "O armário das lendas",
-    "shelf_note": "O resto do armário continua amarrado.",
+    "shelf_note": "Quinze lendas no armário. E outras por contar.",
     "say": "O que dizem",
     "saw": "O que você viu",
     "world": "No mundo",
@@ -185,7 +185,73 @@
       "chip": "Ouvido, ainda não visto",
       "quote": "Tira o gorro vermelho da cabeça dele, e ele perde o caminho de volta.",
       "world": "Some no redemoinho, ri antes de sumir e ri de novo quando reaparece."
-    }
+    },
+    "roll_title": "As outras dez, ainda na névoa",
+    "roll_intro": "O armário já sabe o nome delas e de onde vêm. A cara, só quando o causo chegar.",
+    "roll_more": "E outras por contar.",
+    "roll_where": "De onde",
+    "dust": [
+      {
+        "id": "bicho-papao",
+        "name": "Bicho-Papão",
+        "where": "todo o Brasil",
+        "quote": "Bicho-papão, sai de cima do telhado. Deixa esse menino dormir sossegado."
+      },
+      {
+        "id": "boto-cor-de-rosa",
+        "name": "Boto-cor-de-rosa",
+        "where": "Amazônia",
+        "quote": "Na festa, se um estranho de chapéu não tira o chapéu por nada, não dance com ele."
+      },
+      {
+        "id": "caboclo-dagua",
+        "name": "Caboclo d'Água",
+        "where": "Rio São Francisco",
+        "quote": "Nenhum barco atravessa sem pedir licença. A licença não se pede em palavra. Se pede em fumo."
+      },
+      {
+        "id": "caipora",
+        "name": "Caipora",
+        "where": "Maranhão ao Espírito Santo",
+        "quote": "Deixa o fumo no tronco antes de entrar, e reza pra não ouvir o grito dela na volta."
+      },
+      {
+        "id": "corpo-seco",
+        "name": "Corpo-Seco",
+        "where": "Minas, São Paulo, Goiás",
+        "quote": "Nem Deus quis, nem o cão quis, nem a terra quis. Sobrou andar."
+      },
+      {
+        "id": "curupira",
+        "name": "Curupira",
+        "where": "Amazônia ao Sul",
+        "quote": "Siga a pegada dele e você vai andar em círculo até cair de fome."
+      },
+      {
+        "id": "iara",
+        "name": "Iara",
+        "where": "Amazonas e litoral",
+        "quote": "Quem ouve o canto entra na água por vontade própria. Ninguém explica o porquê, depois."
+      },
+      {
+        "id": "matinta-perera",
+        "name": "Matinta Perera",
+        "where": "Pará e Amazônia",
+        "quote": "Prometa alto. Ela ouve o silêncio tão bem quanto a promessa."
+      },
+      {
+        "id": "mula-sem-cabeca",
+        "name": "Mula-sem-Cabeça",
+        "where": "Brasil rural, do Centro-Oeste ao Nordeste",
+        "quote": "Ela deitou com o padre. Ele disse a missa na manhã seguinte. O fogo ficou com ela."
+      },
+      {
+        "id": "pisadeira",
+        "name": "Pisadeira",
+        "where": "São Paulo e Minas",
+        "quote": "Coma pouco. Durma de lado. Ela só desce pra quem dorme virado pro teto."
+      }
+    ]
   },
   "gate": {
     "title": "Esteja lá quando a porteira abrir.",

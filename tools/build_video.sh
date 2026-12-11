@@ -45,18 +45,26 @@ junta(){ local lista=$TMP/lista.txt; : > $lista; for f in "${@:2}"; do echo "fil
          ffmpeg -v error -y -f concat -safe 0 -i $lista -c copy "$1"; }
 
 # ---------- a dobra: o modo de atração (Lobisomem, Boitatá, Mapinguari) ----------
-# Os tempos de troca (3.6 e 7.4 s) estão também em src/template.html (data-from / data-to das legendas do laço).
-# desktop 16:10, 1280x800: recorte de 1232x770 da faixa limpa (quase 1:1 com a fonte, por isso não há variante maior:
-# acima disso seria só ampliar). O x de cada tomada põe a luta à DIREITA do logo (a 61% da largura), olhando o quadro.
-corta $HIST 62.6 3.6 "$(faixa 1232 210),scale=1280:800:flags=lanczos" $TMP/h1.mp4
-corta $BOI   3.6 3.8 "$(faixa 1232 200),scale=1280:800:flags=lanczos" $TMP/h2.mp4
-corta $MAPI 15.2 3.4 "$(faixa 1232 250),scale=1280:800:flags=lanczos" $TMP/h3.mp4
+# (11/12/2026) tomadas NOVAS, dos perfis orgânicos do jogo (o jogador que reage como gente), gravadas SEM a HUD e em passo fixo
+# (30 q/s de tempo de jogo, o vídeo liso), em 1920x1080 inteiro: sem a faixa limpa. Fonte: docs/presskit/trailers/HERO_*.
+#   Lobisomem: a entrada no curral (o uivo, a virada com os olhos acesos, o avanço sobre a câmera), 3,13 s.
+#   Boitatá: o arco em chamas e o bote de boca aberta que derruba o jogador, 3,40 s.
+#   Mapinguari: a investida com a boca da barriga aberta e o abraço que leva o jogador à boca, 3,33 s.
+# Os tempos de troca (3.13 e 6.53 s) estão também em src/template.html (data-from / data-to das legendas do laço).
+# desktop 16:10, 1280x800: recorte de 1728x1080 (x 0 a 192); o x põe a lenda à direita do logo, olhando o quadro.
+HLOB=$T/HERO_LOBISOMEM_entrada_1080p_semHUD.mp4
+HBOI=$T/HERO_BOITATA_bote_1080p_semHUD.mp4
+HMAP=$T/HERO_MAPINGUARI_abraco_1080p_semHUD.mp4
+dobra(){ echo "crop=$1:1080:$2:0"; }
+corta $HLOB 0 3.133 "$(dobra 1728 0),scale=1280:800:flags=lanczos" $TMP/h1.mp4
+corta $HBOI 0 3.4   "$(dobra 1728 96),scale=1280:800:flags=lanczos" $TMP/h2.mp4
+corta $HMAP 0 3.333 "$(dobra 1728 0),scale=1280:800:flags=lanczos" $TMP/h3.mp4
 junta $TMP/hero.mp4 $TMP/h1.mp4 $TMP/h2.mp4 $TMP/h3.mp4
 codifica $TMP/hero.mp4 $V/hero 1500 1300
-# celular 4:5, 720x900: recorte de 616x770 em volta da luta
-corta $HIST 62.6 3.6 "$(faixa 616 660),scale=720:900:flags=lanczos" $TMP/m1.mp4
-corta $BOI   3.6 3.8 "$(faixa 616 640),scale=720:900:flags=lanczos" $TMP/m2.mp4
-corta $MAPI 15.2 3.4 "$(faixa 616 640),scale=720:900:flags=lanczos" $TMP/m3.mp4
+# celular 4:5, 720x900: recorte de 864x1080 que segue a lenda
+corta $HLOB 0 3.133 "$(dobra 864 640),scale=720:900:flags=lanczos" $TMP/m1.mp4
+corta $HBOI 0 3.4   "$(dobra 864 800),scale=720:900:flags=lanczos" $TMP/m2.mp4
+corta $HMAP 0 3.333 "$(dobra 864 560),scale=720:900:flags=lanczos" $TMP/m3.mp4
 junta $TMP/hero-m.mp4 $TMP/m1.mp4 $TMP/m2.mp4 $TMP/m3.mp4
 codifica $TMP/hero-m.mp4 $V/hero-m 760 660
 
