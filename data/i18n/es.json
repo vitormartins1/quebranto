@@ -161,7 +161,7 @@
       "say": "De siete hijos varones seguidos, el séptimo nace debiendo. Cada jueves hacia el viernes, a medianoche, sale por la encrucijada. La oración no lo deshace. La sangre sí.",
       "saw": "Él estaba junto al bebedero, de espaldas a ti, y cuando se volvió era bestia entera. Corría como ninguna leyenda corre, siempre acortando la distancia.",
       "world": "Nunca anda despacio. Ni siquiera cuando debería.",
-      "video": "Jugabilidad: el Lobisomem se lanza sobre el caminante dentro del corral, con un velo de niebla azul en el portón"
+      "video": "Jugabilidad: el Lobisomem lanza un zarpazo al caminante en el corral, de noche; luego entra el golpe que lo mata y el maleficio morado sube de su cabeza"
     },
     "cuca": {
       "name": "Cuca",
@@ -171,7 +171,7 @@
       "say": "Antes de tener rostro, la Cuca ya tenía voz: la amenaza que la casa canta, con ternura, para dormir a alguien. Dicen que duerme solo una noche cada siete años.",
       "saw": "Lejos de la rueda, sobre un lecho de paja, un ojo se abrió. Allí nadie tenía sueño. Los durmió igual, cantando.",
       "world": "Duerme en una guarida en las colinas. Su sueño costó una rueda entera.",
-      "video": "Escena: la Cuca, con sombrero puntiagudo, se vuelve desde su estante de frascos"
+      "video": "Escena: la Cuca, con sombrero puntiagudo, prepara una poción en su estante bajo la luz morada"
     },
     "boitata": {
       "name": "Boitatá",
@@ -189,7 +189,7 @@
       "say": "Dicen que su piel no se perfora. Ni con cuchillo, ni con flecha, ni con bala. Solo un lugar cede, cerca del ombligo. Y donde está la boca.",
       "saw": "Fue en un zarpazo amplio suyo, con el cuerpo girando, que el vientre se mostró. Y el vientre tenía una boca.",
       "world": "El cuero se lo lleva todo. El vientre no.",
-      "video": "Jugabilidad: el Mapinguari descarga un brazo largo sobre el caminante en un claro del monte"
+      "video": "Jugabilidad: el Mapinguari descarga los brazos sobre el caminante en el monte; se abre la marca roja y el golpe crítico entra en su vientre"
     },
     "saci": {
       "name": "Saci",
