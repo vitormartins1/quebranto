@@ -434,6 +434,8 @@ html[lang="ja"] .pillar-arsenal .arsenal-lead { line-height: 1.55; font-size: cl
 .arsenal b { font: 500 1rem/1.2 var(--sans); }
 .arsenal span { font: italic 400 .9375rem/1.3 var(--serif); color: var(--cera-dim); }
 .arsenal .is-food span { color: var(--brasa); }
+.pillar-arsenal .arsenal-more { margin: 2.2rem 0 1.1rem; color: var(--cera-dim); text-align: center; }
+.arsenal-later img { filter: saturate(.85); }
 html[lang="ja"] .arsenal b { font-size: .9375rem; line-height: 1.4; }
 html[lang="ja"] .arsenal span { font-size: .875rem; line-height: 1.5; }
 

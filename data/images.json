@@ -135,6 +135,12 @@
    480
   ]
  },
+ "item-bamboo": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
  "item-facao": {
   "avif": false,
   "h": 172,
@@ -159,7 +165,25 @@
   "w": 172,
   "widths": []
  },
+ "item-lantern": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
+ "item-lid": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
  "item-rapadura": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
+ "item-sickle": {
   "avif": false,
   "h": 172,
   "w": 172,
@@ -171,7 +195,25 @@
   "w": 172,
   "widths": []
  },
+ "item-torch": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
+ "item-trowel": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
  "item-urupema": {
+  "avif": false,
+  "h": 172,
+  "w": 172,
+  "widths": []
+ },
+ "item-wheel": {
   "avif": false,
   "h": 172,
   "w": 172,

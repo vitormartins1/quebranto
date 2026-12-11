@@ -107,8 +107,10 @@ def disco(im, cx, cy, raio, centro, borda):
     masc = Image.new('L', (lado, lado), 0); ImageDraw.Draw(masc).ellipse([0, 0, lado - 1, lado - 1], fill=255)
     im.paste(grad.resize((raio * 2, raio * 2), Image.LANCZOS), (cx - raio, cy - raio), masc.resize((raio * 2, raio * 2), Image.LANCZOS))
 
-def cola_icone(im, arq, altura, cx, cy):
+def cola_icone(im, arq, altura, cx, cy, recorte=None):
     ic = Image.open(ICONES + arq).convert('RGBA'); ic = ic.crop(ic.getbbox())
+    if recorte:   # (frações da caixa do ícone: a peça comprida mostra só a ponta, o que a identifica, no medalhão de 100 px)
+        x0, y0, x1, y1 = recorte; ic = ic.crop((round(ic.width * x0), round(ic.height * y0), round(ic.width * x1), round(ic.height * y1)))
     ic = ic.resize((round(ic.width * altura / ic.height), altura), Image.LANCZOS)
     im.paste(ic, (round(cx - ic.width / 2), round(cy - ic.height / 2)), ic)
 
@@ -127,6 +129,18 @@ item_da_matula('item-rapadura.webp', 'Resources/Matula/Rapadura.png', 84, 88, 'i
 im = Image.open(FIXOS + 'item-knife.webp').convert('RGB'); disco(im, 86, 82, 50, (34, 52, 45), (22, 35, 31))
 cola_icone(im, 'Equip/Weapon_Bodoque.png', 84, 86, 82)
 im.save(f'{OUT}item-slingshot.webp', quality=90, method=6); indice['item-slingshot'] = {'w': im.width, 'h': im.height, 'widths': [], 'avif': False}
+# AS ARMAS NOVAS do "arsenal humilde" (11/12/2026, depois da demo): a mesma toalhinha do bodoque com o ícone do jogo por cima
+# (Assets/_Project/Art/Icons/Equip, renderizados pelo tools/blender/icone_item.py do jogo). Os escudos e a roda pedem o ícone
+# maior (são redondos); as armas compridas vão na diagonal, como o facão
+for nome in [('item-lid', 'Equip/Shield_TampaDePanela.png', 92), ('item-wheel', 'Equip/Shield_RodaDeCarro.png', 92),
+                          ('item-trowel', 'Equip/Weapon_ColherDePedreiro.png', 96), ('item-sickle', 'Equip/Weapon_FoiceDeBananeira.png', 96),
+                          ('item-bamboo', 'Equip/Weapon_BambuDePegarFruta.png', 96, (0.42, 0.0, 1.0, 0.58)),
+                          ('item-lantern', 'Equip/Weapon_Lampiao.png', 92), ('item-torch', 'Equip/Weapon_TochaDePalha.png', 96, (0.25, 0.0, 1.0, 0.75))]:
+    # (o bambu inteiro vira um risco no medalhão: vai só a ponta com as três lascas; a tocha, os três quartos de cima)
+    nome, arq, altura, *rec = nome
+    im = Image.open(FIXOS + 'item-knife.webp').convert('RGB'); disco(im, 86, 82, 50, (34, 52, 45), (22, 35, 31))
+    cola_icone(im, arq, altura, 86, 82, rec[0] if rec else None)
+    im.save(f'{OUT}{nome}.webp', quality=90, method=6); indice[nome] = {'w': im.width, 'h': im.height, 'widths': [], 'avif': False}
 
 # ---------- o mundo e as capturas ----------
 salva(abre(Q + 'shot-path.png').crop(limpa(276, 1368)), 'shot-path', [1368, 800], 74)     # a trilha do Sítio (o pilar do mundo)
