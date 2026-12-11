@@ -69,12 +69,17 @@ junta $TMP/hero-m.mp4 $TMP/m1.mp4 $TMP/m2.mp4 $TMP/m3.mp4
 codifica $TMP/hero-m.mp4 $V/hero-m 760 660
 
 # ---------- um laço por lenda (800x450, recorte 16:9 de 1368x770 da faixa limpa) ----------
-corta $GAME 34.0 5.5 "$(faixa 1368 276),scale=800:450:flags=lanczos" $TMP/lobisomem.mp4;  codifica $TMP/lobisomem.mp4 $V/lobisomem 520 440
+# (11/12/2026, o dono escolheu no rascunho) tomadas NOVAS sem HUD, de lado: a garra e a cravada que mata, com o quebranto roxo subindo
+LLOB=$T/LENDA_LOBISOMEM_garra_e_cravada_1080p_semHUD.mp4
+corta $LLOB 0 3.033 "scale=800:450:flags=lanczos" $TMP/lobisomem.mp4;  codifica $TMP/lobisomem.mp4 $V/lobisomem 520 440
 corta $BOI   3.8 6.4 "$(faixa 1368 276),scale=800:450:flags=lanczos" $TMP/boitata.mp4;    codifica $TMP/boitata.mp4 $V/boitata 460 400
-corta $MAPI 13.0 6.0 "$(faixa 1368 276),scale=800:450:flags=lanczos" $TMP/mapinguari.mp4; codifica $TMP/mapinguari.mp4 $V/mapinguari 420 330
+# (11/12/2026) a série dirigida na arena, sem HUD, ampliada 1,4x: os golpes de galho, o CRAVA e o crítico na barriga
+LMAP=$T/LENDA_MAPINGUARI_golpes_e_critico_1080p_semHUD.mp4
+corta $LMAP 0 5.5 "crop=1372:772:274:200,scale=800:450:flags=lanczos" $TMP/mapinguari.mp4; codifica $TMP/mapinguari.mp4 $V/mapinguari 420 330
 # a Cuca: o trailer de história tem a frase queimada em cima do rosto dela; o vertical 1 do TikTok tem a mesma cena limpa numa faixa
-CUCA=$T/TIKTOK_1_cuca.mp4
-corta $CUCA 0.3 5.2 "crop=1080:440:0:733,scale=800:-2:flags=lanczos" $TMP/cuca.mp4;  codifica $TMP/cuca.mp4 $V/cuca 440 380
+# (11/12/2026) o prólogo novo, um plano contínuo (93,9-98,8 s): a Cuca na prateleira, o rosto sob o chapéu e a poção na luz roxa
+CUCA=$T/LENDA_CUCA_prateleira_1080p_semHUD.mp4
+corta $CUCA 0 4.833 "crop=1920:784:0:148,scale=800:326:flags=lanczos" $TMP/cuca.mp4;  codifica $TMP/cuca.mp4 $V/cuca 440 380
 # o combate: o aparo, a marca vermelha do crítico, o golpe (Mapinguari, fase 2)
 corta $MAPI2 33.6 6.2 "$(faixa 1368 276),scale=800:450:flags=lanczos" $TMP/combat.mp4; codifica $TMP/combat.mp4 $V/combat 300 230
 
@@ -83,10 +88,10 @@ quadro(){ ffmpeg -v error -y -ss $2 -i "$1" -frames:v 1 ${3:+-vf} ${3:+"$3"} "$Q
 quadro $TMP/hero.mp4   0.5 "" hero-still
 quadro $TMP/hero-m.mp4 0.5 "" hero-still-m
 # o quadro de espera de cada laço (o tempo foi escolhido olhando: a lenda inteira no quadro)
-quadro $TMP/lobisomem.mp4  1.2 "" poster-lobisomem
+quadro $TMP/lobisomem.mp4  2.2 "" poster-lobisomem
 quadro $TMP/boitata.mp4    3.4 "" poster-boitata
-quadro $TMP/mapinguari.mp4 3.2 "" poster-mapinguari
-quadro $TMP/cuca.mp4       2.6 "" poster-cuca
+quadro $TMP/mapinguari.mp4 2.4 "" poster-mapinguari
+quadro $TMP/cuca.mp4       1.0 "" poster-cuca
 quadro $TMP/combat.mp4     2.7 "" poster-combat
 # capturas inteiras (1920x1080): o build_images.py recorta a faixa limpa onde há texto em inglês queimado
 quadro $HIST 65.0  "$SEM_DEBUG" shot-lobisomem
