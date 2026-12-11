@@ -314,7 +314,7 @@ html[lang="ja"] .say-line { line-height: 1.65; font-size: 1rem; }
 .door img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; opacity: .82; transition: opacity .2s; }
 .door span { display: block; padding: .4rem .2rem; background: var(--cera); color: var(--tinta); font: 500 clamp(.8125rem, 1vw, .875rem)/1.15 var(--sans); letter-spacing: .08em; text-transform: uppercase; text-align: center; overflow-wrap: anywhere; }
 /* Japanese names are one word each: never break them, and give up the tracking before the size */
-html[lang="ja"] .door span { white-space: nowrap; overflow-wrap: normal; word-break: keep-all; letter-spacing: 0; padding-inline: 0; }
+html[lang="ja"] .door span { white-space: normal; overflow-wrap: anywhere; word-break: normal; letter-spacing: .02em; padding-inline: 0; }  /* (11/12) os nomes em letra latina, como no jogo */
 a.door:hover, a.door:focus-visible { border-color: var(--acc); box-shadow: 0 0 0 2px var(--acc); transform: translateY(-3px); color: var(--tinta); }
 a.door:hover img, a.door:focus-visible img { opacity: 1; }
 .door-unseen img { opacity: .5; filter: saturate(.6); }
@@ -335,7 +335,7 @@ a.door:hover img, a.door:focus-visible img { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .dust::before, .dust::after { animation: none; } }
 .door-dust span { background: #2a2433; color: var(--cera); }
 /* em japonês o nome destas dez vem em letra latina (como no jogo): pode quebrar, senão a porta corta "MATINTA PERER" */
-html[lang="ja"] .door-dust span { white-space: normal; overflow-wrap: anywhere; word-break: normal; letter-spacing: .02em; font-size: .75rem; }
+html[lang="ja"] .door-dust span { font-size: .75rem; }
 .door-shut[role="img"] { min-height: 0; }
 .haze { margin-top: clamp(2.2rem, 4.6vw, 3.8rem); }
 .haze-title { font: 900 clamp(1.35rem, 2.2vw, 1.75rem)/1.15 var(--serif); letter-spacing: .06em; text-transform: uppercase; }
