@@ -80,6 +80,10 @@ medalhao(Q + 'benta.png', (1130, 420, 1450, 740), 'elder-benta')
 medalhao(Q + 'barnabe.png', (400, 390, 760, 750), 'elder-barnabe')
 medalhao(Q + 'nastacia.png', (460, 330, 820, 690), 'elder-nastacia')
 medalhao(JOGO + 'Temp/e2e-shots/conversa_rabico.jpg', (765, 385, 995, 615), 'elder-rabico')
+# AS CRIANÇAS DO SÍTIO (11/12/2026, o dono: "os outros 4 personagens ali embaixo também"): recortes já quadrados (360 px) dos closes
+# do prólogo (o perfil gravar_trecho na cena prologo_paralelo, no ponto da fala de cada uma), guardados em tools/_fixos
+for k in ['emilia', 'narizinho', 'pedrinho', 'visconde']:
+    salva(abre(FIXOS + f'elder-{k}.png'), f'elder-{k}', [360], 80)
 
 # ---------- a prateleira do armário: as miniaturas do próprio jogo sobre a madeira verde ----------
 for n in ['lobisomem', 'cuca', 'boitata', 'mapinguari', 'saci']:

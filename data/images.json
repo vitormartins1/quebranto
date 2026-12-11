@@ -85,6 +85,22 @@
    360
   ]
  },
+ "elder-emilia": {
+  "avif": true,
+  "h": 360,
+  "w": 360,
+  "widths": [
+   360
+  ]
+ },
+ "elder-narizinho": {
+  "avif": true,
+  "h": 360,
+  "w": 360,
+  "widths": [
+   360
+  ]
+ },
  "elder-nastacia": {
   "avif": true,
   "h": 360,
@@ -93,7 +109,23 @@
    360
   ]
  },
+ "elder-pedrinho": {
+  "avif": true,
+  "h": 360,
+  "w": 360,
+  "widths": [
+   360
+  ]
+ },
  "elder-rabico": {
+  "avif": true,
+  "h": 360,
+  "w": 360,
+  "widths": [
+   360
+  ]
+ },
+ "elder-visconde": {
   "avif": true,
   "h": 360,
   "w": 360,
