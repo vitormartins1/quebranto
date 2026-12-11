@@ -42,7 +42,7 @@
   <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/Alegreya-Black.woff2" crossorigin>
   <link rel="preload" as="image" type="image/avif" href="../assets/img/hero-plate-1920.avif" imagesrcset="../assets/img/hero-plate-1280.avif 1280w, ../assets/img/hero-plate-1920.avif 1920w" imagesizes="100vw" media="(min-width: 700px) and (prefers-reduced-motion: no-preference)" fetchpriority="high">
   <link rel="preload" as="image" type="image/avif" href="../assets/img/hero-plate-m-800.avif" media="(max-width: 699px) and (prefers-reduced-motion: no-preference)" fetchpriority="high">
-  <link rel="stylesheet" href="../assets/css/site.css?v=84f4a994">
+  <link rel="stylesheet" href="../assets/css/site.css?v=aeb86664">
   <script>document.documentElement.className = 'js';</script>
   <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -181,9 +181,9 @@
           <p class="reel-cap" id="reel-cap">
             <span class="reel-cap-label">Na tela</span>
             <span class="reel-cap-line is-on" data-cap="plate">o Sítio, na noite dos causos</span>
-            <span class="reel-cap-line" data-cap="0" data-from="0" data-to="3.6">o Lobisomem, no curral <em>demo do Ato 1</em></span>
-            <span class="reel-cap-line" data-cap="1" data-from="3.6" data-to="7.4">o Boitatá, a serpente de fogo <em>depois da demo</em></span>
-            <span class="reel-cap-line" data-cap="2" data-from="7.4" data-to="99">o Mapinguari, o guardião da mata <em>depois da demo</em></span>
+            <span class="reel-cap-line" data-cap="0" data-from="0" data-to="3.13">o Lobisomem, no curral <em>demo do Ato 1</em></span>
+            <span class="reel-cap-line" data-cap="1" data-from="3.13" data-to="6.53">o Boitatá, a serpente de fogo <em>depois da demo</em></span>
+            <span class="reel-cap-line" data-cap="2" data-from="6.53" data-to="99">o Mapinguari, o guardião da mata <em>depois da demo</em></span>
           </p>
           <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false" data-pause="Pausar o movimento" data-play="Ligar o movimento" hidden>Pausar o movimento</button>
         </div>
@@ -306,10 +306,19 @@
           <a class="door" href="#boitata" style="--acc: var(--acc-boitata)"><img src="../assets/img/thumb-boitata-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Boitatá</span></a>
           <a class="door" href="#mapinguari" style="--acc: var(--acc-mapinguari)"><img src="../assets/img/thumb-mapinguari-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Mapinguari</span></a>
           <a class="door door-unseen" href="#saci" style="--acc: var(--fio)"><img src="../assets/img/thumb-saci-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Saci</span></a>
-          <span class="door door-shut" aria-hidden="true"><i class="bow"></i></span>
-          <span class="door door-shut door-extra" aria-hidden="true"><i class="bow"></i></span>
+          <a class="door door-dust" href="#lenda-bicho-papao" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Bicho-Papão</span></a>
+          <a class="door door-dust" href="#lenda-boto-cor-de-rosa" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Boto-cor-de-rosa</span></a>
+          <a class="door door-dust" href="#lenda-caboclo-dagua" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Caboclo d&#x27;Água</span></a>
+          <a class="door door-dust" href="#lenda-caipora" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Caipora</span></a>
+          <a class="door door-dust" href="#lenda-corpo-seco" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Corpo-Seco</span></a>
+          <a class="door door-dust" href="#lenda-curupira" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Curupira</span></a>
+          <a class="door door-dust" href="#lenda-iara" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Iara</span></a>
+          <a class="door door-dust" href="#lenda-matinta-perera" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Matinta Perera</span></a>
+          <a class="door door-dust" href="#lenda-mula-sem-cabeca" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Mula-sem-Cabeça</span></a>
+          <a class="door door-dust" href="#lenda-pisadeira" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Pisadeira</span></a>
+          <span class="door door-shut" role="img" aria-label="E outras por contar."><i class="bow"></i></span>
         </nav>
-        <p class="shelf-note">O resto do armário continua amarrado.</p>
+        <p class="shelf-note">Quinze lendas no armário. E outras por contar.</p>
 
         <article class="legend" id="lobisomem" style="--acc: var(--acc-lobisomem)" aria-labelledby="lobisomem-name">
           <div class="legend-stage loop-wrap">
@@ -394,6 +403,24 @@
             <p class="unseen-world">Some no redemoinho, ri antes de sumir e ri de novo quando reaparece.</p>
           </div>
         </article>
+
+        <section class="haze" aria-labelledby="haze-title">
+          <h3 class="haze-title" id="haze-title">As outras dez, ainda na névoa</h3>
+          <p class="haze-intro">O armário já sabe o nome delas e de onde vêm. A cara, só quando o causo chegar.</p>
+          <ol class="haze-list">
+            <li class="haze-item" id="lenda-bicho-papao"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Bicho-Papão</p><p class="haze-where"><span class="vh">De onde: </span>todo o Brasil</p><p class="haze-quote">Bicho-papão, sai de cima do telhado. Deixa esse menino dormir sossegado.</p></div></li>
+            <li class="haze-item" id="lenda-boto-cor-de-rosa"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Boto-cor-de-rosa</p><p class="haze-where"><span class="vh">De onde: </span>Amazônia</p><p class="haze-quote">Na festa, se um estranho de chapéu não tira o chapéu por nada, não dance com ele.</p></div></li>
+            <li class="haze-item" id="lenda-caboclo-dagua"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Caboclo d&#x27;Água</p><p class="haze-where"><span class="vh">De onde: </span>Rio São Francisco</p><p class="haze-quote">Nenhum barco atravessa sem pedir licença. A licença não se pede em palavra. Se pede em fumo.</p></div></li>
+            <li class="haze-item" id="lenda-caipora"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Caipora</p><p class="haze-where"><span class="vh">De onde: </span>Maranhão ao Espírito Santo</p><p class="haze-quote">Deixa o fumo no tronco antes de entrar, e reza pra não ouvir o grito dela na volta.</p></div></li>
+            <li class="haze-item" id="lenda-corpo-seco"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Corpo-Seco</p><p class="haze-where"><span class="vh">De onde: </span>Minas, São Paulo, Goiás</p><p class="haze-quote">Nem Deus quis, nem o cão quis, nem a terra quis. Sobrou andar.</p></div></li>
+            <li class="haze-item" id="lenda-curupira"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Curupira</p><p class="haze-where"><span class="vh">De onde: </span>Amazônia ao Sul</p><p class="haze-quote">Siga a pegada dele e você vai andar em círculo até cair de fome.</p></div></li>
+            <li class="haze-item" id="lenda-iara"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Iara</p><p class="haze-where"><span class="vh">De onde: </span>Amazonas e litoral</p><p class="haze-quote">Quem ouve o canto entra na água por vontade própria. Ninguém explica o porquê, depois.</p></div></li>
+            <li class="haze-item" id="lenda-matinta-perera"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Matinta Perera</p><p class="haze-where"><span class="vh">De onde: </span>Pará e Amazônia</p><p class="haze-quote">Prometa alto. Ela ouve o silêncio tão bem quanto a promessa.</p></div></li>
+            <li class="haze-item" id="lenda-mula-sem-cabeca"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Mula-sem-Cabeça</p><p class="haze-where"><span class="vh">De onde: </span>Brasil rural, do Centro-Oeste ao Nordeste</p><p class="haze-quote">Ela deitou com o padre. Ele disse a missa na manhã seguinte. O fogo ficou com ela.</p></div></li>
+            <li class="haze-item" id="lenda-pisadeira"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Pisadeira</p><p class="haze-where"><span class="vh">De onde: </span>São Paulo e Minas</p><p class="haze-quote">Coma pouco. Durma de lado. Ela só desce pra quem dorme virado pro teto.</p></div></li>
+            <li class="haze-item haze-more"><i class="bow" aria-hidden="true"></i><p>E outras por contar.</p></li>
+          </ol>
+        </section>
       </div>
 
       <div class="gate" role="group" aria-labelledby="gate-title">
@@ -615,6 +642,6 @@
     <button class="suggest-x" id="suggest-x" type="button"><span aria-hidden="true">×</span></button>
   </div>
   <script type="application/json" id="lang-data">{"current": "pt-br", "langs": [{"code": "en", "match": "en", "href": "../", "text": "This page is also available in English.", "go": "Read in English", "dismiss": "Dismiss", "html_lang": "en"}, {"code": "pt-br", "match": "pt", "href": "../pt-br/", "text": "Esta página também existe em português.", "go": "Ler em português", "dismiss": "Dispensar", "html_lang": "pt-BR"}, {"code": "es", "match": "es", "href": "../es/", "text": "Esta página también está en español.", "go": "Leer en español", "dismiss": "Cerrar", "html_lang": "es"}, {"code": "ja", "match": "ja", "href": "../ja/", "text": "このページは日本語でも読めます。", "go": "日本語で読む", "dismiss": "閉じる", "html_lang": "ja"}]}</script>
-  <script src="../assets/js/site.js?v=84f4a994" defer></script>
+  <script src="../assets/js/site.js?v=aeb86664" defer></script>
 </body>
 </html>

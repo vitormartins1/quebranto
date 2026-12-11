@@ -133,7 +133,7 @@
     "card_alt": "The Lobisomem, a gaunt grey werewolf, prowling on all fours inside a corral under a starry sky",
     "intro": "Every legend you meet goes into the cabinet: what folk say about it, and what you saw with your own eyes. Beating one does not kill it. It gives it back its human name.",
     "shelf_label": "The cabinet of legends",
-    "shelf_note": "The rest of the cabinet is still tied shut.",
+    "shelf_note": "Fifteen legends in the cabinet. And others yet to be told.",
     "say": "What they say",
     "saw": "What you saw",
     "world": "In the world",
@@ -185,7 +185,73 @@
       "chip": "Heard of, not yet seen",
       "quote": "Take the red cap off his head, and he loses his way back.",
       "world": "He vanishes into the whirlwind, laughs before vanishing and laughs again when he reappears."
-    }
+    },
+    "roll_title": "The other ten, still in the haze",
+    "roll_intro": "The cabinet already knows their names and where they come from. Their faces come when their tale does.",
+    "roll_more": "And others yet to be told.",
+    "roll_where": "From",
+    "dust": [
+      {
+        "id": "bicho-papao",
+        "name": "Bicho-Papão",
+        "where": "all of Brazil",
+        "quote": "Bicho-papão, get down off the roof. Let this little boy sleep in peace."
+      },
+      {
+        "id": "boto-cor-de-rosa",
+        "name": "Boto-cor-de-rosa",
+        "where": "Amazon",
+        "quote": "At the festival, if a stranger in a hat won't take it off for anything, don't dance with him."
+      },
+      {
+        "id": "caboclo-dagua",
+        "name": "Caboclo d'Água",
+        "where": "São Francisco River",
+        "quote": "No boat crosses without asking leave. Leave isn't asked in words. It's asked in tobacco."
+      },
+      {
+        "id": "caipora",
+        "name": "Caipora",
+        "where": "Maranhão to Espírito Santo",
+        "quote": "Leave the tobacco on the trunk before you go in, and pray you don't hear her scream on the way back."
+      },
+      {
+        "id": "corpo-seco",
+        "name": "Corpo-Seco",
+        "where": "Minas, São Paulo, Goiás",
+        "quote": "God didn't want him, the devil didn't want him, the earth didn't want him. All that was left was to walk."
+      },
+      {
+        "id": "curupira",
+        "name": "Curupira",
+        "where": "from the Amazon to the South",
+        "quote": "Follow his footprint and you'll walk in circles until you drop from hunger."
+      },
+      {
+        "id": "iara",
+        "name": "Iara",
+        "where": "Amazonas and the coast",
+        "quote": "Whoever hears the song walks into the water of their own free will. No one explains why, afterwards."
+      },
+      {
+        "id": "matinta-perera",
+        "name": "Matinta Perera",
+        "where": "Pará and the Amazon",
+        "quote": "Promise out loud. She hears silence as well as she hears a promise."
+      },
+      {
+        "id": "mula-sem-cabeca",
+        "name": "Mula-sem-Cabeça",
+        "where": "rural Brazil, from the Center-West to the Northeast",
+        "quote": "She lay with the priest. He said Mass the next morning. The fire stayed with her."
+      },
+      {
+        "id": "pisadeira",
+        "name": "Pisadeira",
+        "where": "São Paulo and Minas",
+        "quote": "Eat little. Sleep on your side. She only comes down for those who sleep facing the ceiling."
+      }
+    ]
   },
   "gate": {
     "title": "Be there when the gate opens.",

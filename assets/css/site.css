@@ -307,7 +307,7 @@ html[lang="ja"] .say-line { line-height: 1.65; font-size: 1rem; }
 /* ---------- act II: the cabinet ---------- */
 .cabinet { padding-block: clamp(2.2rem, 5vw, 3.8rem) clamp(2.6rem, 6vw, 4.6rem); }
 .cabinet-intro { max-width: 52ch; font-size: clamp(1.15rem, 1.6vw, 1.35rem); color: var(--cera-dim); }
-.shelf { margin-top: 1.7rem; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .5rem; padding: .5rem; background: #0d1511; border: 1px solid rgba(169, 189, 139, .2); position: relative; }
+.shelf { margin-top: 1.7rem; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: .5rem; padding: .5rem; background: #0d1511; border: 1px solid rgba(169, 189, 139, .2); position: relative; }
 .shelf::after { content: ""; position: absolute; left: 0; right: 0; bottom: -9px; height: 9px;
   background: radial-gradient(circle at 50% 0, rgba(242, 229, 204, .7) 3.5px, transparent 4px) 0 0 / 11px 9px repeat-x; opacity: .7; }
 .door { display: grid; grid-template-rows: 1fr auto; background: #172520; border: 1px solid rgba(169, 189, 139, .22); min-width: 0; text-decoration: none; transition: transform .2s, border-color .2s, box-shadow .2s; }
@@ -323,6 +323,33 @@ a.door:hover img, a.door:focus-visible img { opacity: 1; }
 .bow::before, .bow::after { content: ""; position: absolute; top: 0; width: 50%; height: 100%; background: var(--feitico); }
 .bow::before { left: 0; clip-path: polygon(0 0, 100% 50%, 0 100%, 18% 50%); }
 .bow::after { right: 0; clip-path: polygon(100% 0, 0 50%, 100% 100%, 82% 50%); }
+/* (11/12/2026) as lendas sem retrato: a névoa roxa do armário do jogo (registrada, ainda não vista), um pó que respira */
+.dust { display: block; width: 100%; aspect-ratio: 3 / 2; position: relative; overflow: hidden;
+  background: radial-gradient(60% 55% at 38% 58%, rgba(203, 182, 242, .30), transparent 70%),
+              radial-gradient(45% 50% at 66% 40%, rgba(150, 120, 205, .26), transparent 72%),
+              radial-gradient(35% 40% at 52% 72%, rgba(230, 220, 196, .12), transparent 70%), #121b17; }
+.dust::before, .dust::after { content: ""; position: absolute; inset: -20%; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(203, 182, 242, .22), transparent); filter: blur(6px); animation: po 9s ease-in-out infinite alternate; }
+.dust::after { inset: -10% -30% 10% 20%; background: radial-gradient(closest-side, rgba(230, 220, 196, .10), transparent); animation-duration: 13s; animation-direction: alternate-reverse; }
+@keyframes po { from { transform: translate(-6%, 3%) scale(.92); } to { transform: translate(7%, -4%) scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { .dust::before, .dust::after { animation: none; } }
+.door-dust span { background: #2a2433; color: var(--cera); }
+/* em japonês o nome destas dez vem em letra latina (como no jogo): pode quebrar, senão a porta corta "MATINTA PERER" */
+html[lang="ja"] .door-dust span { white-space: normal; overflow-wrap: anywhere; word-break: normal; letter-spacing: .02em; font-size: .75rem; }
+.door-shut[role="img"] { min-height: 0; }
+.haze { margin-top: clamp(2.2rem, 4.6vw, 3.8rem); }
+.haze-title { font: 900 clamp(1.35rem, 2.2vw, 1.75rem)/1.15 var(--serif); letter-spacing: .06em; text-transform: uppercase; }
+.haze-intro { margin-top: .5rem; color: var(--cera-dim); font: italic 400 1.0625rem/1.45 var(--serif); max-width: 46rem; }
+.haze-list { margin-top: 1.3rem; list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem 1.6rem; }
+.haze-item { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: .9rem; align-items: start; padding: .8rem; border: 1px dashed rgba(203, 182, 242, .28); scroll-margin-top: calc(var(--bar-h) + 20px); }
+.haze-item .dust { border: 1px solid rgba(169, 189, 139, .18); }
+.haze-name { font: 900 1.125rem/1.15 var(--serif); letter-spacing: .07em; text-transform: uppercase; }
+.haze-where { margin-top: .15rem; color: var(--lilas); font: 500 .8125rem/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; }
+.haze-quote { margin-top: .45rem; color: var(--cera-dim); font: italic 400 1rem/1.42 var(--serif); }
+.haze-more { grid-template-columns: auto minmax(0, 1fr); align-items: center; border-style: dotted; }
+.haze-more p { font: italic 400 1.0625rem/1.3 var(--serif); color: var(--cera-dim); }
+html[lang="ja"] :is(.haze-quote, .haze-intro, .haze-more p) { font-style: normal; word-break: auto-phrase; }
+html[lang="ja"] :is(.haze-name, .haze-where) { letter-spacing: 0; }
 .shelf-note { margin-top: 1.1rem; font: italic 400 1rem/1.3 var(--serif); color: var(--cera-dim); text-align: right; }
 
 .legend { margin-top: clamp(2.2rem, 4.6vw, 3.8rem); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(1.4rem, 3.6vw, 3.2rem); align-items: start; scroll-margin-top: calc(var(--bar-h) + 20px); }
@@ -606,8 +633,9 @@ html[lang="ja"] .screen-close { letter-spacing: .06em; }
   .title-status li { padding-left: 0; }
   .title-status li::before { content: none; }
   .motion-toggle { justify-self: start; }
-  .shelf { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .3rem; padding: .3rem; }  /* phones: two rows of three, the Saci and one tied door included, so the note under the shelf stays true */
-  .door-extra { display: none; }
+  .shelf { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .3rem; padding: .3rem; }  /* phones: four rows of four, the fifteen and the tied door */
+  .haze-list { grid-template-columns: minmax(0, 1fr); }
+  .haze-item { grid-template-columns: 4.2rem minmax(0, 1fr); }
   .door span { font-size: .8125rem; letter-spacing: .04em; padding-inline: 0; }
   .facts { gap: 0 1.2rem; }
   .facts div:nth-child(3) { grid-column: 1 / -1; grid-row: 3; }

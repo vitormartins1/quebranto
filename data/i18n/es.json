@@ -133,7 +133,7 @@
     "card_alt": "El Lobisomem, un hombre lobo flaco y gris, rondando en cuatro patas dentro de un corral bajo un cielo estrellado",
     "intro": "Cada leyenda que encuentras va al armario: lo que la gente dice de ella y lo que viste con tus propios ojos. Vencerla no la mata. Le devuelve su nombre humano.",
     "shelf_label": "El armario de las leyendas",
-    "shelf_note": "El resto del armario sigue atado.",
+    "shelf_note": "Quince leyendas en el armario. Y otras por contar.",
     "say": "Lo que dicen",
     "saw": "Lo que viste",
     "world": "En el mundo",
@@ -185,7 +185,73 @@
       "chip": "Oído, aún no visto",
       "quote": "Quítale el gorro rojo de la cabeza, y pierde el camino de vuelta.",
       "world": "Desaparece en el remolino, ríe antes de desaparecer y ríe de nuevo cuando reaparece."
-    }
+    },
+    "roll_title": "Las otras diez, aún en la niebla",
+    "roll_intro": "El armario ya sabe sus nombres y de dónde vienen. La cara, solo cuando llegue su historia.",
+    "roll_more": "Y otras por contar.",
+    "roll_where": "De dónde",
+    "dust": [
+      {
+        "id": "bicho-papao",
+        "name": "Bicho-Papão",
+        "where": "todo Brasil",
+        "quote": "Bicho-papão, bájate del tejado. Deja dormir en paz a este niño."
+      },
+      {
+        "id": "boto-cor-de-rosa",
+        "name": "Boto-cor-de-rosa",
+        "where": "Amazonia",
+        "quote": "En la fiesta, si un forastero de sombrero no se lo quita por nada, no bailes con él."
+      },
+      {
+        "id": "caboclo-dagua",
+        "name": "Caboclo d'Água",
+        "where": "río São Francisco",
+        "quote": "Ningún bote cruza sin pedir permiso. El permiso no se pide con palabras. Se pide con tabaco."
+      },
+      {
+        "id": "caipora",
+        "name": "Caipora",
+        "where": "de Maranhão a Espírito Santo",
+        "quote": "Deja el tabaco en el tronco antes de entrar, y reza para no oír su grito al volver."
+      },
+      {
+        "id": "corpo-seco",
+        "name": "Corpo-Seco",
+        "where": "Minas, São Paulo, Goiás",
+        "quote": "Dios no lo quiso, el diablo no lo quiso, la tierra no lo quiso. Solo le quedó caminar."
+      },
+      {
+        "id": "curupira",
+        "name": "Curupira",
+        "where": "de la Amazonia al Sur",
+        "quote": "Sigue su huella y andarás en círculos hasta caer de hambre."
+      },
+      {
+        "id": "iara",
+        "name": "Iara",
+        "where": "Amazonas y la costa",
+        "quote": "Quien oye el canto entra al agua por voluntad propia. Nadie explica por qué, después."
+      },
+      {
+        "id": "matinta-perera",
+        "name": "Matinta Perera",
+        "where": "Pará y la Amazonia",
+        "quote": "Promete en voz alta. Ella oye el silencio tan bien como oye una promesa."
+      },
+      {
+        "id": "mula-sem-cabeca",
+        "name": "Mula-sem-Cabeça",
+        "where": "Brasil rural, del Centro-Oeste al Nordeste",
+        "quote": "Se acostó con el cura. Él dijo misa a la mañana siguiente. El fuego se quedó con ella."
+      },
+      {
+        "id": "pisadeira",
+        "name": "Pisadeira",
+        "where": "São Paulo y Minas",
+        "quote": "Come poco. Duerme de lado. Ella solo baja por quien duerme mirando al techo."
+      }
+    ]
   },
   "gate": {
     "title": "Que estés ahí cuando se abra el portón.",
