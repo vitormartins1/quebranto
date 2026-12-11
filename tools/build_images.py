@@ -148,10 +148,10 @@ for nome in [('item-lid', 'Equip/Shield_TampaDePanela.png', 92), ('item-wheel', 
 
 # ---------- o mundo e as capturas ----------
 salva(abre(Q + 'shot-path.png').crop(limpa(276, 1368)), 'shot-path', [1368, 800], 74)     # a trilha do Sítio (o pilar do mundo)
-salva(abre(PRESS + 'quebranto_gameplay_2.jpg'), 'shot-trail', [1600, 800], 72)             # o barranco e os degraus
-salva(abre(PRESS + 'quebranto_gameplay_6.jpg'), 'shot-road', [1600, 800], 72)              # a estrada e a fogueira
-salva(abre(Q + 'shot-gate.png').crop(FAIXA), 'shot-gate', [1600, 800], 72)                 # a porteira e o véu
-salva(abre(Q + 'shot-lobisomem.png'), 'shot-lobisomem', [1600, 800], 72)                   # captura inteira, com a HUD (o nome é igual nas 4 línguas)
+salva(abre(PRESS + 'quebranto_landing_trilha_barranco.jpg'), 'shot-trail', [1600, 800], 72)   # (11/12) a trilha do barranco, HUD nova
+salva(abre(PRESS + 'quebranto_landing_caminho_pasto.jpg'), 'shot-road', [1600, 800], 72)     # (11/12) o caminho do pasto e a serra (a entrada antiga tinha o poste na frente)
+salva(abre(PRESS + 'quebranto_landing_porteira_veu.jpg').crop(FAIXA), 'shot-gate', [1600, 800], 72)   # (11/12) a porteira e o véu roxo
+salva(abre(PRESS + 'quebranto_landing_lobisomem_curral.jpg'), 'shot-lobisomem', [1600, 800], 72)   # (11/12) a luta no curral, HUD nova, o véu roxo (o nome é igual nas 4 línguas)
 salva(abre(Q + 'shot-mapinguari.png').crop(limpa(276, 1368)), 'shot-mapinguari', [1368, 800], 72)
 
 # ---------- a UI do jogo, na língua da página (texto: qualidade alta) ----------

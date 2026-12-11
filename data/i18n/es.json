@@ -371,7 +371,7 @@
   "stills": {
     "title": "Imágenes del juego",
     "hint": "Elige una imagen para verla más grande.",
-    "lobisomem": "El Lobisomem de pie sobre el caminante en el corral, de noche, con su barra de vida en la parte baja de la pantalla",
+    "lobisomem": "El Lobisomem se alza sobre el caminante en el corral, de noche, con el velo morado en el portón y su barra de vida en la parte baja de la pantalla",
     "mapinguari": "El Mapinguari, con la boca abierta en el vientre, cerrándose sobre el caminante en un claro",
     "title_screen": "La pantalla de título: la casa de la finca de noche, una hoguera en el patio y el logo de QUEBRANTO con un ojo cerrado en lugar de la última letra",
     "inventory": "El inventario: la Resortera de Pedrinho destacada sobre un tapete de ganchillo, con su descripción y las tres herramientas de la mano derecha",
@@ -381,9 +381,9 @@
     "next": "Imagen siguiente",
     "close": "Cerrar",
     "of": "de",
-    "gate": "El caminante cruza el portón del corral, con un velo de niebla azul cerrando el paso a su espalda",
-    "trail": "El caminante en un sendero entre la hierba, frente a unos escalones de madera que suben un barranco de barro rojo",
-    "road": "El caminante en un camino de tierra, de noche, bajando hacia una hoguera encendida junto a una cerca",
+    "gate": "El caminante cruza el portón del corral, con un velo de niebla morada cerrando el paso a su espalda",
+    "trail": "El caminante corre por un sendero de tierra junto a un barranco de barro rojo, con los galpones del Sítio adelante",
+    "road": "El caminante baja corriendo por un camino de tierra en el potrero, de noche, con el paredón de roca de la sierra al fondo",
     "zoom_hint": "Toca la imagen para ampliarla."
   },
   "player": {
