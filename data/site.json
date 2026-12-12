@@ -14,8 +14,20 @@
     "email": "causostudio@gmail.com"
   },
   "trailers": {
-    "gameplay": { "id": "15CJXCvY8XA", "duration": "1:32", "iso": "PT1M32S", "upload_date": "2026-12-04T15:03:59-08:00" },
-    "story":    { "id": "ucA--rcyWEM", "duration": "1:24", "iso": "PT1M24S", "upload_date": "2026-12-05T16:42:04-08:00" }
+    "gameplay": {
+      "id": "X1P6YmXCjtU",
+      "id_pt-br": "988KWOuEZkY",
+      "duration": "1:23",
+      "iso": "PT1M23S",
+      "upload_date": "2026-12-11T23:30:00-03:00"
+    },
+    "story": {
+      "id": "0rA3EHNnDDc",
+      "id_pt-br": "m-_VovCI1Ao",
+      "duration": "1:24",
+      "iso": "PT1M24S",
+      "upload_date": "2026-12-11T23:30:00-03:00"
+    }
   },
   "flags": {
     "ai_note": true,
@@ -24,9 +36,37 @@
   "_prova": "Prova social (selo de festival, citação de imprensa, número). Vazio = a faixa não aparece. Exemplo de item: {\"text\": {\"en\": \"...\", \"pt-br\": \"...\", \"es\": \"...\", \"ja\": \"...\"}, \"source\": \"Nome do festival ou do veículo\"}",
   "proof": [],
   "languages": [
-    { "code": "en",    "dir": "",       "html_lang": "en",    "og_locale": "en_US", "label": "English",   "short": "EN" },
-    { "code": "pt-br", "dir": "pt-br/", "html_lang": "pt-BR", "og_locale": "pt_BR", "label": "Português", "short": "PT" },
-    { "code": "es",    "dir": "es/",    "html_lang": "es",    "og_locale": "es_LA", "label": "Español",  "short": "ES" },
-    { "code": "ja",    "dir": "ja/",    "html_lang": "ja",    "og_locale": "ja_JP", "label": "日本語",     "short": "日本語" }
+    {
+      "code": "en",
+      "dir": "",
+      "html_lang": "en",
+      "og_locale": "en_US",
+      "label": "English",
+      "short": "EN"
+    },
+    {
+      "code": "pt-br",
+      "dir": "pt-br/",
+      "html_lang": "pt-BR",
+      "og_locale": "pt_BR",
+      "label": "Português",
+      "short": "PT"
+    },
+    {
+      "code": "es",
+      "dir": "es/",
+      "html_lang": "es",
+      "og_locale": "es_LA",
+      "label": "Español",
+      "short": "ES"
+    },
+    {
+      "code": "ja",
+      "dir": "ja/",
+      "html_lang": "ja",
+      "og_locale": "ja_JP",
+      "label": "日本語",
+      "short": "日本語"
+    }
   ]
 }

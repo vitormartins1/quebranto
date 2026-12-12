@@ -180,13 +180,24 @@ def cta(site, t, raiz_rel):
     return principal
 
 
+def trailers_da_lingua(site, codigo):
+    """O trailer na língua da página: `id_<código>` quando existe (o PT tem letreiros e falas em português), senão o `id` (inglês)."""
+    out = {}
+    for qual, tr in site['trailers'].items():
+        tr = dict(tr)
+        tr['lang'] = codigo if tr.get('id_' + codigo) else 'en'
+        tr['id'] = tr.get('id_' + codigo, tr['id'])
+        out[qual] = tr
+    return out
+
+
 def json_ld(site, t, lingua, url, og):
     base = site['base_url']
     def video(qual):
-        tr = site['trailers'][qual]
+        tr = trailers_da_lingua(site, lingua['code'])[qual]
         v = {'@type': 'VideoObject', 'name': t['trailers'][f'ld_{qual}_name'], 'description': t['trailers'][f'ld_{qual}_description'],
              'thumbnailUrl': f'https://i.ytimg.com/vi/{tr["id"]}/maxresdefault.jpg', 'embedUrl': f'https://www.youtube-nocookie.com/embed/{tr["id"]}',
-             'contentUrl': f'https://www.youtube.com/watch?v={tr["id"]}', 'duration': tr['iso'], 'inLanguage': 'en'}
+             'contentUrl': f'https://www.youtube.com/watch?v={tr["id"]}', 'duration': tr['iso'], 'inLanguage': 'pt-BR' if tr['lang'] == 'pt-br' else 'en'}
         if tr.get('upload_date'):
             v['uploadDate'] = tr['upload_date']
         return v
@@ -228,7 +239,7 @@ def contexto(site, textos, lingua, imagens, versao):
         'lang': lingua['code'], 'html_lang': lingua['html_lang'], 'og_locale': lingua['og_locale'], 'lang_label': lingua['label'],
         'lang_short': lingua['short'], 'root': raiz_rel, 'url': url, 'og_image': og, 'langs': langs, 'alternates': alternates,
         'og_alternates': [l['og_locale'] for l in site['languages'] if l['code'] != lingua['code']],
-        'links': site['links'], 'flags': site.get('flags', {}), 'trailer': site['trailers'], 'cta': dict(t['cta'], **c),
+        'links': site['links'], 'flags': site.get('flags', {}), 'trailer': trailers_da_lingua(site, lingua['code']), 'cta': dict(t['cta'], **c),
         'meta': dict(t['meta'], description_now=e['description'], og_description_now=e['og_description']),
         'hero': dict(t['hero'], status_now=e['status']),
         'gate': dict(t['gate'], title_now=e['gate_title'], text_now=e['gate_text']),
