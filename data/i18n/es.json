@@ -10,7 +10,7 @@
       "Soulslike",
       "RPG de acción"
     ],
-    "description_open": "La Cuca no durmió, y las leyendas vinieron por los niños. Un soulslike metódico de folclore brasileño. Juega la demo del Acto 1 en Windows y macOS.",
+    "description_open": "La Cuca no durmió, y las leyendas vinieron por los niños. Un soulslike metódico de folclore brasileño. Juega la demo gratis del Acto 1 en Windows.",
     "og_description_open": "La Cuca no durmió, y las leyendas vinieron por los niños. Mira los tráileres y juega la demo del Acto 1."
   },
   "nav": {
@@ -48,7 +48,7 @@
     "gameplay": "Ver el tráiler de jugabilidad",
     "story": "Tráiler de historia",
     "status_demo": "Demo del Acto 1 en desarrollo",
-    "status_platforms": "Windows · macOS",
+    "status_platforms": "Windows (macOS pronto)",
     "status_voices": "Voces en",
     "cap_label": "En pantalla",
     "cap_plate": "el Sítio, la noche de los cuentos",
@@ -268,7 +268,7 @@
   "gate": {
     "title": "Que estés ahí cuando se abra el portón.",
     "text": "La demo del Acto 1 todavía no es pública. No tiene fecha ni página de tienda. Los videos nuevos y el día de apertura salen primero en TikTok.",
-    "text_open": "La demo del Acto 1 ya está disponible para Windows y macOS.",
+    "text_open": "La demo gratis del Acto 1 ya está disponible para Windows. macOS, pronto.",
     "title_open": "El portón está abierto.",
     "text_store": "La demo del Acto 1 todavía no es pública y no tiene fecha. La página del juego en la tienda ya está abierta: seguirlo ahí es la forma de enterarte del día de apertura.",
     "text_news": "La demo del Acto 1 todavía no es pública y no tiene fecha. Deja tu correo y el día de apertura te llega primero ahí."

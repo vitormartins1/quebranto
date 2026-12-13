@@ -2,9 +2,9 @@
   "_leia": "O ÚNICO lugar dos links e interruptores do site. Preencha um link vazio (\"\") e rode: python3 tools/build.py. A fila do botão principal é demo > steam > itch > newsletter: o primeiro preenchido vira o botão da barra, do bilhete da demo e do meio da página.",
   "base_url": "https://quebranto.causostudio.com.br",
   "links": {
-    "demo": "",
+    "demo": "https://causostudio.itch.io/quebranto",
     "steam": "",
-    "itch": "",
+    "itch": "https://causostudio.itch.io/quebranto",
     "newsletter": "",
     "discord": "",
     "presskit": "",

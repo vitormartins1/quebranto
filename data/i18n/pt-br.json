@@ -10,7 +10,7 @@
       "Soulslike",
       "RPG de ação"
     ],
-    "description_open": "A Cuca não dormiu, e as lendas vieram buscar as crianças. Um soulslike metódico de folclore brasileiro. Jogue a demo do Ato 1 no Windows e no macOS.",
+    "description_open": "A Cuca não dormiu, e as lendas vieram buscar as crianças. Um soulslike metódico de folclore brasileiro. Jogue a demo grátis do Ato 1 no Windows.",
     "og_description_open": "A Cuca não dormiu, e as lendas vieram buscar as crianças. Veja os trailers e jogue a demo do Ato 1."
   },
   "nav": {
@@ -48,7 +48,7 @@
     "gameplay": "Ver o trailer de gameplay",
     "story": "Trailer de história",
     "status_demo": "Demo do Ato 1 em desenvolvimento",
-    "status_platforms": "Windows · macOS",
+    "status_platforms": "Windows (macOS em breve)",
     "status_voices": "Vozes em",
     "cap_label": "Na tela",
     "cap_plate": "o Sítio, na noite dos causos",
@@ -62,7 +62,7 @@
     "status_demo_open": "Demo do Ato 1 já disponível"
   },
   "trailers": {
-    "label": "Veja o jogo andando",
+    "label": "Veja o jogo em ação",
     "gameplay_title": "Trailer de gameplay",
     "gameplay_text": "Três lendas, um facão e uma peneira de palha. Aparo, golpe crítico e chefes que mudam conforme sangram.",
     "gameplay_aria": "Tocar o trailer de gameplay, 1 minuto e 32 segundos",
@@ -268,7 +268,7 @@
   "gate": {
     "title": "Esteja lá quando a porteira abrir.",
     "text": "A demo do Ato 1 ainda não é pública. Não tem data nem página de loja. Os vídeos novos e o dia da abertura saem primeiro no TikTok.",
-    "text_open": "A demo do Ato 1 já saiu para Windows e macOS.",
+    "text_open": "A demo grátis do Ato 1 já saiu para Windows. macOS em breve.",
     "title_open": "A porteira está aberta.",
     "text_store": "A demo do Ato 1 ainda não é pública e não tem data. A página do jogo na loja já está no ar: seguir por lá é o jeito de saber o dia da abertura.",
     "text_news": "A demo do Ato 1 ainda não é pública e não tem data. Deixe o seu e-mail e o dia da abertura chega primeiro por lá."
