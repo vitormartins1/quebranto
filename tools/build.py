@@ -174,7 +174,7 @@ def cta(site, t, raiz_rel):
     extras = [{'href': L[k], 'label': t['cta'][k]} for k in fila[1:]]
     if fila:
         extras.append({'href': L['tiktok'], 'label': t['cta']['tiktok']})
-    outros = [{'href': L[k], 'label': t['cta'][k]} for k in ('youtube_channel', 'discord') if L.get(k)]
+    outros = [{'href': L[k], 'label': t['cta'][k]} for k in ('youtube_channel', 'journiarc', 'discord') if L.get(k)]
     principal['extras'] = extras + outros
     principal['channels'] = outros      # os canais além do TikTok, para o rodapé e o meio da página
     return principal
