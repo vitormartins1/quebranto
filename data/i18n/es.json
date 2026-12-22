@@ -10,7 +10,7 @@
       "Soulslike",
       "RPG de acción"
     ],
-    "description_open": "La Cuca no durmió, y las leyendas vinieron por los niños. Un soulslike metódico de folclore brasileño. Juega la demo gratis del Acto 1 en Windows.",
+    "description_open": "La Cuca no durmió, y las leyendas vinieron por los niños. Un soulslike metódico de folclore brasileño. Juega la demo gratis del Acto 1 en Windows y Mac.",
     "og_description_open": "La Cuca no durmió, y las leyendas vinieron por los niños. Mira los tráileres y juega la demo del Acto 1."
   },
   "nav": {
@@ -49,7 +49,7 @@
     "gameplay": "Ver el tráiler de jugabilidad",
     "story": "Tráiler de historia",
     "status_demo": "Demo del Acto 1 en desarrollo",
-    "status_platforms": "Windows (macOS pronto)",
+    "status_platforms": "Windows · macOS",
     "status_voices": "Voces en",
     "cap_label": "En pantalla",
     "cap_plate": "el Sítio, la noche de los cuentos",
@@ -269,7 +269,7 @@
   "gate": {
     "title": "Que estés ahí cuando se abra el portón.",
     "text": "La demo del Acto 1 todavía no es pública. No tiene fecha ni página de tienda. Los videos nuevos y el día de apertura salen primero en TikTok.",
-    "text_open": "La demo gratis del Acto 1 ya está disponible para Windows. macOS, pronto.",
+    "text_open": "La demo gratis del Acto 1 ya está disponible para Windows y Mac.",
     "title_open": "El portón está abierto.",
     "text_store": "La demo del Acto 1 todavía no es pública y no tiene fecha. La página del juego en la tienda ya está abierta: seguirlo ahí es la forma de enterarte del día de apertura.",
     "text_news": "La demo del Acto 1 todavía no es pública y no tiene fecha. Deja tu correo y el día de apertura te llega primero ahí."
@@ -329,7 +329,7 @@
     "line1": "Devuélveles su nombre.",
     "card_alt": "Pantalla de victoria en un camino del monte: el nombre Lobisomem tachado por un hilo rojo y reemplazado por El Séptimo Hijo, un hombre, frío, sin recordar nada",
     "title": "La demo del Acto 1",
-    "lead": "De veinte a treinta minutos, desde la rueda de cuentos hasta la primera gran cacería.",
+    "lead": "Unos cuarenta a sesenta minutos, desde la rueda de cuentos hasta la serpiente de fuego.",
     "route": [
       {
         "name": "La rueda",
@@ -354,11 +354,19 @@
       {
         "name": "El corral",
         "text": "El portón se cierra a tu espalda. Él está junto al bebedero."
+      },
+      {
+        "name": "La sierra",
+        "text": "Tras el puente y la cueva, el campo quemado."
+      },
+      {
+        "name": "La madriguera",
+        "text": "El Boitatá, enroscado en su propio fuego."
       }
     ],
     "side_aria": "Datos de la demo y cómo seguirla",
     "length_dt": "Duración",
-    "length_dd": "De 20 a 30 minutos",
+    "length_dd": "Unos 40 a 60 minutos",
     "langs_dt": "Interfaz, subtítulos y voces",
     "release_dt": "Lanzamiento",
     "release_dd": "En desarrollo. Aún sin fecha ni página de tienda.",

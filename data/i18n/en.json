@@ -10,7 +10,7 @@
       "Soulslike",
       "Action RPG"
     ],
-    "description_open": "The Cuca did not sleep, and the legends came for the children. A methodical soulslike made of Brazilian folklore. Play the free Act 1 demo on Windows.",
+    "description_open": "The Cuca did not sleep, and the legends came for the children. A methodical soulslike made of Brazilian folklore. Play the free Act 1 demo on Windows and Mac.",
     "og_description_open": "The Cuca did not sleep, and the legends came for the children. Watch the trailers and play the Act 1 demo."
   },
   "nav": {
@@ -49,7 +49,7 @@
     "gameplay": "Watch the gameplay trailer",
     "story": "Story trailer",
     "status_demo": "Act 1 demo in development",
-    "status_platforms": "Windows (macOS soon)",
+    "status_platforms": "Windows · macOS",
     "status_voices": "Voiced in",
     "cap_label": "On screen",
     "cap_plate": "the Sítio, on the night of the tales",
@@ -269,7 +269,7 @@
   "gate": {
     "title": "Be there when the gate opens.",
     "text": "The Act 1 demo is not public yet. There is no date and no store page. New footage and the opening day go out first on TikTok.",
-    "text_open": "The free Act 1 demo is out for Windows. macOS soon.",
+    "text_open": "The free Act 1 demo is out for Windows and Mac.",
     "title_open": "The gate is open.",
     "text_store": "The Act 1 demo is not public yet and has no date. The store page is up: following the game there is how you hear the day it opens.",
     "text_news": "The Act 1 demo is not public yet and has no date. Leave your email and the opening day reaches you there first."
@@ -329,7 +329,7 @@
     "line1": "Take back their names.",
     "card_alt": "Victory screen on a forest road: the name Lobisomem struck out with a red thread and replaced by The Seventh Son, a man, cold, remembering nothing",
     "title": "The Act 1 demo",
-    "lead": "Twenty to thirty minutes, from the circle of tales to the first great hunt.",
+    "lead": "About forty to sixty minutes, from the circle of tales to the serpent of fire.",
     "route": [
       {
         "name": "The circle",
@@ -354,11 +354,19 @@
       {
         "name": "The corral",
         "text": "The gate shuts behind you. He is at the trough."
+      },
+      {
+        "name": "The highland",
+        "text": "Past the bridge and the cave, a burned plain."
+      },
+      {
+        "name": "The den",
+        "text": "The Boitatá, coiled in its own fire."
       }
     ],
     "side_aria": "Demo details and how to follow",
     "length_dt": "Length",
-    "length_dd": "20 to 30 minutes",
+    "length_dd": "About 40 to 60 minutes",
     "langs_dt": "Interface, subtitles and voices",
     "release_dt": "Release",
     "release_dd": "In development. No date or store page yet.",

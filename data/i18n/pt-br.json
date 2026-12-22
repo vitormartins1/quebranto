@@ -10,7 +10,7 @@
       "Soulslike",
       "RPG de ação"
     ],
-    "description_open": "A Cuca não dormiu, e as lendas vieram buscar as crianças. Um soulslike metódico de folclore brasileiro. Jogue a demo grátis do Ato 1 no Windows.",
+    "description_open": "A Cuca não dormiu, e as lendas vieram buscar as crianças. Um soulslike metódico de folclore brasileiro. Jogue a demo grátis do Ato 1 no Windows e no Mac.",
     "og_description_open": "A Cuca não dormiu, e as lendas vieram buscar as crianças. Veja os trailers e jogue a demo do Ato 1."
   },
   "nav": {
@@ -49,7 +49,7 @@
     "gameplay": "Ver o trailer de gameplay",
     "story": "Trailer de história",
     "status_demo": "Demo do Ato 1 em desenvolvimento",
-    "status_platforms": "Windows (macOS em breve)",
+    "status_platforms": "Windows · macOS",
     "status_voices": "Vozes em",
     "cap_label": "Na tela",
     "cap_plate": "o Sítio, na noite dos causos",
@@ -269,7 +269,7 @@
   "gate": {
     "title": "Esteja lá quando a porteira abrir.",
     "text": "A demo do Ato 1 ainda não é pública. Não tem data nem página de loja. Os vídeos novos e o dia da abertura saem primeiro no TikTok.",
-    "text_open": "A demo grátis do Ato 1 já saiu para Windows. macOS em breve.",
+    "text_open": "A demo grátis do Ato 1 já saiu para Windows e Mac.",
     "title_open": "A porteira está aberta.",
     "text_store": "A demo do Ato 1 ainda não é pública e não tem data. A página do jogo na loja já está no ar: seguir por lá é o jeito de saber o dia da abertura.",
     "text_news": "A demo do Ato 1 ainda não é pública e não tem data. Deixe o seu e-mail e o dia da abertura chega primeiro por lá."
@@ -329,7 +329,7 @@
     "line1": "Devolva o nome de cada um.",
     "card_alt": "Tela de vitória numa estrada da mata: o nome Lobisomem riscado por um fio vermelho e trocado por O Sétimo Filho, um homem, com frio e sem lembrança",
     "title": "A demo do Ato 1",
-    "lead": "De vinte a trinta minutos, da roda de causos à primeira grande caçada.",
+    "lead": "Cerca de quarenta a sessenta minutos, da roda de causos à serpente de fogo.",
     "route": [
       {
         "name": "A roda",
@@ -354,11 +354,19 @@
       {
         "name": "O curral",
         "text": "A porteira fecha atrás de você. Ele está no cocho."
+      },
+      {
+        "name": "A serra",
+        "text": "Depois da ponte e da gruta, o campo queimado."
+      },
+      {
+        "name": "A toca",
+        "text": "O Boitatá, enrolado no próprio fogo."
       }
     ],
     "side_aria": "Dados da demo e como acompanhar",
     "length_dt": "Duração",
-    "length_dd": "De 20 a 30 minutos",
+    "length_dd": "Cerca de 40 a 60 minutos",
     "langs_dt": "Interface, legendas e vozes",
     "release_dt": "Lançamento",
     "release_dd": "Em desenvolvimento. Ainda sem data e sem página de loja.",
