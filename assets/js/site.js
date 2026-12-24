@@ -13,6 +13,14 @@
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) { /* private window: the page works without it */ } }
   };
   function play(v) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+  // (24/12/2026) a hardware VP9 decoder may fail in the middle of a valid .webm: the browser does not try the next <source> then, so we do, once
+  function mp4OnError(v) {
+    v.addEventListener('error', function () {
+      if (v.dataset.fell || !/\.webm(\?|$)/.test(v.currentSrc || '')) return;
+      v.dataset.fell = '1'; v.src = v.currentSrc.replace(/\.webm/, '.mp4'); v.load();
+      if (v.dataset.stopped !== '1') play(v);
+    });
+  }
 
   /* ---------- 1. the eye: asleep at the top, awake at the end ---------- */
   function lid(o) { return 'M22 59Q60 ' + (70 - 48 * o).toFixed(1) + ' 98 59Q60 83 22 59Z'; }
@@ -111,6 +119,7 @@
   function wants(v) { return !motionOff && !playerOpen && v.dataset.stopped !== '1' && v.dataset.seen === '1'; }
   loops.forEach(function (v) {
     var b = loopBtn(v);
+    mp4OnError(v);
     if (b) b.addEventListener('click', function () {
       var on = v.paused;
       v.dataset.stopped = on ? '' : '1';
@@ -139,6 +148,7 @@
   function startReel() {
     if (!reel || reel.dataset.on) return;
     reel.dataset.on = '1';
+    mp4OnError(reel);
     var base = window.matchMedia('(max-width: 699px)').matches ? reel.dataset.srcM : reel.dataset.src;
     ['webm', 'mp4'].forEach(function (ext) {
       var s = document.createElement('source'); s.src = base + '.' + ext; s.type = 'video/' + ext; reel.appendChild(s);
