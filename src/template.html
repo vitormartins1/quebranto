@@ -105,7 +105,7 @@
             <span class="reel-cap-label">{{hero.cap_label}}</span>
             <span class="reel-cap-line is-on" data-cap="plate">{{hero.cap_plate}}</span>
             <span class="reel-cap-line" data-cap="0" data-from="0" data-to="3.13">{{hero.cap_lobisomem}} <em>{{hero.tag_demo}}</em></span>
-            <span class="reel-cap-line" data-cap="1" data-from="3.13" data-to="6.53">{{hero.cap_boitata}} <em>{{hero.tag_beyond}}</em></span>
+            <span class="reel-cap-line" data-cap="1" data-from="3.13" data-to="6.53">{{hero.cap_boitata}} <em>{{hero.tag_demo}}</em></span>
             <span class="reel-cap-line" data-cap="2" data-from="6.53" data-to="99">{{hero.cap_mapinguari}} <em>{{hero.tag_beyond}}</em></span>
           </p>
           <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false" data-pause="{{hero.motion_pause}}" data-play="{{hero.motion_play}}" hidden>{{hero.motion_pause}}</button>
@@ -239,6 +239,7 @@
           <a class="door" href="#cuca" style="--acc: var(--acc-cuca)"><x-pic name="thumb-cuca" alt=""><span>{{act2.cuca.name}}</span></a>
           <a class="door" href="#boitata" style="--acc: var(--acc-boitata)"><x-pic name="thumb-boitata" alt=""><span>{{act2.boitata.name}}</span></a>
           <a class="door" href="#mapinguari" style="--acc: var(--acc-mapinguari)"><x-pic name="thumb-mapinguari" alt=""><span>{{act2.mapinguari.name}}</span></a>
+          <a class="door" href="#curupira" style="--acc: var(--acc-curupira)"><x-pic name="thumb-curupira" alt=""><span>{{act2.curupira.name}}</span></a>
           <a class="door door-unseen" href="#saci" style="--acc: var(--fio)"><x-pic name="thumb-saci" alt=""><span>{{act2.saci.name}}</span></a>
 {{#each act2.dust}}          <a class="door door-dust" href="#lenda-{{this.id}}" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>{{this.name}}</span></a>
 {{/each}}          <span class="door door-shut" role="img" aria-label="{{act2.roll_more}}"><i class="bow"></i></span>
@@ -288,7 +289,7 @@
               <button class="loop-toggle" type="button" aria-pressed="false" data-pause="{{act2.loop_pause}}" data-play="{{act2.loop_play}}" aria-label="{{act2.loop_pause}}"></button>
             </div>
             <div class="legend-text">
-              <p class="legend-chip is-bound">{{act2.chip_beyond}}</p>
+              <p class="legend-chip">{{act2.chip_demo}} · {{act2.boitata.where}}</p>
               <h3 class="legend-name" id="boitata-name">{{act2.boitata.name}}</h3>
               <p class="legend-epithet">{{act2.boitata.epithet}}</p>
               <p class="legend-quote">{{act2.boitata.quote}}</p>
@@ -314,6 +315,27 @@
                 <div><dt>{{act2.say}}</dt><dd>{{act2.mapinguari.say}}</dd></div>
                 <div><dt>{{act2.saw}}</dt><dd>{{act2.mapinguari.saw}}</dd></div>
                 <div><dt>{{act2.world}}</dt><dd>{{act2.mapinguari.world}}</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
+        <!-- a linha seguinte das lendas em dupla: a próxima lenda com vídeo entra aqui, ao lado; sozinha, ela ocupa as duas colunas (site.css, :only-child) -->
+        <div class="legend-pair">
+          <article class="legend legend-stack" id="curupira" style="--acc: var(--acc-curupira)" aria-labelledby="curupira-name">
+            <div class="legend-stage loop-wrap">
+              <video class="loop" muted loop playsinline preload="none" poster="{{root}}assets/img/poster-curupira-800.webp" width="800" height="450" aria-label="{{act2.curupira.video}}"><source src="{{root}}assets/video/curupira.webm" type="video/webm"><source src="{{root}}assets/video/curupira.mp4" type="video/mp4"></video>
+              <button class="loop-toggle" type="button" aria-pressed="false" data-pause="{{act2.loop_pause}}" data-play="{{act2.loop_play}}" aria-label="{{act2.loop_pause}}"></button>
+            </div>
+            <div class="legend-text">
+              <p class="legend-chip is-bound">{{act2.chip_beyond}}</p>
+              <h3 class="legend-name" id="curupira-name">{{act2.curupira.name}}</h3>
+              <p class="legend-epithet">{{act2.curupira.epithet}}</p>
+              <p class="legend-quote">{{act2.curupira.quote}}</p>
+              <dl class="legend-facts">
+                <div><dt>{{act2.say}}</dt><dd>{{act2.curupira.say}}</dd></div>
+                <div><dt>{{act2.saw}}</dt><dd>{{act2.curupira.saw}}</dd></div>
+                <div><dt>{{act2.world}}</dt><dd>{{act2.curupira.world}}</dd></div>
               </dl>
             </div>
           </article>
