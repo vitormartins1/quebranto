@@ -76,6 +76,13 @@ corta $BOI   3.8 6.4 "$(faixa 1368 276),scale=800:450:flags=lanczos" $TMP/boitat
 # (11/12/2026) a série dirigida na arena, sem HUD, ampliada 1,4x: os golpes de galho, o CRAVA e o crítico na barriga
 LMAP=$T/LENDA_MAPINGUARI_golpes_e_critico_1080p_semHUD.mp4
 corta $LMAP 0 5.5 "crop=1372:772:274:200,scale=800:450:flags=lanczos" $TMP/mapinguari.mp4; codifica $TMP/mapinguari.mp4 $V/mapinguari 420 330
+# (24/12/2026) o Curupira: o bote com o rastro roxo, a cravada que solta o feitiço, o cabelo que volta a ser fogo e o rosto livre (perfil cena_curupira_video, VIDEO_CAMERA=1)
+LCUR=$T/LENDA_CURUPIRA_bote_e_feitico_1080p_semHUD.mp4
+corta $LCUR 12.75 1.45 "crop=1536:864:130:140,scale=800:450:flags=lanczos" $TMP/c1.mp4
+corta $LCUR 20.75 1.40 "crop=1372:772:300:190,scale=800:450:flags=lanczos" $TMP/c2.mp4
+corta $LCUR 23.20 1.35 "crop=1372:772:330:230,scale=800:450:flags=lanczos" $TMP/c3.mp4
+corta $LCUR 25.05 1.90 "scale=800:450:flags=lanczos" $TMP/c4.mp4
+junta $TMP/curupira.mp4 $TMP/c1.mp4 $TMP/c2.mp4 $TMP/c3.mp4 $TMP/c4.mp4;  codifica $TMP/curupira.mp4 $V/curupira 460 380
 # a Cuca: o trailer de história tem a frase queimada em cima do rosto dela; o vertical 1 do TikTok tem a mesma cena limpa numa faixa
 # (11/12/2026) o prólogo novo, um plano contínuo (93,9-98,8 s): a Cuca na prateleira, o rosto sob o chapéu e a poção na luz roxa
 CUCA=$T/LENDA_CUCA_prateleira_1080p_semHUD.mp4
@@ -92,6 +99,7 @@ quadro $TMP/lobisomem.mp4  2.2 "" poster-lobisomem
 quadro $TMP/boitata.mp4    3.4 "" poster-boitata
 quadro $TMP/mapinguari.mp4 2.4 "" poster-mapinguari
 quadro $TMP/cuca.mp4       1.0 "" poster-cuca
+quadro $TMP/curupira.mp4   5.0 "" poster-curupira
 quadro $TMP/combat.mp4     2.7 "" poster-combat
 # capturas inteiras (1920x1080): o build_images.py recorta a faixa limpa onde há texto em inglês queimado
 quadro $HIST 65.0  "$SEM_DEBUG" shot-lobisomem

@@ -68,7 +68,7 @@ for pasta, sufixo in LINGUAS.items():
 # ---------- trailers (pôster 16:9) e quadros dos laços ----------
 salva(abre(Q + 'shot-boitata.png').crop(limpa(420, 1368)), 'poster-gameplay', [1368, 800], 72)   # 16:9 da faixa sem HUD
 salva(abre(PRESS + 'quebranto_prologue_2.jpg').crop((0, 131, 1452, 948)), 'poster-story', [1280, 800], 74)
-for n in ['lobisomem', 'boitata', 'mapinguari', 'cuca', 'combat']:
+for n in ['lobisomem', 'boitata', 'mapinguari', 'curupira', 'cuca', 'combat']:
     salva(abre(Q + f'poster-{n}.png'), f'poster-{n}', [800], 66, avif=False)
 
 # ---------- quem ficou no Sítio: medalhões (1:1, mostrados redondos), cada um no seu canto, na conversa com o andarilho ----------
@@ -86,7 +86,7 @@ for k in ['emilia', 'narizinho', 'pedrinho', 'visconde']:
     salva(abre(FIXOS + f'elder-{k}.png'), f'elder-{k}', [360], 80)
 
 # ---------- a prateleira do armário: as miniaturas do próprio jogo sobre a madeira verde ----------
-for n in ['lobisomem', 'cuca', 'boitata', 'mapinguari', 'saci']:
+for n in ['lobisomem', 'cuca', 'boitata', 'mapinguari', 'curupira', 'saci']:
     t = Image.open(f'{LENDAS}Thumb_{n}.png').convert('RGBA')
     fundo = Image.new('RGBA', t.size, (23, 37, 32, 255)); fundo.alpha_composite(t)
     salva(fundo.convert('RGB'), f'thumb-{n}', [288], 78, avif=False)

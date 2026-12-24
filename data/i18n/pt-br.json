@@ -181,7 +181,8 @@
       "say": "Antes de ser cobra, ela era só fogo: um facho correndo rasteiro pelo campo. Quem fica parado, de olho fechado e sem respirar, ela deixa passar.",
       "saw": "Primeiro foi o facho, correndo rasteiro ao longe: a luz antes do corpo. Depois o silvo, e a serpente inteira acendendo trecho por trecho, olho por olho.",
       "world": "O campo lembra quem queimou.",
-      "video": "Gameplay: o Boitatá, uma serpente de fogo, se ergue sobre o andarilho num campo queimado"
+      "video": "Gameplay: o Boitatá, uma serpente de fogo, se ergue sobre o andarilho num campo queimado",
+      "where": "a toca"
     },
     "mapinguari": {
       "name": "Mapinguari",
@@ -192,6 +193,15 @@
       "world": "O couro aguenta tudo. A barriga, não.",
       "video": "Gameplay: o Mapinguari desce os braços sobre o andarilho na mata; a marca vermelha se abre e o golpe crítico entra na barriga dele"
     },
+    "curupira": {
+      "name": "Curupira",
+      "epithet": "o Dono do Rastro Errado",
+      "quote": "Siga a pegada dele e você vai andar em círculo até cair de fome.",
+      "say": "Contam que é menino, e que o cabelo dele é fogo de verdade, aceso, sem queimar a mata. Os pés nascem virados: o calcanhar na frente, os dedos pra trás.",
+      "saw": "Se um dia você encontrar o rastro dele, desconfie logo: o pé aponta pro lado que ele não foi. Siga o assobio e você vai se afastar dele, não se aproximar.",
+      "world": "O assobio de ave, na mata dele, nunca é ave.",
+      "video": "Gameplay: o Curupira dá o bote no andarilho na clareira, com o cabelo aceso em roxo; o golpe crítico entra, a fumaça roxa sai e o cabelo dele volta a ser fogo"
+    },
     "saci": {
       "name": "Saci",
       "epithet": "o Dono do Vento que Gira",
@@ -199,7 +209,7 @@
       "quote": "O gorro é o caminho dele de volta. O gorro se devolve.",
       "world": "Some no redemoinho, ri antes de sumir e ri de novo quando reaparece."
     },
-    "roll_title": "As outras dez, ainda na névoa",
+    "roll_title": "As outras nove, ainda na névoa",
     "roll_intro": "O armário já sabe o nome delas e de onde vêm. A cara, só quando o causo chegar.",
     "roll_more": "E outras por contar.",
     "roll_where": "De onde",
@@ -233,12 +243,6 @@
         "name": "Corpo-Seco",
         "where": "Minas, São Paulo, Goiás",
         "quote": "Nem Deus quis, nem o cão quis, nem a terra quis. Sobrou andar."
-      },
-      {
-        "id": "curupira",
-        "name": "Curupira",
-        "where": "Amazônia ao Sul",
-        "quote": "Siga a pegada dele e você vai andar em círculo até cair de fome."
       },
       {
         "id": "iara",

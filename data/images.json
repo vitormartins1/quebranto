@@ -275,6 +275,14 @@
    800
   ]
  },
+ "poster-curupira": {
+  "avif": false,
+  "h": 450,
+  "w": 800,
+  "widths": [
+   800
+  ]
+ },
  "poster-gameplay": {
   "avif": true,
   "h": 770,
@@ -372,6 +380,14 @@
   ]
  },
  "thumb-cuca": {
+  "avif": false,
+  "h": 192,
+  "w": 288,
+  "widths": [
+   288
+  ]
+ },
+ "thumb-curupira": {
   "avif": false,
   "h": 192,
   "w": 288,

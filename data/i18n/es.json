@@ -181,7 +181,8 @@
       "say": "Antes de ser serpiente, ella era solo fuego: una antorcha corriendo a ras del campo. A quien se queda quieto, con los ojos cerrados y sin respirar, lo deja pasar.",
       "saw": "Primero vino la antorcha, corriendo baja a lo lejos: la luz antes del cuerpo. Después el siseo, y toda la serpiente encendiéndose tramo a tramo, ojo a ojo.",
       "world": "El campo recuerda quién lo quemó.",
-      "video": "Jugabilidad: el Boitatá, una serpiente de fuego, se alza sobre el caminante en un campo quemado"
+      "video": "Jugabilidad: el Boitatá, una serpiente de fuego, se alza sobre el caminante en un campo quemado",
+      "where": "la madriguera"
     },
     "mapinguari": {
       "name": "Mapinguari",
@@ -192,6 +193,15 @@
       "world": "El cuero se lo lleva todo. El vientre no.",
       "video": "Jugabilidad: el Mapinguari descarga los brazos sobre el caminante en el monte; se abre la marca roja y el golpe crítico entra en su vientre"
     },
+    "curupira": {
+      "name": "Curupira",
+      "epithet": "el Amo del Falso Rastro",
+      "quote": "Sigue su huella y andarás en círculos hasta caer de hambre.",
+      "say": "Dicen que es un niño, y que su pelo es fuego de verdad, ardiendo sin incendiar el monte. Sus pies nacen al revés: el talón adelante, los dedos atrás.",
+      "saw": "Si un día encuentras su rastro, desconfía de inmediato: el pie señala el camino por el que no fue. Sigue el silbido y te alejarás de él, no te acercarás.",
+      "world": "El silbido de un pájaro, en su monte, nunca es un pájaro.",
+      "video": "Jugabilidad: el Curupira se abalanza sobre el caminante en un claro, con el pelo ardiendo en morado; entra el golpe crítico, sale el humo morado y su pelo vuelve a ser fuego"
+    },
     "saci": {
       "name": "Saci",
       "epithet": "el Amo del Viento que Gira",
@@ -199,7 +209,7 @@
       "quote": "El gorro es su camino de vuelta. El gorro se devuelve.",
       "world": "Desaparece en el remolino, ríe antes de desaparecer y ríe de nuevo cuando reaparece."
     },
-    "roll_title": "Las otras diez, aún en la niebla",
+    "roll_title": "Las otras nueve, aún en la niebla",
     "roll_intro": "El armario ya sabe sus nombres y de dónde vienen. La cara, solo cuando llegue su historia.",
     "roll_more": "Y otras por contar.",
     "roll_where": "De dónde",
@@ -233,12 +243,6 @@
         "name": "Corpo-Seco",
         "where": "Minas, São Paulo, Goiás",
         "quote": "Dios no lo quiso, el diablo no lo quiso, la tierra no lo quiso. Solo le quedó caminar."
-      },
-      {
-        "id": "curupira",
-        "name": "Curupira",
-        "where": "de la Amazonia al Sur",
-        "quote": "Sigue su huella y andarás en círculos hasta caer de hambre."
       },
       {
         "id": "iara",

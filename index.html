@@ -42,7 +42,7 @@
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/Alegreya-Black.woff2" crossorigin>
   <link rel="preload" as="image" type="image/avif" href="assets/img/hero-plate-1920.avif" imagesrcset="assets/img/hero-plate-1280.avif 1280w, assets/img/hero-plate-1920.avif 1920w" imagesizes="100vw" media="(min-width: 700px) and (prefers-reduced-motion: no-preference)" fetchpriority="high">
   <link rel="preload" as="image" type="image/avif" href="assets/img/hero-plate-m-800.avif" media="(max-width: 699px) and (prefers-reduced-motion: no-preference)" fetchpriority="high">
-  <link rel="stylesheet" href="assets/css/site.css?v=694d0ded">
+  <link rel="stylesheet" href="assets/css/site.css?v=194950db">
   <script>document.documentElement.className = 'js';</script>
   <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -186,7 +186,7 @@
             <span class="reel-cap-label">On screen</span>
             <span class="reel-cap-line is-on" data-cap="plate">the Sítio, on the night of the tales</span>
             <span class="reel-cap-line" data-cap="0" data-from="0" data-to="3.13">the Lobisomem, in the corral <em>Act 1 demo</em></span>
-            <span class="reel-cap-line" data-cap="1" data-from="3.13" data-to="6.53">the Boitatá, serpent of fire <em>beyond the demo</em></span>
+            <span class="reel-cap-line" data-cap="1" data-from="3.13" data-to="6.53">the Boitatá, serpent of fire <em>Act 1 demo</em></span>
             <span class="reel-cap-line" data-cap="2" data-from="6.53" data-to="99">the Mapinguari, guardian of the forest <em>beyond the demo</em></span>
           </p>
           <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false" data-pause="Pause motion" data-play="Play motion" hidden>Pause motion</button>
@@ -320,13 +320,13 @@
           <a class="door" href="#cuca" style="--acc: var(--acc-cuca)"><img src="assets/img/thumb-cuca-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Cuca</span></a>
           <a class="door" href="#boitata" style="--acc: var(--acc-boitata)"><img src="assets/img/thumb-boitata-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Boitatá</span></a>
           <a class="door" href="#mapinguari" style="--acc: var(--acc-mapinguari)"><img src="assets/img/thumb-mapinguari-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Mapinguari</span></a>
+          <a class="door" href="#curupira" style="--acc: var(--acc-curupira)"><img src="assets/img/thumb-curupira-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Curupira</span></a>
           <a class="door door-unseen" href="#saci" style="--acc: var(--fio)"><img src="assets/img/thumb-saci-288.webp" width="288" height="192" alt="" loading="lazy" decoding="async"><span>Saci</span></a>
           <a class="door door-dust" href="#lenda-bicho-papao" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Bicho-Papão</span></a>
           <a class="door door-dust" href="#lenda-boto-cor-de-rosa" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Boto-cor-de-rosa</span></a>
           <a class="door door-dust" href="#lenda-caboclo-dagua" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Caboclo d&#x27;Água</span></a>
           <a class="door door-dust" href="#lenda-caipora" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Caipora</span></a>
           <a class="door door-dust" href="#lenda-corpo-seco" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Corpo-Seco</span></a>
-          <a class="door door-dust" href="#lenda-curupira" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Curupira</span></a>
           <a class="door door-dust" href="#lenda-iara" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Iara</span></a>
           <a class="door door-dust" href="#lenda-matinta-perera" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Matinta Perera</span></a>
           <a class="door door-dust" href="#lenda-mula-sem-cabeca" style="--acc: var(--lilas)"><i class="dust" aria-hidden="true"></i><span>Mula-sem-Cabeça</span></a>
@@ -378,7 +378,7 @@
               <button class="loop-toggle" type="button" aria-pressed="false" data-pause="Pause this footage" data-play="Play this footage" aria-label="Pause this footage"></button>
             </div>
             <div class="legend-text">
-              <p class="legend-chip is-bound">Beyond the demo · still enchanted</p>
+              <p class="legend-chip">In the Act 1 demo · the den</p>
               <h3 class="legend-name" id="boitata-name">Boitatá</h3>
               <p class="legend-epithet">the Serpent of Fire</p>
               <p class="legend-quote">Nothing of it is seen but a glittering torch running low along the ground. What it may be, no one knows for certain.</p>
@@ -409,6 +409,27 @@
           </article>
         </div>
 
+        <!-- a linha seguinte das lendas em dupla: a próxima lenda com vídeo entra aqui, ao lado; sozinha, ela ocupa as duas colunas (site.css, :only-child) -->
+        <div class="legend-pair">
+          <article class="legend legend-stack" id="curupira" style="--acc: var(--acc-curupira)" aria-labelledby="curupira-name">
+            <div class="legend-stage loop-wrap">
+              <video class="loop" muted loop playsinline preload="none" poster="assets/img/poster-curupira-800.webp" width="800" height="450" aria-label="Gameplay: the Curupira lunges at the wanderer in a clearing, his hair burning purple; the critical strike lands, purple smoke leaves him and his hair turns back to fire"><source src="assets/video/curupira.webm" type="video/webm"><source src="assets/video/curupira.mp4" type="video/mp4"></video>
+              <button class="loop-toggle" type="button" aria-pressed="false" data-pause="Pause this footage" data-play="Play this footage" aria-label="Pause this footage"></button>
+            </div>
+            <div class="legend-text">
+              <p class="legend-chip is-bound">Beyond the demo · still enchanted</p>
+              <h3 class="legend-name" id="curupira-name">Curupira</h3>
+              <p class="legend-epithet">the Master of the False Trail</p>
+              <p class="legend-quote">Follow his footprint and you&#x27;ll walk in circles until you drop from hunger.</p>
+              <dl class="legend-facts">
+                <div><dt>What they say</dt><dd>They say he is a boy, and that his hair is real fire, burning, without setting the woods alight. His feet are born turned around: heel in front, toes behind.</dd></div>
+                <div><dt>What you saw</dt><dd>If one day you find his trail, be wary at once: the foot points the way he didn&#x27;t go. Follow the whistle and you&#x27;ll move away from him, not closer.</dd></div>
+                <div><dt>In the world</dt><dd>A bird&#x27;s whistle, in his woods, is never a bird.</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+
         <article class="unseen" id="saci" aria-labelledby="saci-name">
           <svg class="eye unseen-eye" viewBox="0 0 120 112" aria-hidden="true"><path class="eye-ball" d="M60 2C100 2 118 22 118 56s-18 54-58 54S2 90 2 56 20 2 60 2Z"/><path class="eye-lid" d="M22 59Q60 70 98 59Q60 83 22 59Z"/><path class="eye-lash" d="M35 66l-2.5 14 7-12.6zM46.4 69.2l.5 14.8 4.1-13.6zM57.8 70.8l3.2 14.7 1.4-14.7zM69.2 70.4l6.8 13.6-2.3-14.8zM80.6 67.6l10.4 11.9-6-13.7z"/></svg>
           <div class="unseen-text">
@@ -420,7 +441,7 @@
         </article>
 
         <section class="haze" aria-labelledby="haze-title">
-          <h3 class="haze-title" id="haze-title">The other ten, still in the haze</h3>
+          <h3 class="haze-title" id="haze-title">The other nine, still in the haze</h3>
           <p class="haze-intro">The cabinet already knows their names and where they come from. Their faces come when their tale does.</p>
           <ol class="haze-list">
             <li class="haze-item" id="lenda-bicho-papao"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Bicho-Papão</p><p class="haze-where"><span class="vh">From: </span>all of Brazil</p><p class="haze-quote">Bicho-papão, get down off the roof. Let this little boy sleep in peace.</p></div></li>
@@ -428,7 +449,6 @@
             <li class="haze-item" id="lenda-caboclo-dagua"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Caboclo d&#x27;Água</p><p class="haze-where"><span class="vh">From: </span>São Francisco River</p><p class="haze-quote">No boat crosses without asking leave. Leave isn&#x27;t asked in words. It&#x27;s asked in tobacco.</p></div></li>
             <li class="haze-item" id="lenda-caipora"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Caipora</p><p class="haze-where"><span class="vh">From: </span>Maranhão to Espírito Santo</p><p class="haze-quote">Leave the tobacco on the trunk before you go in, and pray you don&#x27;t hear her scream on the way back.</p></div></li>
             <li class="haze-item" id="lenda-corpo-seco"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Corpo-Seco</p><p class="haze-where"><span class="vh">From: </span>Minas, São Paulo, Goiás</p><p class="haze-quote">God didn&#x27;t want him, the devil didn&#x27;t want him, the earth didn&#x27;t want him. All that was left was to walk.</p></div></li>
-            <li class="haze-item" id="lenda-curupira"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Curupira</p><p class="haze-where"><span class="vh">From: </span>from the Amazon to the South</p><p class="haze-quote">Follow his footprint and you&#x27;ll walk in circles until you drop from hunger.</p></div></li>
             <li class="haze-item" id="lenda-iara"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Iara</p><p class="haze-where"><span class="vh">From: </span>Amazonas and the coast</p><p class="haze-quote">Whoever hears the song walks into the water of their own free will. No one explains why, afterwards.</p></div></li>
             <li class="haze-item" id="lenda-matinta-perera"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Matinta Perera</p><p class="haze-where"><span class="vh">From: </span>Pará and the Amazon</p><p class="haze-quote">Promise out loud. She hears silence as well as she hears a promise.</p></div></li>
             <li class="haze-item" id="lenda-mula-sem-cabeca"><i class="dust" aria-hidden="true"></i><div><p class="haze-name">Mula-sem-Cabeça</p><p class="haze-where"><span class="vh">From: </span>rural Brazil, from the Center-West to the Northeast</p><p class="haze-quote">She lay with the priest. He said Mass the next morning. The fire stayed with her.</p></div></li>
@@ -674,6 +694,6 @@
     <button class="suggest-x" id="suggest-x" type="button"><span aria-hidden="true">×</span></button>
   </div>
   <script type="application/json" id="lang-data">{"current": "en", "langs": [{"code": "en", "match": "en", "href": "./", "text": "This page is also available in English.", "go": "Read in English", "dismiss": "Dismiss", "html_lang": "en"}, {"code": "pt-br", "match": "pt", "href": "pt-br/", "text": "Esta página também existe em português.", "go": "Ler em português", "dismiss": "Dispensar", "html_lang": "pt-BR"}, {"code": "es", "match": "es", "href": "es/", "text": "Esta página también está en español.", "go": "Leer en español", "dismiss": "Cerrar", "html_lang": "es"}, {"code": "ja", "match": "ja", "href": "ja/", "text": "このページは日本語でも読めます。", "go": "日本語で読む", "dismiss": "閉じる", "html_lang": "ja"}]}</script>
-  <script src="assets/js/site.js?v=694d0ded" defer></script>
+  <script src="assets/js/site.js?v=194950db" defer></script>
 </body>
 </html>

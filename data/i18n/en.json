@@ -181,7 +181,8 @@
       "say": "Before she was a snake, she was only fire: a torch running low across the field. Whoever stands still, eyes shut and not breathing, she lets pass.",
       "saw": "First came the torch, running low in the distance: the light before the body. Then the hiss, and the whole serpent lighting up stretch by stretch, eye by eye.",
       "world": "The field remembers who burned it.",
-      "video": "Gameplay: the Boitatá, a serpent of fire, rears over the wanderer in a burnt field"
+      "video": "Gameplay: the Boitatá, a serpent of fire, rears over the wanderer in a burnt field",
+      "where": "the den"
     },
     "mapinguari": {
       "name": "Mapinguari",
@@ -192,6 +193,15 @@
       "world": "The hide takes everything. The belly doesn't.",
       "video": "Gameplay: the Mapinguari swings its arms at the wanderer in the forest; a red mark opens and the critical strike lands in its belly"
     },
+    "curupira": {
+      "name": "Curupira",
+      "epithet": "the Master of the False Trail",
+      "quote": "Follow his footprint and you'll walk in circles until you drop from hunger.",
+      "say": "They say he is a boy, and that his hair is real fire, burning, without setting the woods alight. His feet are born turned around: heel in front, toes behind.",
+      "saw": "If one day you find his trail, be wary at once: the foot points the way he didn't go. Follow the whistle and you'll move away from him, not closer.",
+      "world": "A bird's whistle, in his woods, is never a bird.",
+      "video": "Gameplay: the Curupira lunges at the wanderer in a clearing, his hair burning purple; the critical strike lands, purple smoke leaves him and his hair turns back to fire"
+    },
     "saci": {
       "name": "Saci",
       "epithet": "the Master of the Whirlwind",
@@ -199,7 +209,7 @@
       "quote": "The cap is his way back. The cap is given back.",
       "world": "He vanishes into the whirlwind, laughs before vanishing and laughs again when he reappears."
     },
-    "roll_title": "The other ten, still in the haze",
+    "roll_title": "The other nine, still in the haze",
     "roll_intro": "The cabinet already knows their names and where they come from. Their faces come when their tale does.",
     "roll_more": "And others yet to be told.",
     "roll_where": "From",
@@ -233,12 +243,6 @@
         "name": "Corpo-Seco",
         "where": "Minas, São Paulo, Goiás",
         "quote": "God didn't want him, the devil didn't want him, the earth didn't want him. All that was left was to walk."
-      },
-      {
-        "id": "curupira",
-        "name": "Curupira",
-        "where": "from the Amazon to the South",
-        "quote": "Follow his footprint and you'll walk in circles until you drop from hunger."
       },
       {
         "id": "iara",

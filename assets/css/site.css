@@ -37,6 +37,7 @@
   --acc-cuca: var(--lilas);
   --acc-boitata: #f39a55;
   --acc-mapinguari: var(--palha);
+  --acc-curupira: #9fcf8c;   /* o verde da mata dele */
 
   --serif: "Alegreya", "Alegreya Fallback", Georgia, "Times New Roman", serif;
   --sans: "Alegreya Sans", "Alegreya Sans Fallback", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
@@ -357,6 +358,7 @@ html[lang="ja"] :is(.haze-name, .haze-where) { letter-spacing: 0; }
 .legend-flip { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
 .legend-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.4rem, 3.6vw, 3.2rem); align-items: start; }
 .legend-stack { grid-template-columns: minmax(0, 1fr); gap: 1.3rem; }
+@media (min-width: 700px) { .legend-pair > .legend-stack:only-child { grid-column: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.4rem, 3.6vw, 3.2rem); } }  /* sozinha na linha: o vídeo numa coluna, o texto na outra */
 .legend-stage { position: relative; padding: clamp(6px, 1vw, 12px); background: linear-gradient(180deg, #1a2a22, #101a15); border: 1px solid rgba(169, 189, 139, .25); border-top: 2px solid var(--acc); box-shadow: 0 30px 60px rgba(0, 0, 0, .5); }
 .legend-stage video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--breu); }
 .legend-text { display: grid; gap: .75rem; justify-items: start; min-width: 0; }
